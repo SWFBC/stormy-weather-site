@@ -35,7 +35,7 @@
   ],
   "items": [
     {
-      "k": "photo",
+      "k": "video",
       "t": {
         "it": "Finali regionali",
         "en": "Regional finals",
@@ -43,7 +43,9 @@
       },
       "d": "2026-11-08",
       "c": "tornei",
-      "col": "Campionati Regionali 2026"
+      "col": "Campionati Regionali 2026",
+      "yt": "https://www.instagram.com/p/Dfjls3BScVY/",
+      "alt": {}
     },
     {
       "k": "video",
@@ -54,7 +56,8 @@
       },
       "d": "2026-11-09",
       "c": "tornei",
-      "col": "Campionati Regionali 2026"
+      "col": "Campionati Regionali 2026",
+      "alt": {}
     },
     {
       "k": "photo",
@@ -65,7 +68,8 @@
       },
       "d": "2026-11-05",
       "c": "ragazzi",
-      "col": "Serate di club"
+      "col": "Serate di club",
+      "alt": {}
     },
     {
       "k": "photo",
@@ -76,7 +80,8 @@
       },
       "d": "2026-10-17",
       "c": "allenamenti",
-      "col": "Serate di club"
+      "col": "Serate di club",
+      "alt": {}
     },
     {
       "k": "photo",
@@ -87,7 +92,8 @@
       },
       "d": "2026-10-11",
       "c": "ragazzi",
-      "col": "Serate di club"
+      "col": "Serate di club",
+      "alt": {}
     },
     {
       "k": "video",
@@ -98,7 +104,8 @@
       },
       "d": "2026-10-01",
       "c": "allenamenti",
-      "col": "Serate di club"
+      "col": "Serate di club",
+      "alt": {}
     },
     {
       "k": "photo",
@@ -109,7 +116,8 @@
       },
       "d": "2026-03-14",
       "c": "eventi",
-      "col": "La Nazione 2026"
+      "col": "La Nazione 2026",
+      "alt": {}
     },
     {
       "k": "photo",
@@ -120,7 +128,8 @@
       },
       "d": "2024-05-18",
       "c": "tornei",
-      "col": "Torneo CSI 2024"
+      "col": "Torneo CSI 2024",
+      "alt": {}
     },
     {
       "k": "video",
@@ -131,7 +140,8 @@
       },
       "d": "2024-05-18",
       "c": "tornei",
-      "col": "Torneo CSI 2024"
+      "col": "Torneo CSI 2024",
+      "alt": {}
     },
     {
       "k": "photo",
@@ -142,7 +152,8 @@
       },
       "d": "2023-09-24",
       "c": "eventi",
-      "col": "Festa dello Sport 2023"
+      "col": "Festa dello Sport 2023",
+      "alt": {}
     },
     {
       "k": "photo",
@@ -153,7 +164,8 @@
       },
       "d": "2023-09-24",
       "c": "eventi",
-      "col": "Festa dello Sport 2023"
+      "col": "Festa dello Sport 2023",
+      "alt": {}
     }
   ]
 }
