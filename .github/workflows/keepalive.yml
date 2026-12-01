@@ -14,6 +14,16 @@ jobs:
           URL: ${{ secrets.SUPABASE_URL }}
           KEY: ${{ secrets.SUPABASE_KEY }}
         run: |
+          if [ -z "$URL" ]; then echo "::error::Secret SUPABASE_URL is missing (Settings > Secrets and variables > Actions)"; exit 1; fi
+          if [ -z "$KEY" ]; then echo "::error::Secret SUPABASE_KEY is missing (Settings > Secrets and variables > Actions)"; exit 1; fi
+          URL="${URL%/}"
           code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$URL/rest/v1/rpc/ping" \
             -H "apikey: $KEY" -H "Content-Type: application/json" -d '{}')
-          echo "HTTP $code"; test "$code" = "200"
+          echo "HTTP $code"
+          case "$code" in
+            200) echo "Supabase is awake." ;;
+            000) echo "::error::Could not reach SUPABASE_URL. Check it is exactly https://zqzvpszpzfiwlurnumje.supabase.co"; exit 1 ;;
+            401) echo "::error::Supabase refused SUPABASE_KEY. Paste the publishable key again, with no spaces or quotes"; exit 1 ;;
+            404) echo "::error::Supabase answered 404. SUPABASE_URL is probably wrong (no extra path after .co)"; exit 1 ;;
+            *) echo "::error::Unexpected answer from Supabase"; exit 1 ;;
+          esac
