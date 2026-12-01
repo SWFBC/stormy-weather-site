@@ -218,7 +218,7 @@
   });
 
   /* ---------- regolamento: now on regolamento.html; old #reg-N links are forwarded there ---------- */
-  function openFromHash(){if(/^#reg-d{1,2}$/.test(location.hash))location.replace("regolamento.html"+location.hash)}
+  function openFromHash(){if(/^#reg-\d{1,2}$/.test(location.hash))location.replace("regolamento.html"+location.hash)}
   window.addEventListener("hashchange",openFromHash);
 
 

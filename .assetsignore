@@ -1,0 +1,6 @@
+# Files Cloudflare must not publish (repo housekeeping, not part of the site)
+.git
+.github
+.gitignore
+.pages.yml
+README.md
