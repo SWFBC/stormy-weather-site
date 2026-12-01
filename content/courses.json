@@ -1,0 +1,89 @@
+{
+  "items": [
+    {
+      "key": "A",
+      "title": [
+        "Corso ragazzi",
+        "Children’s course",
+        "少儿课程"
+      ],
+      "text": [
+        "Dai 5 ai 16 anni. Allenamento e gioco libero, con istruttori qualificati.",
+        "Ages 5 to 16. Training plus free play, with qualified coaches.",
+        "5 至 16 岁。由合格教练指导，训练加自由练习。"
+      ]
+    },
+    {
+      "key": "B",
+      "title": [
+        "Adulti e principianti",
+        "Adults and beginners",
+        "成人与初学者"
+      ],
+      "text": [
+        "30 minuti di lezione, poi 60 minuti di partite amichevoli per livello.",
+        "30 minutes of teaching, then 60 minutes of friendly matches by level.",
+        "30 分钟教学，然后 60 分钟按水平分组的友谊赛。"
+      ]
+    },
+    {
+      "key": "C",
+      "id": "rotazione",
+      "title": [
+        "Gioco libero (regole di rotazione)",
+        "Free play (rotation rules)",
+        "自由练习（轮换规则）"
+      ],
+      "rules": [
+        [
+          "I soci giocano con tutti gli altri soci, in base al livello.",
+          "Members play with every other member, matched by level.",
+          "会员根据水平与所有其他会员一起打球。"
+        ],
+        [
+          "I giocatori occasionali fanno squadra con i giocatori abituali.",
+          "Occasional players are teamed up with regular players.",
+          "临时球员与常规会员组队。"
+        ],
+        [
+          "Se la serata è al completo e tutti i campi sono occupati, a ogni campo vengono assegnati sei giocatori che giocano a rotazione.",
+          "When the evening is full and every court is busy, each court gets six players who play in rotation.",
+          "如果当晚人满且所有场地都在使用，每片场地安排六名球员轮换上场。"
+        ],
+        [
+          "Si gioca solo in doppio. Se 4 dei 6 giocatori di un campo sono d’accordo, possono giocare anche in singolo tra loro.",
+          "Doubles only. If 4 of the 6 players on a court agree, they can also play singles among themselves.",
+          "只打双打。如果同一场地的 6 名球员中有 4 人同意，他们之间也可以打单打。"
+        ],
+        [
+          "Rotazione: i sei giocatori formano tre squadre. Chi vince resta in campo; chi perde si scambia con la squadra in attesa.",
+          "Rotation: the six players form three teams. The winners stay on court; the losers swap with the team waiting outside.",
+          "轮换方式：六名球员组成三支队伍。胜者留在场上，败者与场外等候的队伍交换。"
+        ],
+        [
+          "La squadra vincente può giocare al massimo due partite di fila.",
+          "The winning team can play at most two games in a row.",
+          "获胜队伍最多只能连续打两局。"
+        ],
+        [
+          "Una partita dura di solito dagli 8 ai 15 minuti.",
+          "A match usually lasts 8 to 15 minutes.",
+          "一场比赛通常持续 8 到 15 分钟。"
+        ]
+      ]
+    },
+    {
+      "key": "D",
+      "title": [
+        "Incordatura",
+        "Racket stringing",
+        "穿线服务"
+      ],
+      "text": [
+        "Yonex BG80, BG66 Ultimax o equivalente. Da 15 € con le tue corde.",
+        "Yonex BG80, BG66 Ultimax or equivalent. From €15 with your own string.",
+        "Yonex BG80、BG66 Ultimax 或同等球线。自带球线 15 欧元起。"
+      ]
+    }
+  ]
+}

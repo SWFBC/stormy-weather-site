@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "up": true,
+      "when": {
+        "it": "Luglio 2027",
+        "en": "July 2027",
+        "zh": "2027 年 7 月"
+      },
+      "tag": {
+        "it": "Evento",
+        "en": "Event",
+        "zh": "活动"
+      },
+      "t": {
+        "it": "Gioco libero estivo",
+        "en": "Summer free play",
+        "zh": "夏季自由练习"
+      },
+      "s": {
+        "it": "Dal 1° al 31 luglio, due sere a settimana alla Galilei e alla Valentini di Prato. Iscrizione a parte: 65 €.",
+        "en": "1–31 July, two evenings a week at Galilei and at Valentini in Prato. Separate sign-up: €65.",
+        "zh": "7 月 1 日至 31 日，每周两晚，在 Galilei 体育馆和普拉托的 Valentini 体育馆。单独报名：65 欧元。"
+      }
+    },
+    {
+      "up": true,
+      "when": {
+        "it": "Giugno–agosto 2027 · da confermare",
+        "en": "June–August 2027 · to be confirmed",
+        "zh": "2027 年 6–8 月 · 待确认"
+      },
+      "tag": {
+        "it": "Ragazzi",
+        "en": "Juniors",
+        "zh": "少儿"
+      },
+      "t": {
+        "it": "Campo estivo per bambini",
+        "en": "Children’s summer camp",
+        "zh": "儿童夏令营"
+      },
+      "s": {
+        "it": "Dall’8 giugno al 15 agosto. Date e programma in arrivo.",
+        "en": "8 June to 15 August. Dates and programme coming soon.",
+        "zh": "6 月 8 日至 8 月 15 日。具体日期和日程即将公布。"
+      }
+    },
+    {
+      "up": false,
+      "tag": {
+        "it": "Risultati",
+        "en": "Results",
+        "zh": "成绩"
+      },
+      "t": {
+        "it": "Campionati Regionali Toscana: i vincitori",
+        "en": "Tuscan Regional Championships: the winners",
+        "zh": "托斯卡纳大区锦标赛：获奖名单"
+      },
+      "s": {
+        "it": "Risultati e video dai campionati regionali.",
+        "en": "Results and video from the regional championships.",
+        "zh": "大区锦标赛的成绩和视频。"
+      },
+      "date": "2026-11-10"
+    },
+    {
+      "up": false,
+      "when": {
+        "it": "2026",
+        "en": "2026",
+        "zh": "2026 年"
+      },
+      "tag": {
+        "it": "Stampa",
+        "en": "Press",
+        "zh": "媒体"
+      },
+      "t": {
+        "it": "Il club su La Nazione",
+        "en": "The club in La Nazione",
+        "zh": "俱乐部登上 La Nazione"
+      },
+      "s": {
+        "it": "L’articolo de La Nazione Firenze sul badminton in città.",
+        "en": "La Nazione Firenze’s article on badminton in the city.",
+        "zh": "La Nazione 佛罗伦萨版关于本市羽毛球运动的报道。"
+      }
+    }
+  ]
+}

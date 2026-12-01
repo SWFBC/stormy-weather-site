@@ -1,0 +1,25 @@
+{
+  "note": "Photos for each gym's scrolling strip in the timetable: 6 to 8 per gym, edited in the dashboard (Pages CMS). An empty list shows placeholders.",
+  "venues": [
+    {
+      "venue": "Palestra Manzoni",
+      "photos": []
+    },
+    {
+      "venue": "Palestra Buontalenti",
+      "photos": []
+    },
+    {
+      "venue": "Palestra Dante",
+      "photos": []
+    },
+    {
+      "venue": "Palestra Galileo Galilei",
+      "photos": []
+    },
+    {
+      "venue": "Palestra Valentini",
+      "photos": []
+    }
+  ]
+}

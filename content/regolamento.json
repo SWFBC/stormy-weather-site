@@ -1,0 +1,496 @@
+{
+  "sections": [
+    {
+      "t": [
+        "Obiettivo del modello",
+        "Purpose",
+        "目的"
+      ],
+      "li": [
+        [
+          "Garantire rispetto, dignità e sicurezza dei tesserati (soprattutto minori)",
+          "Guarantee respect, dignity and safety for all members, especially minors",
+          "保障所有会员（尤其是未成年人）的尊重、尊严和安全"
+        ],
+        [
+          "Promuovere inclusione, equità e tutela psico-fisica",
+          "Promote inclusion, fairness and physical and mental wellbeing",
+          "促进包容、公平以及身心健康保护"
+        ],
+        [
+          "Prevenire abusi, violenze e discriminazioni",
+          "Prevent abuse, violence and discrimination",
+          "预防虐待、暴力和歧视"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Comportamento generale",
+        "General conduct",
+        "一般行为"
+      ],
+      "li": [
+        [
+          "Rispettare sempre allenatori, compagni, avversari e strutture.",
+          "Always respect coaches, teammates, opponents and facilities.",
+          "始终尊重教练、队友、对手和场馆设施。"
+        ],
+        [
+          "Utilizzare un linguaggio appropriato e mantenere un atteggiamento positivo.",
+          "Use appropriate language and keep a positive attitude.",
+          "使用文明用语，保持积极态度。"
+        ],
+        [
+          "Non sono tollerati bullismo, discriminazioni o comportamenti aggressivi.",
+          "Bullying, discrimination and aggressive behaviour are not tolerated.",
+          "不容忍欺凌、歧视或攻击性行为。"
+        ],
+        [
+          "Seguire le indicazioni degli allenatori in modo tempestivo e senza discutere.",
+          "Follow the coaches’ instructions promptly and without arguing.",
+          "及时听从教练指示，不得争辩。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Puntualità e presenza",
+        "Punctuality and attendance",
+        "守时与出勤"
+      ],
+      "li": [
+        [
+          "Arrivare almeno 10 minuti prima dell’allenamento per essere pronti in orario.",
+          "Arrive at least 10 minutes before training so you’re ready on time.",
+          "至少提前 10 分钟到达，以便准时开始训练。"
+        ],
+        [
+          "Informare l’allenatore in anticipo in caso di assenza o ritardo.",
+          "Tell the coach in advance if you’ll be absent or late.",
+          "如需缺席或迟到，请提前告知教练。"
+        ],
+        [
+          "Ritardi ripetuti possono comportare una riduzione del tempo di gioco.",
+          "Repeated lateness may mean less playing time.",
+          "多次迟到可能导致上场时间减少。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Abbigliamento e attrezzatura",
+        "Clothing and equipment",
+        "服装与装备"
+      ],
+      "li": [
+        [
+          "Indossare abbigliamento sportivo adeguato e scarpe indoor con suola non marcante.",
+          "Wear suitable sportswear and indoor shoes with non-marking soles.",
+          "穿着合适的运动服和不留痕鞋底的室内运动鞋。"
+        ],
+        [
+          "Portare la propria racchetta, un tubo di volani, borraccia e asciugamano.",
+          "Bring your own racket, a tube of shuttles, a water bottle and a towel.",
+          "自带球拍、一筒羽毛球、水壶和毛巾。"
+        ],
+        [
+          "Tenere gli effetti personali ordinati e fuori dall’area di gioco.",
+          "Keep personal belongings tidy and away from the playing area.",
+          "个人物品摆放整齐，远离比赛区域。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Comportamento in campo",
+        "Conduct on court",
+        "场上行为"
+      ],
+      "li": [
+        [
+          "Prestare attenzione durante spiegazioni ed esercizi.",
+          "Pay attention during explanations and drills.",
+          "讲解和练习时集中注意力。"
+        ],
+        [
+          "Non interrompere l’allenamento né distrarre gli altri.",
+          "Don’t interrupt training or distract others.",
+          "不打断训练，不干扰他人。"
+        ],
+        [
+          "Rispettare i turni di gioco e condividere equamente il campo.",
+          "Respect the playing rotation and share the court fairly.",
+          "遵守轮换顺序，公平共享场地。"
+        ],
+        [
+          "Dare sempre priorità alla sicurezza: evitare movimenti pericolosi o uso improprio dell’attrezzatura.",
+          "Always put safety first: avoid dangerous movements and misuse of equipment.",
+          "始终把安全放在首位：避免危险动作和不当使用器材。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Comportamenti vietati",
+        "Prohibited behaviour",
+        "禁止行为"
+      ],
+      "p": [
+        [
+          "Comprende:",
+          "This includes:",
+          "包括："
+        ]
+      ],
+      "li": [
+        [
+          "Abusi: psicologico, fisico, sessuale",
+          "Abuse: psychological, physical, sexual",
+          "虐待：心理、身体、性方面"
+        ],
+        [
+          "Molestie e negligenza",
+          "Harassment and neglect",
+          "骚扰与疏忽"
+        ],
+        [
+          "Bullismo e cyberbullismo",
+          "Bullying and cyberbullying",
+          "欺凌与网络欺凌"
+        ],
+        [
+          "Discriminazioni",
+          "Discrimination",
+          "歧视"
+        ],
+        [
+          "Uso di sostanze vietate / doping",
+          "Use of banned substances / doping",
+          "使用违禁物质／兴奋剂"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Disciplina e fair play",
+        "Discipline and fair play",
+        "纪律与公平竞赛"
+      ],
+      "li": [
+        [
+          "Rispettare i principi di fair play e sportività.",
+          "Respect the principles of fair play and sportsmanship.",
+          "遵守公平竞赛和体育精神原则。"
+        ],
+        [
+          "Accettare le decisioni di allenatori e arbitri senza protestare.",
+          "Accept coaches’ and referees’ decisions without protesting.",
+          "接受教练和裁判的决定，不得抗议。"
+        ],
+        [
+          "Vincere è importante, ma rispetto e impegno vengono prima.",
+          "Winning matters, but respect and effort come first.",
+          "胜利很重要，但尊重和努力更重要。"
+        ],
+        [
+          "Incoraggiare i compagni invece di criticare.",
+          "Encourage teammates instead of criticising them.",
+          "鼓励队友，而不是批评。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Utilizzo delle strutture",
+        "Use of facilities",
+        "设施使用"
+      ],
+      "li": [
+        [
+          "Avere cura dei campi, delle reti e delle attrezzature.",
+          "Take care of the courts, nets and equipment.",
+          "爱护场地、球网和器材。"
+        ],
+        [
+          "Non lasciare rifiuti: utilizzare gli appositi cestini.",
+          "Don’t leave litter: use the bins provided.",
+          "不乱丢垃圾，请使用指定垃圾桶。"
+        ],
+        [
+          "Non è consentito mangiare in campo; è permessa solo l’acqua.",
+          "No eating on court; only water is allowed.",
+          "场内禁止进食，只允许饮水。"
+        ],
+        [
+          "Segnalare immediatamente eventuali danni o problemi.",
+          "Report any damage or problems immediately.",
+          "发现任何损坏或问题请立即报告。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Genitori e accompagnatori",
+        "Parents and companions",
+        "家长与陪同人员"
+      ],
+      "li": [
+        [
+          "I genitori sono i benvenuti, ma devono rimanere nell’area a loro dedicata. Non possono accedere all’area delle attività per tutta la durata della stessa.",
+          "Parents are welcome but must stay in the area set aside for them. They may not enter the activity area while the session is running.",
+          "欢迎家长到场，但须留在指定区域。训练期间不得进入活动区域。"
+        ],
+        [
+          "Non interferire con l’allenamento né dare indicazioni durante le sessioni.",
+          "Don’t interfere with training or give instructions during sessions.",
+          "不干预训练，训练期间不给出指导。"
+        ],
+        [
+          "Supportare tutti gli atleti in modo positivo, evitando critiche o pressioni.",
+          "Support all athletes positively, without criticism or pressure.",
+          "积极支持所有运动员，避免批评或施压。"
+        ],
+        [
+          "Rispettare il ruolo e le decisioni degli allenatori.",
+          "Respect the coaches’ role and decisions.",
+          "尊重教练的职责和决定。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Salute e sicurezza",
+        "Health and safety",
+        "健康与安全"
+      ],
+      "li": [
+        [
+          "Informare gli allenatori di eventuali infortuni o condizioni mediche.",
+          "Tell the coaches about any injuries or medical conditions.",
+          "如有伤病或身体状况，请告知教练。"
+        ],
+        [
+          "Non partecipare agli allenamenti in caso di malessere o infortunio.",
+          "Don’t train if you’re unwell or injured.",
+          "身体不适或受伤时不要参加训练。"
+        ],
+        [
+          "Il riscaldamento è obbligatorio per prevenire infortuni.",
+          "Warming up is compulsory to prevent injuries.",
+          "热身为必须环节，以预防受伤。"
+        ],
+        [
+          "Seguire tutte le indicazioni di sicurezza fornite dallo staff.",
+          "Follow all safety instructions from the staff.",
+          "遵守工作人员给出的所有安全指示。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Comunicazione",
+        "Communication",
+        "沟通"
+      ],
+      "li": [
+        [
+          "Le comunicazioni ufficiali saranno condivise tramite i canali del club (email/WhatsApp).",
+          "Official communications are shared through the club’s channels (email/WhatsApp).",
+          "官方通知通过俱乐部渠道（电子邮件／WhatsApp）发布。"
+        ],
+        [
+          "Atleti e genitori devono controllare regolarmente gli aggiornamenti.",
+          "Athletes and parents must check for updates regularly.",
+          "运动员和家长须定期查看最新消息。"
+        ],
+        [
+          "Eventuali problemi o dubbi devono essere affrontati con rispetto insieme all’allenatore.",
+          "Any problems or concerns should be raised respectfully with the coach.",
+          "如有问题或疑虑，应与教练以尊重的方式沟通解决。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Provvedimenti disciplinari",
+        "Disciplinary measures",
+        "纪律处分"
+      ],
+      "li": [
+        [
+          "Richiamo verbale",
+          "Verbal warning",
+          "口头警告"
+        ],
+        [
+          "Esclusione temporanea dall’allenamento",
+          "Temporary exclusion from training",
+          "暂时取消训练资格"
+        ],
+        [
+          "Sospensione in caso di comportamenti scorretti gravi o ripetuti",
+          "Suspension for serious or repeated misconduct",
+          "严重或屡次违规者将被停赛"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Valori del club",
+        "Club values",
+        "俱乐部价值观"
+      ],
+      "p": [
+        [
+          "Promuoviamo:",
+          "We promote:",
+          "我们提倡："
+        ]
+      ],
+      "li": [
+        [
+          "Rispetto",
+          "Respect",
+          "尊重"
+        ],
+        [
+          "Impegno",
+          "Commitment",
+          "投入"
+        ],
+        [
+          "Spirito di squadra",
+          "Team spirit",
+          "团队精神"
+        ],
+        [
+          "Crescita personale",
+          "Personal growth",
+          "个人成长"
+        ],
+        [
+          "Divertimento nello sport",
+          "Enjoying sport",
+          "享受运动的乐趣"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Mancata frequenza alle lezioni",
+        "Missed lessons",
+        "缺课"
+      ],
+      "p": [
+        [
+          "Non è previsto alcun rimborso delle quote versate per l’eventuale mancata frequenza alle lezioni, anche in caso di abbandono. Così come non è previsto nessun recupero delle lezioni perse. L’istruttore o la segreteria dovranno essere avvertiti nel caso di prolungata assenza dalle lezioni per non perdere il diritto alla conservazione del posto.",
+          "Fees are not refunded for missed lessons, including if you stop attending, and missed lessons are not made up. If you’ll be away for a long period, tell the coach or the office so you keep your place.",
+          "因缺课（包括中途退出）所缴费用概不退还，缺席的课程也不安排补课。如需长期缺席，请告知教练或秘书处，以保留名额。"
+        ],
+        [
+          "Qualora l’assenza si protragga, senza preavviso, per più di un mese dall’ultima quota pagata, l’iscritto sarà considerato licenziato per morosità nei confronti dell’Associazione e non avrà diritto alla conservazione del posto.",
+          "If you are absent without notice for more than a month after your last paid fee, you will be treated as having left the Association for non-payment and will lose your place.",
+          "如自最后一次缴费起无故缺席超过一个月且未提前告知，将被视为因欠费退出协会，不再保留名额。"
+        ],
+        [
+          "Se l’attività viene annullata per qualsiasi motivo, gli atleti possono partecipare a un’altra sessione di allenamento in un altro giorno o orario per recuperare la sessione persa, senza che ciò comporti un prolungamento del calendario stagionale né l’utilizzo dei giorni festivi nazionali. Spetta al Consiglio Direttivo dell’Associazione decidere se utilizzare la palestra durante i giorni di festività nazionali, purché ciò sia consentito dal Comune.",
+          "If a session is cancelled for any reason, athletes can make it up by attending another session on a different day or time. This does not extend the season calendar or add national holidays. The Association’s Board decides whether to use the gym on national holidays, where the Comune allows it.",
+          "如课程因任何原因取消，运动员可在其他日期或时间参加另一节训练进行补课，但不会延长赛季日程，也不会占用国家法定节假日。是否在国家法定节假日使用体育馆由协会理事会决定，前提是市政府允许。"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Privacy",
+        "Privacy",
+        "隐私"
+      ],
+      "li": [
+        [
+          "Trattamento dati conforme al GDPR",
+          "Data is processed in line with the GDPR",
+          "数据处理符合 GDPR 规定"
+        ],
+        [
+          "Uso immagini solo con consenso",
+          "Images are used only with consent",
+          "仅在获得同意后使用图像"
+        ],
+        [
+          "Obbligo di protezione e riservatezza dei dati",
+          "Data must be protected and kept confidential",
+          "有义务保护数据并保密"
+        ]
+      ]
+    },
+    {
+      "t": [
+        "Quote associative",
+        "Membership fees",
+        "会员费"
+      ],
+      "li": [
+        [
+          "Permette al socio la partecipazione alle attività sportive proposte dall’associazione.",
+          "Lets members take part in the sports activities offered by the association.",
+          "会员费使会员可以参加协会组织的体育活动。"
+        ],
+        [
+          "Le quote associative devono essere pagate anticipatamente entro il giorno 10 del mese di riferimento.",
+          "Fees must be paid in advance, by the 10th of the reference month.",
+          "会员费须提前缴纳，截止日期为所属月份的 10 日。"
+        ],
+        [
+          "La quota di partecipazione viene versata trimestralmente, mentre la quota associativa viene versata annualmente.",
+          "The participation fee is paid quarterly and the membership fee annually.",
+          "参与费按季度缴纳，会员费按年缴纳。"
+        ],
+        [
+          "Eventuali deroghe a quanto sopra stabilito potranno essere concesse, solo in casi particolari, con delibera del Consiglio Direttivo dell’Associazione.",
+          "Exceptions may be granted only in special cases, by decision of the Association’s Board.",
+          "仅在特殊情况下，经协会理事会决议，方可对上述规定作出例外处理。"
+        ]
+      ],
+      "after": [
+        [
+          "Il pagamento della tessera d’iscrizione comprende, oltre l’effettiva nomina a socio, la copertura assicurativa, il tesseramento FIBa e/o il tesseramento CSI.",
+          "Paying for the membership card makes you a member and also covers insurance and FIBa and/or CSI registration.",
+          "缴纳会员卡费用后即成为正式会员，同时包含保险以及 FIBa 和／或 CSI 注册。"
+        ]
+      ]
+    }
+  ],
+  "closing": {
+    "close": [
+      "Partecipando alle attività del club, atleti e genitori accettano di rispettare il presente regolamento, contribuendo a creare un ambiente sicuro, rispettoso e positivo per tutti. Costruiamo insieme una comunità sportiva sana e positiva!",
+      "By taking part in club activities, athletes and parents agree to follow these rules, helping to create a safe, respectful and positive environment for everyone. Let’s build a healthy, positive sports community together!",
+      "参加俱乐部活动即表示运动员和家长同意遵守本守则，共同营造安全、相互尊重、积极向上的环境。让我们一起打造健康积极的体育社区！"
+    ],
+    "officerL": [
+      "Responsabile safeguarding",
+      "Safeguarding officer",
+      "安全保障负责人"
+    ],
+    "officer": [
+      "gestisce segnalazioni e tutela dei tesserati: Tommaso Cappiello, toscana@badmintonitalia.net",
+      "handles reports and protects members: Tommaso Cappiello, toscana@badmintonitalia.net",
+      "负责处理举报并保护会员：Tommaso Cappiello，toscana@badmintonitalia.net"
+    ],
+    "docsL": [
+      "Documenti disponibili",
+      "Documents available",
+      "可查阅文件"
+    ],
+    "docs": [
+      "Statuto e Atto costitutivo del club, verbali delle assemblee, modulo di tesseramento minori FIBa, modulo di richiesta del certificato agonistico.",
+      "The club’s Statuto and founding deed, minutes of general meetings, the FIBa membership form for minors and the request form for the competitive medical certificate.",
+      "俱乐部章程及成立文件、会员大会记录、FIBa 未成年人注册表，以及竞技类体检证明申请表。"
+    ],
+    "note": [
+      "Il testo italiano è quello ufficiale.",
+      "The Italian text is the official version.",
+      "以意大利语文本为准。"
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "items": [
+    {
+      "label": {
+        "it": "Iscrizione annuale",
+        "en": "Annual membership",
+        "zh": "年度会员"
+      },
+      "detail": {
+        "it": "Tessera FIBa, tessera club, assicurazione, più maglietta o tubo di volani",
+        "en": "FIBa card, club card, insurance, plus a shirt or a tube of shuttles",
+        "zh": "FIBa 会员卡、俱乐部会员卡、保险，外加一件球衣或一筒羽毛球"
+      },
+      "price": "47 €"
+    },
+    {
+      "label": {
+        "it": "Corso ragazzi, una volta a settimana",
+        "en": "Children’s course, once a week",
+        "zh": "少儿课程，每周一次"
+      },
+      "detail": {
+        "it": "a trimestre",
+        "en": "per quarter",
+        "zh": "每季度"
+      },
+      "price": "128 €"
+    },
+    {
+      "label": {
+        "it": "Gioco libero, una volta a settimana",
+        "en": "Free play, once a week",
+        "zh": "自由练习，每周一次"
+      },
+      "detail": {
+        "it": "a trimestre",
+        "en": "per quarter",
+        "zh": "每季度"
+      },
+      "price": "136 €"
+    },
+    {
+      "label": {
+        "it": "Gioco libero, due volte a settimana",
+        "en": "Free play, twice a week",
+        "zh": "自由练习，每周两次"
+      },
+      "detail": {
+        "it": "a trimestre",
+        "en": "per quarter",
+        "zh": "每季度"
+      },
+      "price": "218 €"
+    },
+    {
+      "label": {
+        "it": "Gioco libero, tre volte a settimana",
+        "en": "Free play, three times a week",
+        "zh": "自由练习，每周三次"
+      },
+      "detail": {
+        "it": "a trimestre",
+        "en": "per quarter",
+        "zh": "每季度"
+      },
+      "price": "306 €"
+    },
+    {
+      "label": {
+        "it": "Pacchetto 10 ingressi",
+        "en": "10-entry pack",
+        "zh": "10 次卡"
+      },
+      "detail": {
+        "it": "valido 6 mesi",
+        "en": "valid 6 months",
+        "zh": "有效期 6 个月"
+      },
+      "price": "100 €"
+    },
+    {
+      "label": {
+        "it": "Pacchetto 20 ingressi",
+        "en": "20-entry pack",
+        "zh": "20 次卡"
+      },
+      "detail": {
+        "it": "valido 6 mesi",
+        "en": "valid 6 months",
+        "zh": "有效期 6 个月"
+      },
+      "price": "190 €"
+    },
+    {
+      "label": {
+        "it": "Ingresso singolo",
+        "en": "Single entry",
+        "zh": "单次入场"
+      },
+      "detail": {
+        "it": "senza iscrizione",
+        "en": "no membership needed",
+        "zh": "无需入会"
+      },
+      "price": "12 €"
+    }
+  ],
+  "notes": [
+    {
+      "it": "Le quote si pagano in anticipo, entro il giorno 10 del mese di riferimento: la quota di partecipazione ogni trimestre, l’iscrizione una volta l’anno.",
+      "en": "Fees are paid in advance, by the 10th of the month they cover: the participation fee every quarter, the membership once a year.",
+      "zh": "费用需提前支付，截止日期为所属月份的 10 日：参与费每季度支付，会员费每年支付。"
+    },
+    {
+      "it": "Se ti iscrivi con un amico o un familiare, avete entrambi il 10% di sconto.",
+      "en": "Sign up with a friend or family member and you both get 10% off.",
+      "zh": "与朋友或家人一起报名，双方各享九折优惠。"
+    }
+  ],
+  "compare": {
+    "title": {
+      "it": "Perché iscriversi al club?",
+      "en": "Why join the club?",
+      "zh": "为什么加入俱乐部？"
+    },
+    "cert": {
+      "it": "Il certificato medico agonistico o non agonistico è obbligatorio.",
+      "en": "A competitive or non-competitive medical certificate is required.",
+      "zh": "必须提供竞技或非竞技体检证明。"
+    },
+    "certTag": {
+      "it": "Per tutti",
+      "en": "For everyone",
+      "zh": "所有人"
+    },
+    "cols": [
+      {
+        "title": {
+          "it": "Iscrizione annuale + quota trimestrale",
+          "en": "Annual membership + quarterly fee",
+          "zh": "年度会员 + 季度费用"
+        },
+        "tag": {
+          "it": "Consigliata",
+          "en": "Recommended",
+          "zh": "推荐"
+        }
+      },
+      {
+        "title": {
+          "it": "Senza iscrizione",
+          "en": "No membership",
+          "zh": "非会员"
+        },
+        "sub": {
+          "it": "Ingresso singolo o pacchetto",
+          "en": "Single entry or pack",
+          "zh": "单次或套票"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "label": {
+          "it": "Copertura assicurazione sportiva",
+          "en": "Sports insurance cover",
+          "zh": "运动保险"
+        },
+        "member": true,
+        "guest": false
+      },
+      {
+        "label": {
+          "it": "Tesseramento Club",
+          "en": "Club membership card",
+          "zh": "俱乐部会员卡"
+        },
+        "member": true,
+        "guest": false
+      },
+      {
+        "label": {
+          "it": "Tesseramento FIBa",
+          "en": "FIBa membership card",
+          "zh": "FIBa 会员卡"
+        },
+        "member": true,
+        "guest": false
+      },
+      {
+        "label": {
+          "it": "Partecipazione al gioco libero*",
+          "en": "Free play*",
+          "zh": "参加自由练习*"
+        },
+        "member": true,
+        "guest": true
+      },
+      {
+        "label": {
+          "it": "Partecipazione ai tornei FIBa e CSI",
+          "en": "Entry to FIBa and CSI tournaments",
+          "zh": "参加 FIBa 和 CSI 比赛"
+        },
+        "member": true,
+        "guest": false
+      },
+      {
+        "label": {
+          "it": "Felpe/magliette/tubo di volano (una tantum) del club per i soci (soggetto a disponibilità)",
+          "en": "Club sweatshirt, T-shirt or tube of shuttles for members, once (while stocks last)",
+          "zh": "会员可获俱乐部卫衣、T恤或一筒羽毛球（一次性，视库存而定）"
+        },
+        "member": true,
+        "guest": false
+      },
+      {
+        "label": {
+          "it": "Sessione gratuita di 30 minuti con un allenatore",
+          "en": "A free 30-minute session with a coach",
+          "zh": "与教练进行一次免费 30 分钟训练"
+        },
+        "member": true,
+        "guest": false
+      },
+      {
+        "label": {
+          "it": "Utilizzo delle racchette e dei volani del club per giocare (soggetto a disponibilità)",
+          "en": "Use of the club’s rackets and shuttles to play (while available)",
+          "zh": "使用俱乐部的球拍和羽毛球（视供应情况而定）"
+        },
+        "member": true,
+        "guest": false
+      }
+    ],
+    "foot": {
+      "it": "* Secondo le regole di rotazione del gioco libero.",
+      "en": "* Following the free play rotation rules.",
+      "zh": "* 遵守自由练习轮换规则。"
+    }
+  }
+}

@@ -1,0 +1,304 @@
+<title>Stormy Weather Homepage Mockup</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preload" href="media/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="shuttle" viewBox="0 0 256 196"><image href="media/shuttle-fiba.png" width="256" height="196"/></symbol></svg>
+<nav class="rally" id="rally" aria-label="Sezioni">
+  <svg aria-hidden="true"><path class="trail" id="rally-trail"/><path class="drawn" id="rally-path"/><use href="#shuttle" id="rally-bird" class="halo" width="38" height="29" x="-19" y="-14.5"/></svg>
+  <ol class="stops" id="rally-stops"></ol>
+</nav>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#top">Stormy Weather<span>.</span></a>
+    <nav class="nav" aria-label="Sezioni">
+      <a href="#orari" data-en="Timetable" data-zh="时间表">Orari</a>
+      <a href="#quote" data-en="Prices" data-zh="价格">Quote</a>
+      <a href="#news" data-en="News" data-zh="新闻">News</a>
+      <a href="#galleria" data-en="Gallery" data-zh="相册">Galleria</a>
+      <a href="#faq" data-en="FAQ" data-zh="常见问题">FAQ</a>
+      <a href="#club" data-en="Club" data-zh="俱乐部">Club</a>
+    </nav>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Lingua / Language / 语言">
+        <button type="button" id="lang-0" aria-pressed="true" lang="it">IT</button>
+        <button type="button" id="lang-1" aria-pressed="false" lang="en">EN</button>
+        <button type="button" id="lang-2" aria-pressed="false" lang="zh">中文</button>
+      </div>
+      <a class="cta serve-link" href="#contatti"><span data-en="Free trial" data-zh="免费试打">Prova gratuita</span><span class="slot"><svg class="sh" viewBox="0 0 256 196" aria-hidden="true"><use href="#shuttle"/></svg></span></a>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <canvas id="stage3d-canvas" class="canvas3d" aria-hidden="true"></canvas>
+    <svg class="sh fly" id="hero-fly" viewBox="0 0 256 196" aria-hidden="true"><use href="#shuttle"/></svg>
+    <span class="label" data-en="(club — Florence &amp; Prato)" data-zh="（俱乐部 — 佛罗伦萨与普拉托）">(club — Firenze &amp; Prato)</span>
+    <h1 data-en='&lt;span class="line"&gt;&lt;span&gt;The only&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span&gt;badminton club&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span&gt;in Florence.&lt;/span&gt;&lt;/span&gt;' data-zh='&lt;span class="line"&gt;&lt;span&gt;佛罗伦萨&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span&gt;唯一的&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span&gt;羽毛球俱乐部。&lt;/span&gt;&lt;/span&gt;'><span class="line"><span>L’unico club</span></span><span class="line"><span>di badminton</span></span><span class="line"><span>a Firenze.</span></span></h1>
+    <div class="stage3d" id="stage3d" hidden role="img" aria-label="Volano e racchetta in 3D">
+      <span class="hint3d" data-en="← drag to spin the shuttle →" data-zh="← 拖动旋转羽毛球 →">← trascina per far girare il volano →</span>
+    </div>
+    <div class="hero-foot">
+      <p data-en="Courses for children and adults, free play and tournaments in five gyms across Florence and Prato. Your first session is free." data-zh="在佛罗伦萨和普拉托的五个体育馆开设少儿和成人课程、自由练习和比赛。第一次试打免费。">Corsi per ragazzi e adulti, gioco libero e tornei in cinque palestre tra Firenze e Prato. La prima prova è gratuita.</p>
+      <a class="serve" id="hero-cta" href="#contatti"><span data-en="Book your free trial" data-zh="预约免费试打">Prenota la prova gratuita</span><span class="slot"><svg class="sh" viewBox="0 0 256 196" aria-hidden="true"><use href="#shuttle"/></svg></span></a>
+    </div>
+  </section>
+
+  <figure class="court" id="court">
+    <svg viewBox="0 0 1500 770" role="img" aria-label="Campo da badminton visto dall'alto con la traiettoria di un volano">
+      <g transform="translate(80,80)">
+        <rect class="ln" pathLength="1" style="animation-delay:0s" x="0" y="0" width="1340" height="610"/>
+        <line class="ln" pathLength="1" style="animation-delay:0.15s" x1="0" y1="46" x2="1340" y2="46"/>
+        <line class="ln" pathLength="1" style="animation-delay:0.15s" x1="0" y1="564" x2="1340" y2="564"/>
+        <line class="ln" pathLength="1" style="animation-delay:0.3s" x1="76" y1="0" x2="76" y2="610"/>
+        <line class="ln" pathLength="1" style="animation-delay:0.3s" x1="1264" y1="0" x2="1264" y2="610"/>
+        <line class="ln" pathLength="1" style="animation-delay:0.45s" x1="472" y1="0" x2="472" y2="610"/>
+        <line class="ln" pathLength="1" style="animation-delay:0.45s" x1="868" y1="0" x2="868" y2="610"/>
+        <line class="ln" pathLength="1" style="animation-delay:0.6s" x1="0" y1="305" x2="472" y2="305"/>
+        <line class="ln" pathLength="1" style="animation-delay:0.6s" x1="868" y1="305" x2="1340" y2="305"/>
+        <line class="ln net" pathLength="1" x1="670" y1="-22" x2="670" y2="632"/>
+        <path class="trace" id="court-path" d="M190 470 L1150 150 L420 120 L1210 500 L560 380 L960 250"/>
+        <g class="shuttle"><use href="#shuttle" class="halo" width="84" height="64" x="-42" y="-32"/><animateMotion id="fly" dur="7s" repeatCount="indefinite" calcMode="linear" rotate="auto-reverse"><mpath href="#court-path"/></animateMotion></g>
+        <text class="dim" x="670" y="-38" text-anchor="middle">13,40 m</text>
+        <text class="dim" x="1362" y="312">6,10</text>
+      </g>
+    </svg>
+    <figcaption>
+      <span data-en="Doubles court, 13.40 × 6.10 m" data-zh="双打场地，13.40 × 6.10 米">Campo da doppio, 13,40 × 6,10 m</span>
+      <span data-en="(mockup: your Instagram match reel goes here)" data-zh="（草稿：这里放 Instagram 比赛视频）">(bozza: qui va il reel delle partite da Instagram)</span>
+    </figcaption>
+  </figure>
+
+  <section class="sec">
+    <span class="label" data-en="What we do (01)" data-zh="我们做什么 (01)">Cosa facciamo (01)</span>
+    <p class="big"><span data-en="We teach, coach and play badminton" data-zh="我们教学、训练、打羽毛球，">Insegniamo, alleniamo e giochiamo a badminton</span> <em data-en="at every age and level, from the first serve to FIBa and CSI tournaments." data-zh="面向各个年龄和水平，从第一次发球到 FIBa 和 CSI 比赛。">a ogni età e livello, dal primo servizio ai tornei FIBa e CSI.</em></p>
+  </section>
+
+  <section class="sec" id="orari">
+    <span class="label" data-en="Timetable (02)" data-zh="时间表 (02)">Orari (02)</span>
+    <div class="stack">
+      <p class="mid" data-en="Nine sessions a week. Tap a row for the address." data-zh="每周九节课。点击一行查看地址。">Nove sessioni a settimana. Tocca una riga per l’indirizzo.</p>
+      <div class="chips" role="group" aria-label="Filtra orari" id="tt-filter">
+        <button type="button" data-f="all" aria-pressed="true" data-en="All" data-zh="全部">Tutti</button>
+        <button type="button" data-f="kids" aria-pressed="false" data-en="Children 5–16" data-zh="少儿 5–16 岁">Ragazzi 5–16</button>
+        <button type="button" data-f="adults" aria-pressed="false" data-en="Adults 16+" data-zh="成人 16 岁以上">Adulti 16+</button>
+      </div>
+      <div class="rows ruled" id="rows"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="corsi">
+    <span class="label" data-en="Courses &amp; services (03)" data-zh="课程与服务 (03)">Corsi e servizi (03)</span>
+    <div class="stack">
+      <p class="mid" data-en="Every evening starts with coaching and ends with matches." data-zh="每晚先训练，再比赛。">Ogni serata comincia con l’allenamento e finisce con le partite.</p>
+      <ul class="lettered ruled" id="courses-list"></ul>
+    </div>
+  </section>
+
+  <dl class="stats ruled">
+    <div><dt data-en="Gyms in Florence and Prato" data-zh="佛罗伦萨和普拉托的体育馆">Palestre tra Firenze e Prato</dt><dd>5</dd></div>
+    <div><dt data-en="Courts" data-zh="场地">Campi</dt><dd>17</dd></div>
+    <div><dt data-en="Sessions a week" data-zh="每周课程">Sessioni a settimana</dt><dd>9</dd></div>
+    <div><dt data-en="Years old to start" data-zh="岁即可开始">Anni per cominciare</dt><dd>5+</dd></div>
+    <div class="points"><dt data-en="Points to win a game" data-zh="每局获胜所需分数">Punti per vincere un set</dt><dd>15</dd></div>
+  </dl>
+
+  <section class="sec" id="iscrizione">
+    <span class="label" data-en="How to join (04)" data-zh="如何加入 (04)">Come iscriversi (04)</span>
+    <div class="stack">
+      <p class="mid" data-en="Four steps, from first try to membership." data-zh="从试打到入会，只需四步。">Quattro passi, dalla prova all’iscrizione.</p>
+      <ol class="steps ruled">
+        <li><span class="n mono">01</span><h3 data-en="Free trial" data-zh="免费试打">Prova gratuita</h3><p data-en="No form and no certificate. Just message us to pick a session." data-zh="无需表格，无需证明。给我们发消息选择时段即可。">Nessun modulo e nessun certificato. Basta scriverci per scegliere la sessione.</p></li>
+        <li><span class="n mono">02</span><h3 data-en="Medical certificate" data-zh="体检证明">Certificato medico</h3><p data-en="A sports medical certificate is required to play. We have an agreement with Synlab." data-zh="打球需要运动体检证明。我们与 Synlab 有合作。">Per giocare serve il certificato medico sportivo. Siamo in convenzione con Synlab.</p></li>
+        <li><span class="n mono">03</span><h3 data-en="Online form" data-zh="在线表格">Modulo online</h3><p data-en="Fill in the membership form. It takes a few minutes." data-zh="填写会员登记表，只需几分钟。">Compila il modulo di tesseramento. Bastano pochi minuti.</p></li>
+        <li><span class="n mono">04</span><h3 data-en="Quarterly fee" data-zh="季度费用">Quota trimestrale</h3><p data-en="Pay by instant bank transfer or cash, one quarter at a time." data-zh="通过即时银行转账或现金支付，每次付一个季度。">Paga con bonifico istantaneo o in contanti, un trimestre alla volta.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="quote">
+    <span class="label" data-en="Prices (05)" data-zh="价格 (05)">Quote (05)</span>
+    <div class="stack">
+      <p class="mid" data-en="The quarterly plan is the best value. We don’t rent courts." data-zh="季度套餐最划算。我们不出租场地。">La formula trimestrale è la più conveniente. Non affittiamo campi.</p>
+      <ul class="prices ruled" id="prices-list"></ul>
+      <div id="prices-notes" class="stack" style="gap:.6rem"></div>
+      <div class="cmp" id="prices-compare"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="news">
+    <span class="label" data-en="News (06)" data-zh="新闻 (06)">News (06)</span>
+    <div class="stack">
+      <p class="mid" data-en="Tournaments, results and club events." data-zh="比赛、成绩和俱乐部活动。">Tornei, risultati ed eventi del club.</p>
+      <div class="news-cols">
+        <div><h3 class="ruled" data-en="Coming up" data-zh="即将举行">In arrivo</h3><ul class="news" id="news-up"></ul></div>
+        <div><h3 class="ruled" data-en="Recent" data-zh="近期">Recenti</h3><ul class="news" id="news-past"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="galleria">
+    <span class="label" data-en="Gallery (07)" data-zh="相册 (07)">Galleria (07)</span>
+    <div class="stack">
+      <p class="mid" data-en="Photos and videos from courts, tournaments and events." data-zh="来自球场、比赛和活动的照片与视频。">Foto e video da campi, tornei ed eventi.</p>
+      <div class="gal-bar">
+        <div class="chips" role="group" aria-label="Categoria" id="gal-cats"></div>
+        <div class="right-ctl">
+          <select class="sel" id="gal-col" aria-label="Raccolta"></select>
+          <select class="sel" id="gal-sort" aria-label="Ordine">
+            <option value="new" data-en="Newest first" data-zh="最新优先">Più recenti</option>
+            <option value="old" data-en="Oldest first" data-zh="最早优先">Meno recenti</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <button type="button" class="more-btn" id="gal-more"></button>
+      <p class="note" data-en="Mockup: coloured tiles stand in for your photos. Videos play from the club’s YouTube channel." data-zh="草稿：彩色方块代替你们的照片。视频来自俱乐部的 YouTube 频道。">Bozza: i riquadri colorati sostituiscono le vostre foto. I video si guardano dal canale YouTube del club.</p>
+
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <span class="label" data-en="FAQ (08)" data-zh="常见问题 (08)">FAQ (08)</span>
+    <div class="stack">
+      <p class="mid" data-en="Answers to the questions we hear most." data-zh="最常见问题的解答。">Le risposte alle domande più frequenti.</p>
+      <input class="search" id="faq-q" type="search" placeholder="Cerca una domanda" aria-label="Cerca nelle FAQ">
+      <div class="faq ruled" id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="club">
+    <span class="label" data-en="The club (09)" data-zh="俱乐部 (09)">Il club (09)</span>
+    <div class="stack">
+      <p class="mid" data-en="Our history and the documents that govern the club." data-zh="我们的历史，以及规范俱乐部的文件。">La nostra storia e i documenti che regolano il club.</p>
+      <p class="history"><span data-en="A.S.D. Stormy Weather Florence Badminton Club is an amateur sports association affiliated with FIBa, with training in Florence and Prato." data-zh="A.S.D. Stormy Weather Florence Badminton Club 是隶属于 FIBa 的业余体育协会，在佛罗伦萨和普拉托开展训练。">A.S.D. Stormy Weather Florence Badminton Club è un’associazione sportiva dilettantistica affiliata alla FIBa, con allenamenti a Firenze e Prato.</span> <a class="story-link" href="storia.html" data-en="Read our story →" data-zh="阅读我们的故事 →">Leggi la nostra storia →</a></p>
+      <ul class="docs ruled">
+        <li id="storia"><h3><a class="doc-link" href="storia.html" data-en="Club history →" data-zh="俱乐部历史 →">Storia del club →</a></h3><span class="file mono" data-en="Page · IT / EN / 中文" data-zh="页面 · IT / EN / 中文">Pagina · IT / EN / 中文</span><p data-en="How the club began in 1988, the difficult years and how it grew from 6 to 60 members." data-zh="俱乐部如何于 1988 年创立、度过艰难岁月，以及会员如何从 6 人增长到 60 人。">Come è nato il club nel 1988, gli anni difficili e come è passato da 6 a 60 tesserati.</p>
+          <div class="doc-actions"><a class="pdf dl" href="storia.html" data-en="Read the story →" data-zh="阅读俱乐部故事 →">Leggi la storia →</a></div></li>
+        <li id="statuto"><h3><a class="doc-link" href="statuto.html" data-en="Constitution (Statuto) →" data-zh="章程 (Statuto) →">Statuto →</a></h3><span class="file mono" data-en="Page · 28 articles" data-zh="页面 · 28 条">Pagina · 28 articoli</span><p data-en="The association’s aims, membership rules and governing bodies. Full text in Italian, approved on 4 March 2024." data-zh="协会宗旨、会员规则和管理机构。意大利语全文，2024 年 3 月 4 日通过。">Scopi dell’associazione, regole per i soci e organi direttivi. Testo integrale approvato il 4 marzo 2024.</p>
+          <div class="doc-actions"><a class="pdf dl" href="statuto.html" data-en="Read the statute →" data-zh="阅读章程 →">Leggi lo statuto →</a></div></li>
+        <li id="privacy"><h3><a class="doc-link" href="privacy.html" data-en="Privacy notice (GDPR) →" data-zh="隐私声明（GDPR）→">Informativa privacy (GDPR) →</a></h3><span class="file mono" data-en="Page · IT / EN / 中文" data-zh="页面 · IT / EN / 中文">Pagina · IT / EN / 中文</span><p data-en="How we handle the personal data sent through the website and the contact form, under Article 13 of the GDPR." data-zh="根据 GDPR 第 13 条，说明我们如何处理通过网站和联系表单提交的个人数据。">Come trattiamo i dati personali inviati tramite il sito e il modulo di contatto, ai sensi dell’art. 13 del GDPR.</p>
+          <div class="doc-actions"><a class="pdf dl" href="privacy.html" data-en="Read the privacy notice →" data-zh="阅读隐私声明 →">Leggi l’informativa →</a></div></li>
+        <li id="safeguarding">
+          <h3 data-en="Safeguarding" data-zh="安全保障与未成年人保护">Safeguarding e tutela dei minori</h3>
+          <span class="file mono" data-en="PDF · 10 pages" data-zh="PDF · 10 页">PDF · 10 pagine</span>
+          <p data-en="Our organisational and control model for sports activities (Rev01, 16 December 2024): members’ rights, protection of minors, prohibited behaviour and how to make a report." data-zh="体育活动组织与控制模型（Rev01，2024 年 12 月 16 日）：会员权利、未成年人保护、禁止行为以及如何举报。">Modello organizzativo e di controllo dell’attività sportiva (Rev01, 16 dicembre 2024): diritti dei tesserati, tutela dei minori, comportamenti vietati e come fare una segnalazione.</p>
+          <div class="sg-contact">
+            <h4 data-en="Safeguarding officer" data-zh="安全保障负责人">Responsabile safeguarding</h4>
+            <p data-en="Handles reports and protects our members." data-zh="负责处理举报并保护会员。">Gestisce le segnalazioni e la tutela dei tesserati.</p>
+            <p class="who"><span>Tommaso Cappiello</span> · <a href="mailto:toscana@badmintonitalia.net">toscana@badmintonitalia.net</a></p>
+          </div>
+          <div class="doc-actions"><a class="pdf dl" href="media/modello-organizzativo-safeguarding.pdf" download="Modello-organizzativo-safeguarding-Stormy-Weather.pdf" data-en="Download the model (PDF in Italian, 10 pages) ↓" data-zh="下载模型（意大利语 PDF，10 页）↓">Scarica il modello (PDF, 10 pagine) ↓</a><a class="pdf" href="media/modello-organizzativo-safeguarding.pdf" target="_blank" rel="noopener" data-en="Open in a new tab ↗" data-zh="在新标签页打开 ↗">Apri in una nuova scheda ↗</a></div>
+        </li>
+        <li id="regolamento">
+          <h3><a class="doc-link" href="regolamento.html" data-en="Regolamento per Atleti e Genitori →" data-zh="运动员与家长守则 (Regolamento) →">Regolamento per Atleti e Genitori →</a></h3>
+          <span class="file mono" data-en="16 sections · IT / EN / 中文" data-zh="16 节 · IT / EN / 中文">16 sezioni · IT / EN / 中文</span>
+          <p data-en="The rules on conduct, attendance, safety and fees that athletes, parents and companions accept when they take part in club activities. Available in Italian, English and Chinese." data-zh="运动员、家长和陪同人员参加俱乐部活动时须遵守的关于行为、出勤、安全和费用的规定。提供意大利语、英语和中文版本。">Le regole su comportamento, presenza, sicurezza e quote che atleti, genitori e accompagnatori accettano partecipando alle attività del club. Disponibile in italiano, inglese e cinese.</p>
+          <div class="doc-actions"><a class="pdf dl" href="regolamento.html" data-en="Read the Regolamento →" data-zh="阅读守则 →">Leggi il Regolamento →</a></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec">
+    <span class="label" data-en="With" data-zh="合作">Con</span>
+    <ul class="with" id="with">
+      <li style="--i:0"><span class="t">CONI</span></li>
+      <li style="--i:1"><span class="t">FIBa</span></li>
+      <li style="--i:2"><span class="t">CSI Firenze</span></li>
+      <li style="--i:3"><span class="t">Comune di Firenze</span></li>
+      <li style="--i:4"><span class="t">Synlab</span></li>
+      <li style="--i:5"><span class="t">La Nazione</span></li>
+    </ul>
+  </section>
+
+  <section class="sec contact" id="contatti">
+    <span class="label" data-en="Contact (10)" data-zh="联系我们 (10)">Contatti (10)</span>
+    <div class="stack">
+      <h2><span data-en="Want to try? The first time is" data-zh="想试试吗？第一次">Vuoi provare? La prima volta è</span> <em data-en="free." data-zh="免费。">gratis.</em></h2>
+      <nav class="social" aria-label="Social">
+        <span class="caps" data-en="Follow us" data-zh="关注我们">Seguici</span>
+        <a href="https://www.instagram.com/stormy.weather.firenze.bc/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.facebook.com/FirenzeBadminton" target="_blank" rel="noopener">Facebook ↗</a>
+        <a href="https://www.youtube.com/@StormyWeather-bad" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="https://www.tiktok.com/@shekhar_badminton.hub" target="_blank" rel="noopener">TikTok ↗</a>
+      </nav>
+
+      <p class="cform-intro" data-en="Fill in the form and we’ll get back to you to book your trial." data-zh="填写表格，我们会联系你安排试打。">Compila il modulo e ti ricontattiamo per fissare la prova.</p>
+      <form class="cform" id="cform" novalidate>
+        <label class="fld" for="cf-name"><span data-en="Full name *" data-zh="姓名 *">Nome e cognome *</span><input id="cf-name" name="full_name" type="text" autocomplete="name" maxlength="120" required></label>
+        <label class="fld" for="cf-email"><span data-en="Email *" data-zh="电子邮箱 *">Email *</span><input id="cf-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" required></label>
+        <label class="fld" for="cf-phone"><span data-en="Phone or WhatsApp" data-zh="电话或 WhatsApp">Telefono o WhatsApp</span><input id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40"><small data-en="Optional. Quicker if you’d like a call or a message." data-zh="选填。如希望电话或消息联系会更快。">Facoltativo. È più rapido se preferisci una chiamata o un messaggio.</small></label>
+        <label class="fld" for="cf-interest"><span data-en="What are you interested in? *" data-zh="你对什么感兴趣？ *">Cosa ti interessa? *</span>
+          <select id="cf-interest" name="interest" required>
+            <option value="" data-en="Choose…" data-zh="请选择…">Scegli…</option>
+            <option value="trial" data-en="Free trial" data-zh="免费试打">Prova gratuita</option>
+            <option value="kids_course" data-en="Children’s course (5–16)" data-zh="少儿课程（5–16 岁）">Corso ragazzi (5–16)</option>
+            <option value="adults_course" data-en="Adults and beginners" data-zh="成人与初学者">Adulti e principianti</option>
+            <option value="free_play" data-en="Free play" data-zh="自由练习">Gioco libero</option>
+            <option value="tournaments" data-en="Tournaments" data-zh="比赛">Tornei</option>
+            <option value="stringing" data-en="Racket stringing" data-zh="穿线服务">Incordatura</option>
+            <option value="other" data-en="Something else" data-zh="其他">Altro</option>
+          </select></label>
+        <fieldset class="full" id="cf-who"><legend data-en="Who is it for? *" data-zh="为谁报名？ *">Per chi è? *</legend>
+          <div class="opts">
+            <label><input type="radio" name="for_whom" value="self"><span data-en="For me (16+)" data-zh="我自己（16 岁以上）">Per me (16+)</span></label>
+            <label><input type="radio" name="for_whom" value="child"><span data-en="For my child (5–16)" data-zh="我的孩子（5–16 岁）">Per mio figlio o mia figlia (5–16)</span></label>
+          </div></fieldset>
+        <label class="fld" for="cf-age" id="cf-age-wrap" hidden><span data-en="Child’s age" data-zh="孩子年龄">Età del ragazzo o della ragazza</span><input id="cf-age" name="child_age" type="number" inputmode="numeric" min="5" max="16"><small data-en="So we can suggest the right group. We don’t ask for the child’s name." data-zh="以便推荐合适的组别。我们不需要孩子的姓名。">Per consigliarti il gruppo giusto. Non chiediamo il nome del minore.</small></label>
+        <fieldset class="full"><legend data-en="Level" data-zh="水平">Livello</legend>
+          <div class="opts">
+            <label><input type="radio" name="level" value="never"><span data-en="Never played" data-zh="从未打过">Mai giocato</span></label>
+            <label><input type="radio" name="level" value="beginner"><span data-en="Beginner" data-zh="初学者">Principiante</span></label>
+            <label><input type="radio" name="level" value="intermediate"><span data-en="Intermediate" data-zh="中级">Intermedio</span></label>
+            <label><input type="radio" name="level" value="competitive"><span data-en="Competitive" data-zh="竞技">Agonista</span></label>
+          </div></fieldset>
+        <fieldset class="full"><legend data-en="Which gyms suit you?" data-zh="哪些体育馆方便？">Quali palestre ti sono comode?</legend>
+          <div class="opts">
+            <label><input type="checkbox" name="gyms" value="Manzoni"><span>Manzoni</span></label>
+            <label><input type="checkbox" name="gyms" value="Buontalenti"><span>Buontalenti</span></label>
+            <label><input type="checkbox" name="gyms" value="Dante"><span>Dante</span></label>
+            <label><input type="checkbox" name="gyms" value="Galileo Galilei"><span>Galileo Galilei</span></label>
+            <label><input type="checkbox" name="gyms" value="Valentini"><span>Valentini (Prato)</span></label>
+          </div></fieldset>
+        <label class="fld full" for="cf-msg"><span data-en="Message" data-zh="留言">Messaggio</span><textarea id="cf-msg" name="message" maxlength="2000"></textarea></label>
+        <label class="hp" aria-hidden="true">Website<input type="text" name="website" id="cf-hp" tabindex="-1" autocomplete="off"></label>
+        <label class="check full" id="cf-privacy-wrap"><input type="checkbox" id="cf-privacy" name="privacy_ack" required><span data-en='I have read the &lt;a href="privacy.html" target="_blank"&gt;privacy notice&lt;/a&gt;. *' data-zh='我已阅读&lt;a href="privacy.html" target="_blank"&gt;隐私声明&lt;/a&gt;。 *'>Ho letto l’<a href="privacy.html" target="_blank">informativa privacy</a>. *</span></label>
+        <label class="check full"><input type="checkbox" id="cf-mkt" name="marketing_consent"><span data-en="Email me about new courses, openings, discounts and club events. I can unsubscribe at any time." data-zh="通过电子邮件向我发送新课程、名额、优惠和俱乐部活动的信息。我可以随时退订。">Voglio ricevere via email novità su nuovi corsi, posti disponibili, sconti ed eventi del club. Posso annullare l’iscrizione quando voglio.</span></label>
+        <button type="submit" class="send" id="cf-send" data-en="Send request" data-zh="发送">Invia richiesta</button>
+        <p class="fstatus" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+      <div class="fdone" id="cf-done" hidden tabindex="-1">
+        <h3 data-en="Thanks, we’ve got your request." data-zh="谢谢，我们已收到你的请求。">Grazie, abbiamo ricevuto la tua richiesta.</h3>
+        <p data-en="We’ll contact you to arrange your trial. If it’s urgent, message us on WhatsApp." data-zh="我们会联系你安排试打。如有急事，请通过 WhatsApp 联系我们。">Ti ricontattiamo per organizzare la prova. Se è urgente, scrivici su WhatsApp.</p>
+        <p class="draft" id="cf-demo" hidden data-en="Mockup: nothing was saved. On the live site this request goes to the club database." data-zh="草稿：未保存任何数据。正式网站上，此请求会存入俱乐部数据库。">Bozza: non è stato salvato nulla. Sul sito vero la richiesta va nel database del club.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span class="foot-club">
+      <span>A.S.D. Stormy Weather Florence Badminton Club</span>
+      <span class="foot-c"><span class="caps">WhatsApp</span> <span class="v" id="wa">320 199 2219</span> <button type="button" class="copy" data-copy="wa" data-en="Copy" data-zh="复制">Copia</button></span>
+      <span class="foot-c"><span class="caps">Email</span> <span class="v" id="em">stormy.weather.fbc@gmail.com</span> <button type="button" class="copy" data-copy="em" data-en="Copy" data-zh="复制">Copia</button></span>
+    </span>
+    <span><a href="statuto.html" data-en="Constitution" data-zh="章程">Statuto</a> · <a href="privacy.html" data-en="Privacy" data-zh="隐私">Privacy</a> · <a href="#safeguarding" data-en="Safeguarding" data-zh="安全保障">Safeguarding</a> · <a href="regolamento.html" data-en="Rules" data-zh="守则">Regolamento</a> · <a href="https://www.instagram.com/stormy.weather.firenze.bc/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/FirenzeBadminton" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/@StormyWeather-bad" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@shekhar_badminton.hub" target="_blank" rel="noopener">TikTok</a> · <a href="https://app.pagescms.org" target="_blank" rel="noopener" data-en="Volunteer area ↗" data-zh="志愿者后台 ↗">Area volontari ↗</a></span>
+  </footer>
+</div>
+
+<dialog class="lb" id="lb" aria-label="Media">
+  <div class="media" id="lb-media"></div>
+  <div class="bar">
+    <div><h3 id="lb-title"></h3><p class="meta" id="lb-meta"></p><a class="yt-link" id="lb-yt" href="#" target="_blank" rel="noopener" hidden data-en="Watch on YouTube ↗" data-zh="在 YouTube 上观看 ↗">Guarda su YouTube ↗</a></div>
+    <div class="nav-btns">
+      <button type="button" id="lb-prev" aria-label="←">←</button>
+      <button type="button" id="lb-next" aria-label="→">→</button>
+      <button type="button" id="lb-close" data-en="Close" data-zh="关闭">Chiudi</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/site.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="js/scene3d.js" defer></script>
+

@@ -1,0 +1,121 @@
+{
+  "sessions": [
+    {
+      "d": [
+        "Mar",
+        "Tue",
+        "周二"
+      ],
+      "t": "19:30–21:00",
+      "v": "Palestra Manzoni",
+      "q": "Q5",
+      "g": "kids",
+      "a": "Via Giovanni Sgambati 12, Firenze",
+      "c": 2
+    },
+    {
+      "d": [
+        "Mar",
+        "Tue",
+        "周二"
+      ],
+      "t": "21:00–23:00",
+      "v": "Palestra Manzoni",
+      "q": "Q5",
+      "g": "adults",
+      "a": "Via Giovanni Sgambati 12, Firenze",
+      "c": 2
+    },
+    {
+      "d": [
+        "Mar",
+        "Tue",
+        "周二"
+      ],
+      "t": "21:00–23:00",
+      "v": "Palestra Buontalenti",
+      "q": "Q4",
+      "g": "adults",
+      "a": "Via di S. Bartolo a Cintoia 19A, Firenze",
+      "c": 4
+    },
+    {
+      "d": [
+        "Mer",
+        "Wed",
+        "周三"
+      ],
+      "t": "19:00–20:30",
+      "v": "Palestra Dante",
+      "q": "Q5",
+      "g": "adults",
+      "a": "Via Puccinotti 55/57, Firenze",
+      "c": 2
+    },
+    {
+      "d": [
+        "Gio",
+        "Thu",
+        "周四"
+      ],
+      "t": "16:45–18:00",
+      "v": "Palestra Dante",
+      "q": "Q5",
+      "g": "kids",
+      "a": "Via Puccinotti 55/57, Firenze",
+      "c": 2
+    },
+    {
+      "d": [
+        "Sab",
+        "Sat",
+        "周六"
+      ],
+      "t": "18:30–20:00",
+      "v": "Palestra Galileo Galilei",
+      "q": "Q4",
+      "g": "kids",
+      "a": "Via del Filarete 17, Firenze",
+      "c": 4
+    },
+    {
+      "d": [
+        "Sab",
+        "Sat",
+        "周六"
+      ],
+      "t": "20:00–21:30",
+      "v": "Palestra Galileo Galilei",
+      "q": "Q4",
+      "g": "adults",
+      "a": "Via del Filarete 17, Firenze",
+      "c": 4
+    },
+    {
+      "d": [
+        "Dom",
+        "Sun",
+        "周日"
+      ],
+      "t": "18:00–19:30",
+      "v": "Palestra Valentini",
+      "q": "Prato",
+      "g": "kids",
+      "a": "Via F. Baldanzi 18, Prato",
+      "c": 5
+    },
+    {
+      "d": [
+        "Dom",
+        "Sun",
+        "周日"
+      ],
+      "t": "19:30–21:30",
+      "v": "Palestra Valentini",
+      "q": "Prato",
+      "g": "adults",
+      "a": "Via F. Baldanzi 18, Prato",
+      "c": 5
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "note": "Informativa privacy (art. 13 GDPR) for the website and contact form. The Italian text is the official one; EN and ZH are courtesy translations. Keep 'version' equal to CF.version in js/site.js (saved with each contact request). Review with the owner before changing; see docs/CLUB_FACTS.md open points.",
+  "version": "2026-11-v3",
+  "updated": {
+    "it": "30 novembre 2026",
+    "en": "30 November 2026",
+    "zh": "2026 年 11 月 30 日"
+  },
+  "title": {
+    "it": "Informativa sulla privacy",
+    "en": "Privacy notice",
+    "zh": "隐私声明"
+  },
+  "intro": {
+    "it": "Ai sensi dell’articolo 13 del Regolamento (UE) 2016/679 (“GDPR”) e del D.Lgs. 196/2003, come modificato dal D.Lgs. 101/2018, ti spieghiamo come trattiamo i dati personali che ci fornisci tramite questo sito e il modulo di contatto.",
+    "en": "Under Article 13 of Regulation (EU) 2016/679 (“GDPR”) and Italian Legislative Decree 196/2003, as amended by Legislative Decree 101/2018, this notice explains how we process the personal data you give us through this website and its contact form.",
+    "zh": "根据欧盟第 2016/679 号条例（“GDPR”）第 13 条以及经第 101/2018 号法令修订的意大利第 196/2003 号法令，本声明说明我们如何处理你通过本网站及联系表单提供的个人数据。"
+  },
+  "sections": [
+    {
+      "h": {
+        "it": "Titolare del trattamento",
+        "en": "Data controller",
+        "zh": "数据控制者"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Il titolare del trattamento è A.S.D. Stormy Weather Florence Badminton Club, con sede in via G.B. Vico 19, 50136 Firenze, codice fiscale 94028730482, in persona del legale rappresentante pro tempore.",
+            "en": "The data controller is A.S.D. Stormy Weather Florence Badminton Club, Via G.B. Vico 19, 50136 Florence, Italy, tax code 94028730482, represented by its legal representative for the time being.",
+            "zh": "数据控制者为 A.S.D. Stormy Weather Florence Badminton Club，地址：意大利佛罗伦萨 Via G.B. Vico 19, 50136，税号 94028730482，由其现任法定代表人代表。"
+          }
+        },
+        {
+          "p": {
+            "it": "Per qualsiasi domanda sulla privacy puoi scriverci a stormy.weather.fbc@gmail.com oppure via PEC a swf-badminton@pec.it. L’associazione non ha nominato un responsabile della protezione dei dati (DPO), perché non è obbligata a farlo.",
+            "en": "For any privacy question, write to stormy.weather.fbc@gmail.com or by certified email (PEC) to swf-badminton@pec.it. The association has not appointed a data protection officer (DPO), as it is not required to.",
+            "zh": "如有任何隐私问题，请发送邮件至 stormy.weather.fbc@gmail.com，或通过认证电子邮件（PEC）发送至 swf-badminton@pec.it。本协会无须任命数据保护官（DPO），因此未作任命。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Quali dati raccogliamo",
+        "en": "What data we collect",
+        "zh": "我们收集哪些数据"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Tramite il modulo di contatto raccogliamo solo i dati che ci servono per rispondere:",
+            "en": "Through the contact form we collect only the data we need to reply:",
+            "zh": "通过联系表单，我们只收集回复你所需的数据："
+          }
+        },
+        {
+          "ul": [
+            {
+              "it": "Dati obbligatori: nome e cognome, indirizzo email, cosa ti interessa (per esempio prova gratuita o corso ragazzi), per chi è la richiesta (per te o per tuo figlio/tua figlia).",
+              "en": "Required: full name, email address, what you are interested in (for example a free trial or the children’s course), and who the request is for (you or your child).",
+              "zh": "必填：姓名、电子邮箱、感兴趣的项目（例如免费试打或少儿课程），以及为谁报名（本人或子女）。"
+            },
+            {
+              "it": "Dati facoltativi: numero di telefono o WhatsApp, età del ragazzo o della ragazza (solo se la richiesta riguarda un minore), livello di gioco, palestre preferite, testo del messaggio.",
+              "en": "Optional: phone or WhatsApp number, the child’s age (only if the request is about a minor), playing level, preferred gyms, your message.",
+              "zh": "选填：电话或 WhatsApp 号码、孩子的年龄（仅当申请涉及未成年人时）、水平、偏好的体育馆、留言内容。"
+            },
+            {
+              "it": "Scelte sul consenso: la conferma di aver letto questa informativa, l’eventuale consenso a ricevere comunicazioni promozionali via email, la versione dell’informativa che hai letto e la data e l’ora dell’invio.",
+              "en": "Consent choices: your confirmation that you have read this notice, your consent (if given) to receive promotional emails, the version of the notice you read, and the date and time you sent the form.",
+              "zh": "同意选项：你已阅读本声明的确认、（如有）接收推广邮件的同意、你所阅读的声明版本，以及提交表单的日期和时间。"
+            },
+            {
+              "it": "Dati tecnici: la lingua in cui hai compilato il modulo. Inoltre, come per qualsiasi sito, il fornitore che lo ospita (Cloudflare) tratta l’indirizzo IP e i dati tecnici della connessione necessari a mostrarti le pagine e a proteggere il sito da attacchi e abusi.",
+              "en": "Technical data: the language you used to fill in the form. Also, as with any website, our hosting provider (Cloudflare) processes your IP address and the technical connection data needed to deliver the pages and to protect the site from attacks and abuse.",
+              "zh": "技术数据：你填写表单时使用的语言。此外，与任何网站一样，我们的托管服务商（Cloudflare）会处理你的 IP 地址以及显示网页、保护网站免受攻击和滥用所需的技术连接数据。"
+            }
+          ]
+        },
+        {
+          "p": {
+            "it": "Non chiediamo dati relativi alla salute né il nome dei minori. Ti preghiamo di non inserirli nel campo messaggio.",
+            "en": "We do not ask for health data or the names of minors. Please do not include them in your message.",
+            "zh": "我们不收集健康数据，也不收集未成年人的姓名。请不要在留言中填写这些信息。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Finalità e basi giuridiche",
+        "en": "Purposes and legal bases",
+        "zh": "处理目的与法律依据"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Usiamo i tuoi dati solo per le finalità indicate qui sotto, ciascuna con la propria base giuridica.",
+            "en": "We use your data only for the purposes below, each with its own legal basis.",
+            "zh": "我们仅为以下目的使用你的数据，每项目的均有相应的法律依据。"
+          }
+        },
+        {
+          "table": {
+            "head": [
+              {
+                "it": "Finalità",
+                "en": "Purpose",
+                "zh": "目的"
+              },
+              {
+                "it": "Base giuridica (art. 6 GDPR)",
+                "en": "Legal basis (Art. 6 GDPR)",
+                "zh": "法律依据（GDPR 第 6 条）"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "it": "Rispondere alla tua richiesta, organizzare la prova gratuita e darti informazioni su corsi, orari e iscrizione",
+                  "en": "Replying to your request, arranging the free trial and giving you information on courses, times and membership",
+                  "zh": "回复你的咨询、安排免费试打，并提供课程、时间和入会信息"
+                },
+                {
+                  "it": "Misure precontrattuali adottate su tua richiesta (art. 6.1.b)",
+                  "en": "Steps taken at your request before entering into an agreement (Art. 6(1)(b))",
+                  "zh": "应你要求在签订协议前采取的措施（第 6(1)(b) 条）"
+                }
+              ],
+              [
+                {
+                  "it": "Inviarti via email novità su nuovi corsi, posti disponibili, sconti ed eventi del club",
+                  "en": "Emailing you news about new courses, available places, discounts and club events",
+                  "zh": "通过电子邮件向你发送新课程、空余名额、优惠和俱乐部活动的消息"
+                },
+                {
+                  "it": "Il tuo consenso, facoltativo e revocabile in qualsiasi momento (art. 6.1.a)",
+                  "en": "Your consent, which is optional and can be withdrawn at any time (Art. 6(1)(a))",
+                  "zh": "你的同意，可自愿选择并可随时撤回（第 6(1)(a) 条）"
+                }
+              ],
+              [
+                {
+                  "it": "Proteggere il sito e il modulo da spam, attacchi e abusi",
+                  "en": "Protecting the site and the form from spam, attacks and abuse",
+                  "zh": "保护网站和表单免受垃圾信息、攻击和滥用"
+                },
+                {
+                  "it": "Legittimo interesse dell’associazione alla sicurezza dei propri sistemi (art. 6.1.f)",
+                  "en": "The association’s legitimate interest in keeping its systems secure (Art. 6(1)(f))",
+                  "zh": "本协会维护其系统安全的正当利益（第 6(1)(f) 条）"
+                }
+              ],
+              [
+                {
+                  "it": "Rispettare obblighi di legge e, se necessario, difendere i diritti dell’associazione",
+                  "en": "Complying with legal obligations and, if necessary, defending the association’s rights",
+                  "zh": "履行法律义务，并在必要时维护本协会的权利"
+                },
+                {
+                  "it": "Obbligo legale (art. 6.1.c) e legittimo interesse (art. 6.1.f)",
+                  "en": "Legal obligation (Art. 6(1)(c)) and legitimate interest (Art. 6(1)(f))",
+                  "zh": "法律义务（第 6(1)(c) 条）及正当利益（第 6(1)(f) 条）"
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "p": {
+            "it": "Non usiamo i tuoi dati per decisioni automatizzate né per attività di profilazione.",
+            "en": "We do not use your data for automated decision-making or profiling.",
+            "zh": "我们不会将你的数据用于自动化决策或用户画像。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Conferimento dei dati",
+        "en": "Providing your data",
+        "zh": "提供数据"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "I campi contrassegnati con l’asterisco (*) sono necessari per rispondere alla tua richiesta: senza di essi non possiamo ricontattarti. Gli altri campi sono facoltativi e ci aiutano solo a consigliarti meglio.",
+            "en": "Fields marked with an asterisk (*) are needed to answer your request: without them we cannot get back to you. The other fields are optional and only help us advise you better.",
+            "zh": "带星号（*）的字段是回复你所必需的：缺少这些信息我们无法联系你。其他字段为选填，仅帮助我们更好地为你提供建议。"
+          }
+        },
+        {
+          "p": {
+            "it": "Il consenso alle comunicazioni promozionali è del tutto facoltativo. Se non lo dai, rispondiamo comunque alla tua richiesta e puoi partecipare alla prova gratuita.",
+            "en": "Consent to promotional emails is entirely optional. If you don’t give it, we will still answer your request and you can still come to the free trial.",
+            "zh": "是否同意接收推广邮件完全自愿。即使不同意，我们仍会回复你的咨询，你也可以参加免费试打。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Minori",
+        "en": "Minors",
+        "zh": "未成年人"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Il modulo è riservato ai maggiorenni. Se la richiesta riguarda un ragazzo o una ragazza sotto i 18 anni, il modulo deve essere compilato da un genitore o da chi esercita la responsabilità genitoriale. In questo caso raccogliamo i dati di contatto dell’adulto e, se indicata, soltanto l’età del minore, per consigliare il gruppo adatto.",
+            "en": "The form is for adults only. If the request is about someone under 18, a parent or legal guardian must fill it in. In that case we collect the adult’s contact details and, if given, only the child’s age, so we can suggest the right group.",
+            "zh": "本表单仅限成年人填写。如申请涉及 18 岁以下的未成年人，须由父母或法定监护人填写。此时我们只收集成年人的联系方式，以及（如填写）孩子的年龄，以便推荐合适的组别。"
+          }
+        },
+        {
+          "p": {
+            "it": "Se ci accorgiamo di aver ricevuto dati inviati direttamente da un minore, senza il coinvolgimento di un genitore, li cancelliamo.",
+            "en": "If we find that a minor has sent us data directly, without a parent’s involvement, we delete it.",
+            "zh": "如发现未成年人在没有父母参与的情况下直接向我们提交了数据，我们将予以删除。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Tempi di conservazione",
+        "en": "How long we keep data",
+        "zh": "数据保存期限"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Conserviamo i dati solo per il tempo necessario alla finalità per cui li abbiamo raccolti.",
+            "en": "We keep data only for as long as the purpose it was collected for requires.",
+            "zh": "我们仅在实现收集目的所需的期间内保存数据。"
+          }
+        },
+        {
+          "table": {
+            "head": [
+              {
+                "it": "Dati",
+                "en": "Data",
+                "zh": "数据"
+              },
+              {
+                "it": "Per quanto tempo",
+                "en": "How long",
+                "zh": "保存期限"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "it": "Richieste di contatto di chi non si iscrive",
+                  "en": "Contact requests from people who do not join",
+                  "zh": "未入会者的联系申请"
+                },
+                {
+                  "it": "12 mesi dall’invio della richiesta, poi vengono cancellate",
+                  "en": "12 months from when the request was sent, then deleted",
+                  "zh": "自提交之日起 12 个月，之后删除"
+                }
+              ],
+              [
+                {
+                  "it": "Richieste di chi diventa socio",
+                  "en": "Requests from people who become members",
+                  "zh": "成为会员者的申请"
+                },
+                {
+                  "it": "Fino all’iscrizione; da quel momento i dati sono trattati secondo l’informativa per i soci",
+                  "en": "Until membership starts; from then on the data is handled under the members’ privacy notice",
+                  "zh": "保存至入会为止；此后按会员隐私声明处理"
+                }
+              ],
+              [
+                {
+                  "it": "Consenso alle comunicazioni promozionali",
+                  "en": "Consent to promotional emails",
+                  "zh": "接收推广邮件的同意"
+                },
+                {
+                  "it": "Finché non lo revochi. Dopo la revoca conserviamo solo la prova del consenso e della revoca, per il tempo necessario a dimostrare di aver rispettato la tua scelta",
+                  "en": "Until you withdraw it. After that we keep only the record of your consent and its withdrawal, for as long as needed to show we respected your choice",
+                  "zh": "保存至你撤回同意为止。撤回后，我们仅保留同意及撤回的记录，期限以证明我们尊重了你的选择所需为限"
+                }
+              ],
+              [
+                {
+                  "it": "Dati tecnici di connessione (indirizzo IP, log)",
+                  "en": "Technical connection data (IP address, logs)",
+                  "zh": "技术连接数据（IP 地址、日志）"
+                },
+                {
+                  "it": "Trattati da Cloudflare per il tempo strettamente necessario a erogare il sito e a garantirne la sicurezza, secondo i tempi tecnici del fornitore; l’associazione non li conserva",
+                  "en": "Processed by Cloudflare only for as long as strictly needed to deliver and secure the site, under the provider’s technical retention periods; the association does not keep them",
+                  "zh": "由 Cloudflare 按其技术保存期限、仅在提供和保护网站所必需的期间内处理；本协会不保存这些数据"
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "p": {
+            "it": "Verifichiamo periodicamente i dati conservati e cancelliamo quelli non più necessari.",
+            "en": "We regularly review the data we hold and delete what is no longer needed.",
+            "zh": "我们定期检查所保存的数据，并删除不再需要的数据。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Destinatari dei dati",
+        "en": "Who receives your data",
+        "zh": "数据接收方"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "All’interno dell’associazione, i tuoi dati sono visibili solo al presidente e ai collaboratori autorizzati che si occupano delle iscrizioni e dei contatti.",
+            "en": "Within the association, only the president and the authorised volunteers who handle membership and enquiries can see your data.",
+            "zh": "在本协会内部，只有会长和负责入会及联络事务的授权人员可以查看你的数据。"
+          }
+        },
+        {
+          "p": {
+            "it": "Per far funzionare il sito e il modulo ci avvaliamo dei fornitori indicati qui sotto, che agiscono come responsabili del trattamento (art. 28 GDPR): trattano i dati solo per nostro conto, secondo le nostre istruzioni e sulla base di un accordo sul trattamento dei dati.",
+            "en": "To run the site and the form we use the providers below, who act as processors (Art. 28 GDPR): they process data only on our behalf, on our instructions and under a data processing agreement.",
+            "zh": "为运行网站和表单，我们使用以下服务商，他们作为数据处理者（GDPR 第 28 条）：仅代表我们、按我们的指示并依据数据处理协议处理数据。"
+          }
+        },
+        {
+          "table": {
+            "head": [
+              {
+                "it": "Fornitore",
+                "en": "Provider",
+                "zh": "服务商"
+              },
+              {
+                "it": "Servizio",
+                "en": "Service",
+                "zh": "服务"
+              },
+              {
+                "it": "Dove sono trattati i dati",
+                "en": "Where data is processed",
+                "zh": "数据处理地点"
+              }
+            ],
+            "rows": [
+              [
+                {
+                  "it": "Cloudflare, Inc.",
+                  "en": "Cloudflare, Inc.",
+                  "zh": "Cloudflare, Inc."
+                },
+                {
+                  "it": "Hosting del sito, distribuzione delle pagine e protezione da attacchi; fornisce anche la libreria grafica 3D del sito (cdnjs)",
+                  "en": "Website hosting, page delivery and protection from attacks; also serves the site’s 3D graphics library (cdnjs)",
+                  "zh": "网站托管、页面分发及攻击防护；同时提供网站的 3D 图形库（cdnjs）"
+                },
+                {
+                  "it": "Rete globale di data center: le pagine sono servite dal centro più vicino a chi visita il sito, che può trovarsi anche fuori dall’UE (vedi sezione 8)",
+                  "en": "Global network of data centres: pages are served from the centre nearest the visitor, which may be outside the EU (see section 8)",
+                  "zh": "全球数据中心网络：页面由离访问者最近的数据中心提供，可能位于欧盟以外（见第 8 节）"
+                }
+              ],
+              [
+                {
+                  "it": "Supabase, Inc.",
+                  "en": "Supabase, Inc.",
+                  "zh": "Supabase, Inc."
+                },
+                {
+                  "it": "Database in cui vengono salvate le richieste del modulo",
+                  "en": "Database where form requests are stored",
+                  "zh": "存储表单申请的数据库"
+                },
+                {
+                  "it": "Server a Francoforte (Germania, UE)",
+                  "en": "Servers in Frankfurt (Germany, EU)",
+                  "zh": "位于法兰克福的服务器（德国，欧盟）"
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "p": {
+            "it": "Se ci scrivi via email o su WhatsApp, oppure ci chiedi di risponderti lì, i messaggi passano anche da Google (Gmail) e da WhatsApp Ireland Ltd., che trattano i dati come titolari autonomi secondo le proprie informative.",
+            "en": "If you email us or message us on WhatsApp, or ask us to reply there, the messages also go through Google (Gmail) and WhatsApp Ireland Ltd., which process the data as independent controllers under their own privacy policies.",
+            "zh": "如果你通过电子邮件或 WhatsApp 联系我们，或要求我们通过这些渠道回复，消息也会经过 Google（Gmail）和 WhatsApp Ireland Ltd.，它们根据各自的隐私政策作为独立控制者处理数据。"
+          }
+        },
+        {
+          "p": {
+            "it": "I tuoi dati non sono venduti, non sono diffusi e non sono comunicati alle federazioni sportive finché non diventi socio.",
+            "en": "Your data is not sold, not published and not passed to sports federations unless you become a member.",
+            "zh": "你的数据不会被出售、公开，在你成为会员之前也不会提供给体育联合会。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Trasferimenti fuori dall’Unione europea",
+        "en": "Transfers outside the European Union",
+        "zh": "向欧盟以外地区的传输"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Il database del modulo si trova nell’Unione europea. Cloudflare serve il sito tramite una rete globale, quindi l’indirizzo IP e i dati tecnici della connessione possono essere trattati in data center fuori dall’UE. Inoltre Cloudflare e Supabase hanno sede negli Stati Uniti, per cui non si può escludere che i dati vengano consultati anche da lì, per esempio per assistenza tecnica.",
+            "en": "The form database is in the European Union. Cloudflare delivers the site through a global network, so your IP address and connection data may be processed in data centres outside the EU. Cloudflare and Supabase are also based in the United States, so access from there cannot be ruled out, for example for technical support.",
+            "zh": "表单数据库位于欧盟境内。Cloudflare 通过全球网络提供网站服务，因此你的 IP 地址和连接数据可能在欧盟以外的数据中心处理。此外，Cloudflare 和 Supabase 总部位于美国，因此不能排除从美国访问数据的可能，例如提供技术支持时。"
+          }
+        },
+        {
+          "p": {
+            "it": "In questi casi il trasferimento avviene solo con le garanzie previste dal GDPR: la decisione di adeguatezza della Commissione europea per le società aderenti all’EU-U.S. Data Privacy Framework, oppure le clausole contrattuali standard approvate dalla Commissione e incluse negli accordi sul trattamento dei dati dei fornitori (art. 45 e 46 GDPR). Puoi chiederci una copia delle garanzie applicate scrivendo all’indirizzo indicato nella sezione 1.",
+            "en": "In these cases data is transferred only with the safeguards required by the GDPR: the European Commission’s adequacy decision for companies certified under the EU-U.S. Data Privacy Framework, or the Commission’s standard contractual clauses included in the providers’ data processing agreements (Arts. 45 and 46 GDPR). You can ask us for a copy of the safeguards by writing to the address in section 1.",
+            "zh": "在上述情况下，数据传输仅在 GDPR 规定的保障措施下进行：欧盟委员会针对参与“欧美数据隐私框架”（EU-U.S. Data Privacy Framework）企业的充分性决定，或纳入服务商数据处理协议中的欧盟委员会标准合同条款（GDPR 第 45 和 46 条）。你可以写信至第 1 节所列地址，索取所适用保障措施的副本。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Sicurezza",
+        "en": "Security",
+        "zh": "安全"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Proteggiamo i tuoi dati con misure tecniche e organizzative adeguate. Il sito e il modulo usano una connessione cifrata (HTTPS) e Cloudflare protegge il sito da attacchi informatici. Il database è configurato in modo che chi visita il sito possa solo inviare una richiesta, mai leggere quelle degli altri. L’accesso all’archivio è riservato al personale autorizzato, con credenziali personali.",
+            "en": "We protect your data with appropriate technical and organisational measures. The site and form use an encrypted connection (HTTPS), and Cloudflare protects the site from attacks. The database is set up so that visitors can only send a request, never read anyone else’s. Access to the stored requests is limited to authorised people with personal credentials.",
+            "zh": "我们采取适当的技术和组织措施保护你的数据。网站和表单使用加密连接（HTTPS），Cloudflare 保护网站免受网络攻击。数据库的设置使访问者只能提交申请，无法读取他人的申请。只有持个人凭证的授权人员才能访问所存储的申请。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "I tuoi diritti e come esercitarli",
+        "en": "Your rights and how to use them",
+        "zh": "你的权利及行使方式"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "In qualsiasi momento puoi chiederci di:",
+            "en": "At any time you can ask us to:",
+            "zh": "你可以随时要求我们："
+          }
+        },
+        {
+          "ul": [
+            {
+              "it": "sapere se trattiamo dati che ti riguardano e riceverne una copia (art. 15);",
+              "en": "tell you whether we process data about you and give you a copy (Art. 15);",
+              "zh": "告知是否处理与你相关的数据并提供副本（第 15 条）；"
+            },
+            {
+              "it": "correggere dati inesatti o incompleti (art. 16);",
+              "en": "correct inaccurate or incomplete data (Art. 16);",
+              "zh": "更正不准确或不完整的数据（第 16 条）；"
+            },
+            {
+              "it": "cancellare i tuoi dati (art. 17);",
+              "en": "erase your data (Art. 17);",
+              "zh": "删除你的数据（第 17 条）；"
+            },
+            {
+              "it": "limitare il trattamento (art. 18);",
+              "en": "restrict processing (Art. 18);",
+              "zh": "限制处理（第 18 条）；"
+            },
+            {
+              "it": "ricevere i dati che ci hai fornito in un formato strutturato e leggibile da dispositivo automatico (art. 20);",
+              "en": "give you the data you provided in a structured, machine-readable format (Art. 20);",
+              "zh": "以结构化、机器可读的格式提供你所提交的数据（第 20 条）；"
+            },
+            {
+              "it": "revocare il consenso alle comunicazioni promozionali, senza che ciò renda illecito il trattamento svolto prima della revoca (art. 7).",
+              "en": "withdraw your consent to promotional emails, without affecting the lawfulness of processing before the withdrawal (Art. 7).",
+              "zh": "撤回接收推广邮件的同意，撤回前的处理仍然合法（第 7 条）。"
+            }
+          ]
+        },
+        {
+          "box": {
+            "h": {
+              "it": "Diritto di opposizione (art. 21)",
+              "en": "Right to object (Art. 21)",
+              "zh": "反对权（第 21 条）"
+            },
+            "p": {
+              "it": "Puoi opporti in qualsiasi momento, per motivi legati alla tua situazione particolare, al trattamento basato sul nostro legittimo interesse. Puoi inoltre opporti in qualsiasi momento, senza dover dare motivazioni, all’invio di comunicazioni promozionali.",
+              "en": "You can object at any time, on grounds relating to your particular situation, to processing based on our legitimate interest. You can also object at any time, without giving a reason, to receiving promotional emails.",
+              "zh": "你可以随时基于自身特殊情况，反对基于我们正当利益的处理。你也可以随时无须说明理由，反对接收推广邮件。"
+            }
+          }
+        },
+        {
+          "p": {
+            "it": "Per esercitare questi diritti basta una email a stormy.weather.fbc@gmail.com. Per smettere di ricevere le comunicazioni promozionali puoi anche rispondere a una nostra email chiedendo la disiscrizione. Ti rispondiamo senza ritardo e comunque entro un mese.",
+            "en": "To use any of these rights, just email stormy.weather.fbc@gmail.com. To stop promotional emails you can also reply to any of our emails asking to unsubscribe. We will answer without delay and within one month at the latest.",
+            "zh": "如需行使上述权利，只需发送邮件至 stormy.weather.fbc@gmail.com。如需停止接收推广邮件，也可以直接回复我们的任意一封邮件要求退订。我们会及时回复，最迟不超过一个月。"
+          }
+        },
+        {
+          "p": {
+            "it": "Se ritieni che il trattamento violi la normativa, puoi proporre reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it) o all’autorità di controllo del Paese in cui vivi o lavori.",
+            "en": "If you believe the processing breaks the law, you can complain to the Italian data protection authority, the Garante per la protezione dei dati personali (www.garanteprivacy.it), or to the supervisory authority of the country where you live or work.",
+            "zh": "如你认为数据处理违反法规，可以向意大利个人数据保护监管机构（Garante per la protezione dei dati personali，www.garanteprivacy.it）或你居住或工作所在国家的监管机构投诉。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Cookie e servizi esterni",
+        "en": "Cookies and external services",
+        "zh": "Cookie 与外部服务"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Il sito non usa cookie di profilazione né strumenti di analisi statistica o pubblicità. Il modulo funziona senza cookie. Cloudflare può impostare cookie tecnici strettamente necessari alla sicurezza del sito (per esempio per distinguere le persone dai programmi automatici), che non richiedono il tuo consenso.",
+            "en": "The site uses no profiling cookies, analytics or advertising tools. The form works without cookies. Cloudflare may set technical cookies that are strictly necessary for the site’s security (for example to tell people apart from automated programs); these do not require your consent.",
+            "zh": "本网站不使用用户画像 Cookie，也不使用统计分析或广告工具。表单无需 Cookie 即可使用。Cloudflare 可能设置网站安全所必需的技术性 Cookie（例如用于区分真人与自动程序），此类 Cookie 无须你的同意。"
+          }
+        },
+        {
+          "p": {
+            "it": "Alcuni contenuti sono caricati da servizi esterni, che ricevono il tuo indirizzo IP quando apri la pagina:",
+            "en": "Some content is loaded from external services, which receive your IP address when you open the page:",
+            "zh": "部分内容从外部服务加载，这些服务会在你打开页面时接收你的 IP 地址："
+          }
+        },
+        {
+          "ul": [
+            {
+              "it": "Video della galleria: le anteprime sono caricate dai server di YouTube (Google). Il video viene caricato solo quando tocchi l’anteprima, in modalità “privacy avanzata” (youtube-nocookie.com). Da quel momento YouTube può salvare informazioni sul tuo dispositivo secondo la propria informativa; se preferisci, puoi aprire il video direttamente su YouTube.",
+              "en": "Gallery videos: preview images are loaded from YouTube (Google) servers. A video is loaded only when you tap its preview, in privacy-enhanced mode (youtube-nocookie.com). From then on YouTube may store information on your device under its own privacy policy; if you prefer, you can open the video on YouTube instead.",
+              "zh": "相册视频：预览图从 YouTube（Google）服务器加载。只有在你点击预览图后，视频才会以“增强隐私”模式（youtube-nocookie.com）加载。此后 YouTube 可能会根据其自身隐私政策在你的设备上存储信息；如你愿意，也可以直接在 YouTube 上打开视频。"
+            },
+            {
+              "it": "Grafica 3D: la libreria che disegna il volano e la racchetta è fornita da cdnjs, un servizio di Cloudflare.",
+              "en": "3D graphics: the library that draws the shuttlecock and racket is served by cdnjs, a Cloudflare service.",
+              "zh": "3D 图形：绘制羽毛球和球拍的程序库由 Cloudflare 旗下的 cdnjs 服务提供。"
+            }
+          ]
+        },
+        {
+          "p": {
+            "it": "I collegamenti a Instagram, Facebook, YouTube, TikTok e Google Maps sono semplici link: questi servizi ricevono i tuoi dati solo se li apri.",
+            "en": "The links to Instagram, Facebook, YouTube, TikTok and Google Maps are plain links: those services receive your data only if you open them.",
+            "zh": "指向 Instagram、Facebook、YouTube、TikTok 和 Google 地图的只是普通链接：只有在你打开这些链接时，相关服务才会接收你的数据。"
+          }
+        },
+        {
+          "p": {
+            "it": "Se in futuro aggiungeremo strumenti di statistica, mappe incorporate o altri contenuti di terze parti che lo richiedono, aggiorneremo questa informativa e ti chiederemo il consenso con un apposito banner.",
+            "en": "If we later add analytics, embedded maps or other third-party content that requires it, we will update this notice and ask for your consent with a banner.",
+            "zh": "如果今后我们添加统计工具、嵌入式地图或其他需要征得同意的第三方内容，我们将更新本声明，并通过横幅征求你的同意。"
+          }
+        }
+      ]
+    },
+    {
+      "h": {
+        "it": "Modifiche all’informativa",
+        "en": "Changes to this notice",
+        "zh": "本声明的修改"
+      },
+      "blocks": [
+        {
+          "p": {
+            "it": "Possiamo aggiornare questa informativa, per esempio se cambiano i fornitori o i servizi del sito. La versione in vigore è sempre pubblicata su questa pagina, con la data dell’ultimo aggiornamento. Se le modifiche riguardano il consenso alle comunicazioni promozionali, te lo chiederemo di nuovo.",
+            "en": "We may update this notice, for example if our providers or the site’s services change. The current version is always published on this page with the date of the last update. If changes affect your consent to promotional emails, we will ask you again.",
+            "zh": "我们可能会更新本声明，例如当服务商或网站服务发生变化时。现行版本始终发布在本页面，并注明最后更新日期。如修改涉及接收推广邮件的同意，我们会再次征求你的同意。"
+          }
+        }
+      ]
+    }
+  ]
+}

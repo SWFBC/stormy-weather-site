@@ -1,0 +1,8 @@
+# Motion preview pages: for choosing animations only, not part of the live site (they load Google Fonts)
+motion-previews.html
+badminton-word-previews.html
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

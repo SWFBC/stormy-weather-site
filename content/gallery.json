@@ -1,0 +1,159 @@
+{
+  "categories": [
+    {
+      "id": "tornei",
+      "name": {
+        "it": "Tornei",
+        "en": "Tournaments",
+        "zh": "比赛"
+      }
+    },
+    {
+      "id": "allenamenti",
+      "name": {
+        "it": "Allenamenti",
+        "en": "Training",
+        "zh": "训练"
+      }
+    },
+    {
+      "id": "ragazzi",
+      "name": {
+        "it": "Ragazzi",
+        "en": "Juniors",
+        "zh": "少儿"
+      }
+    },
+    {
+      "id": "eventi",
+      "name": {
+        "it": "Eventi",
+        "en": "Events",
+        "zh": "活动"
+      }
+    }
+  ],
+  "items": [
+    {
+      "k": "photo",
+      "t": {
+        "it": "Finali regionali",
+        "en": "Regional finals",
+        "zh": "大区决赛"
+      },
+      "d": "2026-11-08",
+      "c": "tornei",
+      "col": "Campionati Regionali 2026"
+    },
+    {
+      "k": "video",
+      "t": {
+        "it": "Highlights dei regionali",
+        "en": "Regional highlights",
+        "zh": "大区赛精彩集锦"
+      },
+      "d": "2026-11-09",
+      "c": "tornei",
+      "col": "Campionati Regionali 2026"
+    },
+    {
+      "k": "photo",
+      "t": {
+        "it": "Corso ragazzi alla Dante",
+        "en": "Kids’ course at Dante",
+        "zh": "Dante 体育馆少儿课程"
+      },
+      "d": "2026-11-05",
+      "c": "ragazzi",
+      "col": "Serate di club"
+    },
+    {
+      "k": "photo",
+      "t": {
+        "it": "Sabato alla Galilei",
+        "en": "Saturday at Galilei",
+        "zh": "周六在 Galilei"
+      },
+      "d": "2026-10-17",
+      "c": "allenamenti",
+      "col": "Serate di club"
+    },
+    {
+      "k": "photo",
+      "t": {
+        "it": "Under 13 a Prato",
+        "en": "Under-13s in Prato",
+        "zh": "普拉托 U13"
+      },
+      "d": "2026-10-11",
+      "c": "ragazzi",
+      "col": "Serate di club"
+    },
+    {
+      "k": "video",
+      "t": {
+        "it": "Esercizi di footwork",
+        "en": "Footwork drill",
+        "zh": "步法练习"
+      },
+      "d": "2026-10-01",
+      "c": "allenamenti",
+      "col": "Serate di club"
+    },
+    {
+      "k": "photo",
+      "t": {
+        "it": "Il club su La Nazione",
+        "en": "The club in La Nazione",
+        "zh": "俱乐部登上 La Nazione"
+      },
+      "d": "2026-03-14",
+      "c": "eventi",
+      "col": "La Nazione 2026"
+    },
+    {
+      "k": "photo",
+      "t": {
+        "it": "Torneo CSI",
+        "en": "CSI tournament",
+        "zh": "CSI 比赛"
+      },
+      "d": "2024-05-18",
+      "c": "tornei",
+      "col": "Torneo CSI 2024"
+    },
+    {
+      "k": "video",
+      "t": {
+        "it": "Doppio misto, finale",
+        "en": "Mixed doubles final",
+        "zh": "混双决赛"
+      },
+      "d": "2024-05-18",
+      "c": "tornei",
+      "col": "Torneo CSI 2024"
+    },
+    {
+      "k": "photo",
+      "t": {
+        "it": "Festa dello Sport",
+        "en": "Sports festival",
+        "zh": "体育节"
+      },
+      "d": "2023-09-24",
+      "c": "eventi",
+      "col": "Festa dello Sport 2023"
+    },
+    {
+      "k": "photo",
+      "t": {
+        "it": "Prova aperta a tutti",
+        "en": "Open try-out",
+        "zh": "开放试打"
+      },
+      "d": "2023-09-24",
+      "c": "eventi",
+      "col": "Festa dello Sport 2023"
+    }
+  ]
+}
