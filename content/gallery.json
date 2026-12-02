@@ -72,7 +72,7 @@
       "alt": {}
     },
     {
-      "k": "photo",
+      "k": "video",
       "t": {
         "it": "Sabato alla Galilei",
         "en": "Saturday at Galilei",
@@ -81,7 +81,12 @@
       "d": "2026-10-17",
       "c": "allenamenti",
       "col": "Serate di club",
-      "alt": {}
+      "yt": "https://youtube.com/shorts/lRAmI-hGziE",
+      "alt": {
+        "it": "Sabato al Galilei, allenamenti e partite",
+        "en": "Saturday at Galilei, training and game play sessions",
+        "zh": "周六在伽利略，进行训练和游戏活动"
+      }
     },
     {
       "k": "photo",
