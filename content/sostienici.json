@@ -63,24 +63,30 @@
         "zh": "学校与体育之友"
       },
       "lead": {
-        "it": "Puoi sostenerci anche con una donazione in denaro o destinando i punti raccolti tramite Esselunga Amici di Scuola e dello Sport.",
-        "en": "You can also support us with a monetary donation or by assigning points collected through Esselunga’s Amici di Scuola e dello Sport programme.",
-        "zh": "你也可以通过捐款，或将 Esselunga“Amici di Scuola e dello Sport”活动中收集的积分指定给我们，以支持俱乐部。"
+        "it": "Aiutateci a ottenere nuovi materiali e attrezzature con Amici di Scuola e dello Sport di Esselunga!",
+        "en": "Help us get new materials and equipment with Esselunga’s Amici di Scuola e dello Sport!",
+        "zh": "通过 Esselunga 的“Amici di Scuola e dello Sport”活动，帮助我们获得新的器材和装备！"
       },
       "p": [
         {
-          "it": "Per conoscere le modalità aggiornate per partecipare e sostenerci, scrivici.",
-          "en": "For current instructions on how to take part and support us, get in touch.",
-          "zh": "如需了解最新参与方式和支持俱乐部的方法，请联系我们。"
+          "it": "Quest'anno i Buoni sono digitali e vengono accreditati automaticamente sulla Carta Fìdaty, fino al 18 novembre. Donarli è semplice e veloce. Basta cliccare su questo link:",
+          "en": "This year the vouchers are digital and are credited automatically to your Fìdaty card, until 18 November. Donating them is quick and easy. Just click this link:",
+          "zh": "今年的优惠券为电子券，截至 11 月 18 日会自动存入你的 Fìdaty 卡。捐赠简单快捷，只需点击以下链接："
         }
       ],
-      "contact": {
-        "label": {
-          "it": "Scrivici",
-          "en": "Email us",
-          "zh": "给我们发邮件"
-        },
-        "email": "stormy.weather.fbc@gmail.com"
+      "link": "https://www.amicidiscuolaedellosport.com/dona/94028730482",
+      "after": {
+        "it": "Vi ringraziamo per diffondere il nostro link e sostenerci!",
+        "en": "Thank you for sharing our link and supporting us!",
+        "zh": "感谢你转发我们的链接并支持我们！"
+      },
+      "qr": {
+        "src": "media/amici-qr.png",
+        "alt": {
+          "it": "Codice QR per donare i Buoni Amici di Scuola e dello Sport allo Stormy Weather Florence Badminton Club",
+          "en": "QR code to donate Amici di Scuola e dello Sport vouchers to Stormy Weather Florence Badminton Club",
+          "zh": "向 Stormy Weather Florence Badminton Club 捐赠 Amici di Scuola e dello Sport 优惠券的二维码"
+        }
       }
     }
   ]

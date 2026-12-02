@@ -68,6 +68,9 @@
         if(s.code)body.push('<div class="support-code"><span>'+esc(L(s.code.label))+'</span><strong>'+esc(s.code.value)+'</strong></div>');
         if(s.steps)body.push('<ol class="support-steps">'+s.steps.map(function(x){return '<li>'+esc(L(x))+'</li>'}).join("")+'</ol>');
         if(s.note)body.push('<p class="note">'+esc(L(s.note))+'</p>');
+        if(s.link)body.push('<p class="support-link"><a href="'+esc(s.link)+'" target="_blank" rel="noopener">'+esc(s.link)+'</a></p>');
+        if(s.after)body.push('<p>'+esc(L(s.after))+'</p>');
+        if(s.qr)body.push('<img class="support-qr" src="'+esc(s.qr.src)+'" alt="'+esc(L(s.qr.alt))+'" width="448" height="495" loading="lazy" decoding="async">');
         if(s.contact)body.push('<p class="support-contact"><a href="mailto:'+esc(s.contact.email)+'">'+esc(L(s.contact.label))+'</a> · '+esc(s.contact.email)+'</p>');
         body.push('</article>');
       });

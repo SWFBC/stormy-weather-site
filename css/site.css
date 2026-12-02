@@ -467,6 +467,8 @@ html[lang="zh"] .contact h2{line-height:1.15}
 .st-body .support-steps li{counter-increment:support-step;display:grid;grid-template-columns:2.5rem minmax(0,1fr);gap:.5rem;line-height:1.6}
 .st-body .support-steps li::before{content:"0" counter(support-step);font-family:var(--mono);color:var(--accent)}
 .support-contact a{color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:.2em}
+.support-link a{color:var(--fg);font-weight:600;overflow-wrap:anywhere;text-decoration-color:var(--accent);text-underline-offset:.2em}
+.support-qr{display:block;width:min(100%,15rem);height:auto;margin-top:1.2rem;border-radius:.5rem;background:#fff}
 /* gallery videos: YouTube player in the lightbox (privacy-enhanced embed) */
 .lb .media iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .lb .yt-link{display:inline-block;margin-top:.35rem;font-size:.85rem;color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:.2em}
