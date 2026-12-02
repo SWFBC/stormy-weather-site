@@ -1,0 +1,87 @@
+{
+  "title": {
+    "it": "Sostieni il club",
+    "en": "Support the club",
+    "zh": "支持俱乐部"
+  },
+  "sections": [
+    {
+      "id": "cinque-per-mille",
+      "h": {
+        "it": "Destina il tuo 5×1000",
+        "en": "Give your 5×1000",
+        "zh": "指定你的 5×1000"
+      },
+      "lead": {
+        "it": "Con la tua scelta puoi sostenere le attività di A.S.D. Stormy Weather Florence Badminton Club a Firenze e Prato.",
+        "en": "Your choice can support the activities of A.S.D. Stormy Weather Florence Badminton Club in Florence and Prato.",
+        "zh": "你可以通过这项选择支持 A.S.D. Stormy Weather Florence Badminton Club 在佛罗伦萨和普拉托开展的活动。"
+      },
+      "p": [
+        {
+          "it": "Destinare il 5×1000 non comporta un costo aggiuntivo: indica a chi assegnare una quota dell’IRPEF dovuta.",
+          "en": "Choosing a 5×1000 recipient does not add to your tax bill; it directs a share of your income tax to that organisation.",
+          "zh": "指定 5×1000 受益方不会增加你的税款；这只是指定将应缴个人所得税的一部分分配给该组织。"
+        }
+      ],
+      "code": {
+        "label": {
+          "it": "Codice fiscale",
+          "en": "Tax code",
+          "zh": "税号"
+        },
+        "value": "94028730482"
+      },
+      "steps": [
+        {
+          "it": "Compila la dichiarazione dei redditi o consegna la scheda del 5×1000 insieme alla Certificazione Unica.",
+          "en": "Complete your tax return, or submit the 5×1000 form together with your Certificazione Unica (CU).",
+          "zh": "填写所得税申报表，或将 5×1000 表格与 Certificazione Unica（CU）一并提交。"
+        },
+        {
+          "it": "Nella sezione «Scelta per la destinazione del cinque per mille dell’IRPEF», firma nel riquadro dedicato alle associazioni sportive dilettantistiche riconosciute ai fini sportivi dal CONI.",
+          "en": "In the “Choice for allocation of 5 per thousand of IRPEF” section, sign the box for amateur sports associations recognised for sporting purposes by CONI.",
+          "zh": "在“IRPEF 五千分之一用途选择”栏目中，签署指定给经 CONI 认可的业余体育协会的方框。"
+        },
+        {
+          "it": "Scrivi il codice fiscale dello Stormy Weather nel riquadro previsto.",
+          "en": "Enter Stormy Weather’s tax code in the designated field.",
+          "zh": "在指定栏中填写 Stormy Weather 的税号。"
+        }
+      ],
+      "note": {
+        "it": "Se ti rivolgi a un CAF o a un commercialista, comunica il codice fiscale: 94028730482.",
+        "en": "If you use a tax assistance centre or accountant, give them this tax code: 94028730482.",
+        "zh": "如果你通过税务援助中心或会计师办理，请提供此税号：94028730482。"
+      }
+    },
+    {
+      "id": "amici",
+      "h": {
+        "it": "Amici di Scuola e dello Sport",
+        "en": "School & Sport Friends",
+        "zh": "学校与体育之友"
+      },
+      "lead": {
+        "it": "Puoi sostenerci anche con una donazione in denaro o destinando i punti raccolti tramite Esselunga Amici di Scuola e dello Sport.",
+        "en": "You can also support us with a monetary donation or by assigning points collected through Esselunga’s Amici di Scuola e dello Sport programme.",
+        "zh": "你也可以通过捐款，或将 Esselunga“Amici di Scuola e dello Sport”活动中收集的积分指定给我们，以支持俱乐部。"
+      },
+      "p": [
+        {
+          "it": "Per conoscere le modalità aggiornate per partecipare e sostenerci, scrivici.",
+          "en": "For current instructions on how to take part and support us, get in touch.",
+          "zh": "如需了解最新参与方式和支持俱乐部的方法，请联系我们。"
+        }
+      ],
+      "contact": {
+        "label": {
+          "it": "Scrivici",
+          "en": "Email us",
+          "zh": "给我们发邮件"
+        },
+        "email": "stormy.weather.fbc@gmail.com"
+      }
+    }
+  ]
+}

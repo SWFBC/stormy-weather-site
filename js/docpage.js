@@ -1,5 +1,5 @@
-/* Document pages (statuto.html, regolamento.html): render content/<doc>.json with the site's reveal motion.
-   <body data-doc="statuto|regolamento">. Page chrome switches IT / EN / ZH like the homepage.
+/* Document pages render content/<doc>.json with the site's reveal motion.
+   <body data-doc="...">. Page chrome switches IT / EN / ZH like the homepage.
    The Statuto text is Italian only; the Regolamento is [it, en, zh] (the Italian is the official text). */
 (function(){
   var DOC=document.body.dataset.doc,lang=0,CODES=["it","en","zh"],data=null,shown=false;
@@ -58,6 +58,54 @@
       body.push('</section>');
       return {title:esc(L(H.title)),toc:toc,body:body.join("")};
     },
+    sostienici:function(S){
+      var toc=[],body=['<section class="st-tit support-sections">'];
+      S.sections.forEach(function(s){
+        toc.push('<li><a href="#'+esc(s.id)+'">'+esc(L(s.h))+'</a></li>');
+        body.push('<article class="st-art support-art" id="'+esc(s.id)+'"><h3>'+esc(L(s.h))+'</h3>');
+        if(s.lead)body.push('<p class="lead">'+esc(L(s.lead))+'</p>');
+        (s.p||[]).forEach(function(p){body.push('<p>'+esc(L(p))+'</p>')});
+        if(s.code)body.push('<div class="support-code"><span>'+esc(L(s.code.label))+'</span><strong>'+esc(s.code.value)+'</strong></div>');
+        if(s.steps)body.push('<ol class="support-steps">'+s.steps.map(function(x){return '<li>'+esc(L(x))+'</li>'}).join("")+'</ol>');
+        if(s.note)body.push('<p class="note">'+esc(L(s.note))+'</p>');
+        if(s.contact)body.push('<p class="support-contact"><a href="mailto:'+esc(s.contact.email)+'">'+esc(L(s.contact.label))+'</a> · '+esc(s.contact.email)+'</p>');
+        body.push('</article>');
+      });
+      body.push('</section>');
+      return {title:esc(L(S.title)),toc:toc,body:body.join("")};
+    },
+    team:function(T){
+      var SIL='<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="38" r="20"/><path d="M10 100c2-24 20-38 40-38s38 14 40 38z"/></svg>';
+      var cards=T.members.map(function(m,i){
+        var name=m.wanted?L(T.wantedLabel):m.name;
+        var pic=m.photo?'<img src="'+esc(m.photo)+'" alt="'+esc(name)+'" loading="lazy" decoding="async">':SIL;
+        return '<li class="tm'+(m.wanted?' wanted':'')+'"><div class="av" style="--i:'+i+'"><span class="ring" aria-hidden="true">'+(m.wanted?'':'<img class="bird" src="media/shuttle-fiba.png" alt="">')+'</span><span class="ph">'+pic+'</span></div>'+
+          '<p class="who"><strong>'+esc(name)+'</strong>'+m.roles.map(function(r){return '<em>'+esc(L(r))+'</em>'}).join("")+'</p></li>';
+      });
+      return {title:esc(L(T.title)),toc:[],body:'<ul class="team-grid">'+cards.join("")+'</ul>'};
+    },
+    scuola:function(S){
+      var I=S.intro,toc=['<li><a href="#'+esc(I.id)+'">'+esc(L(I.h))+'</a></li>'];
+      var body=['<section class="st-tit"><article class="st-art" id="'+esc(I.id)+'"><h3>'+esc(L(I.h))+'</h3>'];
+      I.p.forEach(function(p){body.push('<p>'+esc(L(p))+'</p>')});
+      body.push('<ul class="dots">'+I.skills.map(function(x){return '<li>'+esc(L(x))+'</li>'}).join("")+'</ul>');
+      I.after.forEach(function(p){body.push('<p>'+esc(L(p))+'</p>')});
+      body.push('</article>');
+      S.sections.forEach(function(s){
+        toc.push('<li><a href="#'+esc(s.id)+'">'+esc(L(s.h))+'</a></li>');
+        body.push('<article class="st-art" id="'+esc(s.id)+'"><h3>'+esc(L(s.h))+'</h3>');
+        s.p.forEach(function(p){body.push('<p>'+esc(L(p))+'</p>')});
+        if(s.video){
+          var id=(s.video.url.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/)||[])[1];
+          body.push('<a class="yt-card" href="'+esc(s.video.url)+'" target="_blank" rel="noopener">'+
+            (id?'<img src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt="" loading="lazy">':'')+
+            '<span>'+esc(L(s.video.label))+' ↗</span></a>');
+        }
+        body.push('</article>');
+      });
+      body.push('</section>');
+      return {title:esc(L(S.title)),toc:toc,body:body.join("")};
+    },
     privacy:function(P){
       var toc=[],body=['<section class="st-tit"><p class="lead">'+esc(L(P.intro))+'</p>'];
       function block(b){
@@ -100,7 +148,7 @@
     if(instant)return; /* re-render after a language switch: show the new text at once */
     io=io||new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15,rootMargin:"0px 0px -8% 0px"});
     document.querySelectorAll("#st-title, .st-body h2, .st-body h3").forEach(function(el){wrapWords(el);el.classList.add("rv");io.observe(el)});
-    document.querySelectorAll(".st-body header p, .st-tit > .lead, .st-art > p, .st-art > ul, .st-art > .tbl, .st-art > .sg-box, .reg-close > *, .doc-version").forEach(function(el){
+    document.querySelectorAll(".st-body header p, .st-tit > .lead, .st-art > p, .st-art > ul, .st-art > .tbl, .st-art > .sg-box, .st-art > .yt-card, .team-grid > .tm, .reg-close > *, .doc-version").forEach(function(el){
       var sib=[].indexOf.call(el.parentNode.children,el);el.style.setProperty("--b",Math.min(sib,6));el.classList.add("rb");io.observe(el);
     });
   }
@@ -108,7 +156,7 @@
   function draw(){
     var o=RENDER[DOC](data);
     document.getElementById("st-title").innerHTML=o.title;
-    document.getElementById("st-toc-list").innerHTML=o.toc.join("");
+    var tl=document.getElementById("st-toc-list");if(tl)tl.innerHTML=o.toc.join("");
     document.getElementById("st-body").innerHTML=o.body;
     reveal(shown);shown=true;
   }
@@ -122,18 +170,18 @@
     for(var i=0;i<3;i++)document.getElementById("lang-"+i).setAttribute("aria-pressed",String(i===n));
     document.documentElement.lang=CODES[n];
     if(DOC!=="statuto"&&data){
-      ["st-title","st-toc-list","st-body"].forEach(function(id){document.getElementById(id).lang=CODES[n]});
+      ["st-title","st-toc-list","st-body"].forEach(function(id){var el=document.getElementById(id);if(el)el.lang=CODES[n]});
       draw();
     }
   }
   [0,1,2].forEach(function(i){document.getElementById("lang-"+i).addEventListener("click",function(){setLang(i)})});
 
   var toc=document.getElementById("st-toc");
-  toc.addEventListener("click",function(e){if(e.target.closest("a")&&!DESK())toc.open=false});
+  if(toc)toc.addEventListener("click",function(e){if(e.target.closest("a")&&!DESK())toc.open=false});
 
   fetch("content/"+DOC+".json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
     data=j;draw();
-    if(DESK())toc.open=true;
+    if(toc&&DESK())toc.open=true;
     if(location.hash){var el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
   }).catch(function(){
     document.getElementById("st-body").innerHTML='<p class="note">Il contenuto non si è caricato. Apri la pagina tramite il sito (non dal file sul disco).</p>';

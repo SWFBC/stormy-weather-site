@@ -1,0 +1,75 @@
+{
+  "note": "Team page (owner, 2026-12-02). Names and roles exactly as given by the owner. Photos: upload to media/team/ (adults only, with the person's OK); leave photo empty to show the placeholder. Slots with wanted=true show 'Stiamo cercando'.",
+  "title": {
+    "it": "Il team",
+    "en": "The team",
+    "zh": "团队"
+  },
+  "members": [
+    {
+      "name": "Sekhar Roy",
+      "photo": "",
+      "roles": [
+        { "it": "Presidente", "en": "President", "zh": "会长" },
+        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+      ]
+    },
+    {
+      "name": "Martina Mina Martina",
+      "photo": "",
+      "roles": [
+        { "it": "Vicepresidente", "en": "Vice-president", "zh": "副会长" },
+        { "it": "Tesoriere", "en": "Treasurer", "zh": "财务" }
+      ]
+    },
+    {
+      "name": "Haruka Miyatsu",
+      "photo": "",
+      "roles": [
+        { "it": "Consigliere", "en": "Board member", "zh": "理事" },
+        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+      ]
+    },
+    {
+      "name": "Mirella Militello",
+      "photo": "",
+      "roles": [
+        { "it": "Consigliere", "en": "Board member", "zh": "理事" },
+        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+      ]
+    },
+    {
+      "name": "Flavio Gioia",
+      "photo": "",
+      "roles": [
+        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+      ]
+    },
+    {
+      "name": "Olexander Dudnyk",
+      "photo": "",
+      "roles": [
+        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+      ]
+    },
+    {
+      "wanted": true,
+      "photo": "",
+      "roles": [
+        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+      ]
+    },
+    {
+      "wanted": true,
+      "photo": "",
+      "roles": [
+        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+      ]
+    }
+  ],
+  "wantedLabel": {
+    "it": "Stiamo cercando",
+    "en": "We're looking for a",
+    "zh": "招募中"
+  }
+}

@@ -458,6 +458,15 @@ html[lang="zh"] .contact h2{line-height:1.15}
 .reg-close strong{font-weight:500}
 .st-body .sg-box{display:flex;flex-direction:column;gap:.2rem;padding:.7rem .9rem;border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 7%,transparent)}
 .st-body .sg-box h4{margin:0;font-family:var(--mono);font-weight:500;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
+.support-sections{gap:2.5rem}
+.support-art{scroll-margin-top:1rem}
+.support-code{display:flex;flex-direction:column;gap:.35rem;max-width:28rem;padding:1.2rem 1.4rem;background:var(--navy);color:var(--court-line)}
+.support-code span{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.support-code strong{font-family:var(--display);font-size:clamp(2rem,6vw,3.2rem);font-weight:600;letter-spacing:.06em;line-height:1.1;font-variant-numeric:tabular-nums}
+.st-body .support-steps{counter-reset:support-step;display:flex;flex-direction:column;gap:.8rem}
+.st-body .support-steps li{counter-increment:support-step;display:grid;grid-template-columns:2.5rem minmax(0,1fr);gap:.5rem;line-height:1.6}
+.st-body .support-steps li::before{content:"0" counter(support-step);font-family:var(--mono);color:var(--accent)}
+.support-contact a{color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:.2em}
 /* gallery videos: YouTube player in the lightbox (privacy-enhanced embed) */
 .lb .media iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .lb .yt-link{display:inline-block;margin-top:.35rem;font-size:.85rem;color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:.2em}
@@ -473,3 +482,33 @@ html[lang="zh"] .contact h2{line-height:1.15}
 .st-art.story h3 .n{display:block;font-size:.75em;margin:0 0 .3em;vertical-align:0}
 .st-art.story p{font-size:1.05rem;line-height:1.7}
 .history .story-link{color:var(--fg);font-weight:500;text-decoration-color:var(--accent);text-underline-offset:.2em;white-space:nowrap}
+
+/* ---------- Team page (team.html): 8 round profile cards. Ring motion 03 "Volano in orbita" (owner, 2026-12-02): the club shuttle orbits the photo, cork first, with a faint trail ---------- */
+.st-body.team-body{max-width:none}
+.team-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr));gap:3rem 1.5rem}
+.tm{display:flex;flex-direction:column;align-items:center;gap:1.1rem;text-align:center;min-width:0}
+.tm .av{position:relative;width:min(100%,11rem);aspect-ratio:1;flex:none}
+.tm .ring{position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line);pointer-events:none;animation:tm-orbit 4.2s linear infinite;animation-delay:calc(var(--i,0)*-.65s)}
+.tm .ring::before{content:"";position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent 0 70%,color-mix(in srgb,var(--accent) 55%,transparent) 99%,transparent 100%);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px))}
+.tm .bird{position:absolute;left:50%;top:0;width:2.1rem;height:auto;transform:translate(-50%,-50%) scaleX(-1);filter:drop-shadow(0 0 5px color-mix(in srgb,var(--accent) 70%,transparent))}
+@keyframes tm-orbit{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.tm .ring{animation:none}}
+.tm .ph{position:absolute;inset:12px;border-radius:50%;overflow:hidden;background:var(--line);display:grid;place-items:end center}
+.tm .ph img{width:100%;height:100%;object-fit:cover;align-self:stretch}
+.tm .ph svg{width:72%;height:auto;fill:var(--faint);display:block}
+.tm .who{margin:0;display:flex;flex-direction:column;gap:.1rem}
+.tm .who strong{font-family:var(--display);font-weight:600;font-size:1.15rem;letter-spacing:-.01em;line-height:1.25}
+.tm .who em{font-style:normal;font-size:.92rem;color:var(--muted)}
+.tm .who em:first-of-type{color:var(--accent)}
+.tm.wanted .ring{animation:none;box-shadow:inset 0 0 0 1px var(--line)}
+.tm.wanted .ring::before{display:none}
+.tm.wanted .ph{background:none;border:2px dashed var(--line)}
+.tm.wanted .who strong{color:var(--muted)}
+
+/* ---------- Per la scuola (scuola.html): YouTube link card for the teaching module ---------- */
+.yt-card{display:flex;flex-direction:column;max-width:28rem;text-decoration:none;color:var(--fg);border:1px solid var(--line)}
+.yt-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
+.yt-card span{padding:.8rem 1rem;font-weight:500}
+.yt-card:hover span,.yt-card:focus-visible span{color:var(--accent)}

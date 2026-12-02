@@ -1,0 +1,93 @@
+{
+  "note": "Per la scuola (owner, 2026-12-02). The Italian is the owner's text, unchanged (list dashes shown as bullets); EN and ZH are translations. The heading 'Il badminton a scuola' was added for the contents list. At the owner’s request (2026-12-02): ‘territorio milanese’ → ‘territorio toscano’, ‘fino alle superiori’ → ‘fino alle medie’. The YouTube link is the owner's, without the share-tracking parameter.",
+  "title": {
+    "it": "Per la scuola",
+    "en": "For schools",
+    "zh": "走进校园"
+  },
+  "intro": {
+    "id": "badminton-a-scuola",
+    "h": {
+      "it": "Il badminton a scuola",
+      "en": "Badminton at school",
+      "zh": "校园羽毛球"
+    },
+    "p": [
+      {
+        "it": "Il badminton è un ottimo sport scolastico, adatto sia per i ragazzi che per le ragazze e praticabile a tutte le età e livelli. Si tratta di uno sport sano, divertente e a basso impatto.",
+        "en": "Badminton is an excellent school sport, suitable for both boys and girls and playable at any age and level. It is a healthy, fun, low-impact sport.",
+        "zh": "羽毛球是一项非常适合学校开展的运动，男孩女孩皆宜，任何年龄和水平都可以参与。它是一项健康、有趣、低冲击的运动。"
+      },
+      {
+        "it": "Le attività di badminton contribuiscono a sviluppare importanti abilità motorie per i ragazzi in età scolare:",
+        "en": "Badminton activities help school-age children develop important motor skills:",
+        "zh": "羽毛球活动有助于学龄儿童发展重要的运动能力："
+      }
+    ],
+    "skills": [
+      { "it": "coordinazione oculo manuale;", "en": "hand–eye coordination;", "zh": "手眼协调；" },
+      { "it": "presa e lancio;", "en": "catching and throwing;", "zh": "接球与投掷；" },
+      { "it": "stabilità ed equilibrio;", "en": "stability and balance;", "zh": "稳定性与平衡；" },
+      { "it": "velocità e agilità: l’abilità di cambiare velocemente direzione;", "en": "speed and agility: the ability to change direction quickly;", "zh": "速度与敏捷：快速改变方向的能力；" },
+      { "it": "salto e atterraggio;", "en": "jumping and landing;", "zh": "跳跃与落地；" },
+      { "it": "capacità decisionale / tattica.", "en": "decision-making / tactics.", "zh": "决策 / 战术能力。" }
+    ],
+    "after": [
+      {
+        "it": "Il nostro club può intervenire nelle scuole con diverse tipologie di iniziative e progetti, indirizzati ai ragazzi a partire dalla classe terza elementare fino alle medie.",
+        "en": "Our club can come into schools with different kinds of initiatives and projects, aimed at pupils from the third year of primary school up to middle school.",
+        "zh": "我们俱乐部可以通过多种活动和项目走进学校，面向从小学三年级到初中的学生。"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "giornate-promozionali",
+      "h": { "it": "Giornate promozionali", "en": "Promotional days", "zh": "推广日" },
+      "p": [
+        {
+          "it": "Possiamo organizzare gratuitamente un intervento di una/due giornate durante le quali presentiamo, alle classi che si alternano in palestra, lo sport del badminton con l’ausilio di materiale multimediale, qualche dimostrazione e coinvolgendo i ragazzi in qualche semplice gioco basato sul nostro sport.",
+          "en": "We can organise, free of charge, a one- or two-day visit during which we introduce badminton to the classes taking turns in the gym, using multimedia material and a few demonstrations, and involving the children in some simple games based on our sport.",
+          "zh": "我们可以免费安排一到两天的活动：借助多媒体材料和一些示范，向轮流来到体育馆的各个班级介绍羽毛球运动，并带领孩子们参与一些以羽毛球为基础的简单游戏。"
+        }
+      ]
+    },
+    {
+      "id": "progetto-curriculare",
+      "h": { "it": "Progetto curriculare", "en": "Curricular project", "zh": "课内项目" },
+      "p": [
+        {
+          "it": "Intervento di circa 6 lezioni per classe. Si parte dai movimenti di base, si passa alla tecnica di racchetta, si illustrano i colpi base e le regole e magari si finisce con un piccolo torneo. Costo di circa 20€/ora.",
+          "en": "About 6 lessons per class. We start from the basic movements, move on to racket technique, explain the basic strokes and the rules, and perhaps finish with a small tournament. Cost about €20/hour.",
+          "zh": "每班约 6 节课。从基本步法开始，再到握拍技术，讲解基本击球和规则，最后或许还会举办一场小型比赛。费用约每小时 20 欧元。"
+        }
+      ]
+    },
+    {
+      "id": "progetto-extra-curriculare",
+      "h": { "it": "Progetto extra-curriculare", "en": "Extracurricular project", "zh": "课外项目" },
+      "p": [
+        {
+          "it": "Attività pomeridiana di badminton, 2 ore una volta alla settimana. Alterniamo la preparazione tecnica al semplice gioco, con la possibilità di partecipare ai vari tornei organizzati dalla Federazione sul territorio toscano. Il numero massimo di partecipanti e il costo per partecipante varia dalla dimensione della palestra, comunque si aggira intorno ai 50€ anno per ragazzo.",
+          "en": "Afternoon badminton activity, 2 hours once a week. We alternate technical training with plain play, with the chance to take part in the various tournaments organised by the Federation in Tuscany. The maximum number of participants and the cost per participant depend on the size of the gym, but are around €50 a year per child.",
+          "zh": "下午的羽毛球活动，每周一次，每次 2 小时。技术训练与自由比赛交替进行，并有机会参加羽毛球联合会在托斯卡纳地区组织的各类比赛。最多参与人数和每人费用视体育馆大小而定，大约为每名学生每年 50 欧元。"
+        }
+      ]
+    },
+    {
+      "id": "modulo-didattico",
+      "h": { "it": "Modulo didattico", "en": "Teaching module", "zh": "教学模块" },
+      "p": [
+        {
+          "it": "Abbiamo realizzato un bellissimo modulo per raccontare il badminton utilizzabile per la didattica a distanza o per le lezioni in classe. Il modulo è molto elastico e ricco di video, permette al docente di utilizzarlo per il numero di ore che ritiene più opportuno. inizia da qui.",
+          "en": "We have created a great module about badminton that can be used for distance learning or for lessons in class. The module is very flexible and full of videos, and lets teachers use it for as many hours as they see fit. Start here.",
+          "zh": "我们制作了一个精彩的羽毛球教学模块，可用于远程教学或课堂教学。该模块非常灵活，包含丰富的视频，老师可以根据需要安排任意课时使用。从这里开始。"
+        }
+      ],
+      "video": {
+        "url": "https://youtu.be/v0FkpF-1opM",
+        "label": { "it": "Guarda il modulo su YouTube", "en": "Watch the module on YouTube", "zh": "在 YouTube 上观看教学模块" }
+      }
+    }
+  ]
+}
