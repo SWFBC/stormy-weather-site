@@ -7,7 +7,24 @@
     },
     {
       "venue": "Palestra Buontalenti",
-      "photos": []
+      "photos": [
+        {
+          "src": "media/venues/20260303-215219.jpg",
+          "alt": {
+            "it": "Allenamento serale alla Palestra Buontalenti, con più campi in gioco",
+            "en": "Evening training at Palestra Buontalenti, several courts in play",
+            "zh": "Buontalenti 体育馆的晚间训练，多片场地同时进行"
+          }
+        },
+        {
+          "src": "media/venues/20260303-215250.jpg",
+          "alt": {
+            "it": "Un giocatore salta per uno smash alla Palestra Buontalenti",
+            "en": "A player jumps for a smash at Palestra Buontalenti",
+            "zh": "一名球员在 Buontalenti 体育馆跳起扣杀"
+          }
+        }
+      ]
     },
     {
       "venue": "Palestra Dante",
