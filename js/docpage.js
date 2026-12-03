@@ -2,6 +2,8 @@
    <body data-doc="...">. Page chrome switches IT / EN / ZH like the homepage.
    The Statuto text is Italian only; the Regolamento is [it, en, zh] (the Italian is the official text). */
 (function(){
+  /* sticky header: expose its height as --head-h for anchor offsets */
+  (function(h){if(!h)return;function set(){document.documentElement.style.setProperty("--head-h",h.offsetHeight+"px")}set();if(window.ResizeObserver)new ResizeObserver(set).observe(h);else addEventListener("resize",set)})(document.querySelector(".top"));
   var DOC=document.body.dataset.doc,lang=0,CODES=["it","en","zh"],data=null,shown=false;
   var MOTION_OFF=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
   if(!MOTION_OFF&&"IntersectionObserver" in window)document.documentElement.classList.add("js-motion");

@@ -1,5 +1,7 @@
 /* Stormy Weather site script. Content lives in content/*.json; this file only renders it. */
 (function(){
+  /* sticky header: expose its height as --head-h for anchor offsets */
+  (function(h){if(!h)return;function set(){document.documentElement.style.setProperty("--head-h",h.offsetHeight+"px")}set();if(window.ResizeObserver)new ResizeObserver(set).observe(h);else addEventListener("resize",set)})(document.querySelector(".top"));
   var FILES=["timetable","courses","prices","venues","news","gallery","faq"];
   function boot(D){
 
@@ -380,7 +382,7 @@
       expand(d);
       setTimeout(function(){
         var top=s.getBoundingClientRect().top;
-        if(top<72||top>innerHeight*.45)window.scrollTo({top:scrollY+top-88,behavior:MOTION_OFF?"auto":"smooth"});
+        var hh=(document.querySelector(".top")||{}).offsetHeight||0;if(top<hh+16||top>innerHeight*.45)window.scrollTo({top:scrollY+top-hh-16,behavior:MOTION_OFF?"auto":"smooth"});
       },MOTION_OFF?0:330);
     });
   }
