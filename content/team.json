@@ -8,62 +8,117 @@
   "members": [
     {
       "name": "Sekhar Roy",
-      "photo": "",
+      "wanted": false,
+      "photo": "media/team/sekhar-roy-presidente.png",
       "roles": [
-        { "it": "Presidente", "en": "President", "zh": "会长" },
-        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+        {
+          "it": "Presidente",
+          "en": "President",
+          "zh": "会长"
+        },
+        {
+          "it": "Allenatore",
+          "en": "Coach",
+          "zh": "教练"
+        }
       ]
     },
     {
       "name": "Martina Mina Martina",
+      "wanted": false,
       "photo": "",
       "roles": [
-        { "it": "Vicepresidente", "en": "Vice-president", "zh": "副会长" },
-        { "it": "Tesoriere", "en": "Treasurer", "zh": "财务" }
+        {
+          "it": "Vicepresidente",
+          "en": "Vice-president",
+          "zh": "副会长"
+        },
+        {
+          "it": "Tesoriere",
+          "en": "Treasurer",
+          "zh": "财务"
+        }
       ]
     },
     {
       "name": "Haruka Miyatsu",
-      "photo": "",
+      "wanted": false,
+      "photo": "media/team/haruka.png",
       "roles": [
-        { "it": "Consigliere", "en": "Board member", "zh": "理事" },
-        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+        {
+          "it": "Consigliere",
+          "en": "Board member",
+          "zh": "理事"
+        },
+        {
+          "it": "Allenatore",
+          "en": "Coach",
+          "zh": "教练"
+        }
       ]
     },
     {
       "name": "Mirella Militello",
-      "photo": "",
+      "wanted": false,
+      "photo": "media/team/mirella.png",
       "roles": [
-        { "it": "Consigliere", "en": "Board member", "zh": "理事" },
-        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+        {
+          "it": "Consigliere",
+          "en": "Board member",
+          "zh": "理事"
+        },
+        {
+          "it": "Allenatore",
+          "en": "Coach",
+          "zh": "教练"
+        }
       ]
     },
     {
       "name": "Flavio Gioja",
-      "photo": "",
+      "wanted": false,
+      "photo": "media/team/flavio-gioia.png",
       "roles": [
-        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+        {
+          "it": "Allenatore",
+          "en": "Coach",
+          "zh": "教练"
+        }
       ]
     },
     {
       "name": "Oleksandr Dudnyk",
-      "photo": "",
+      "wanted": false,
+      "photo": "media/team/swf-staff.png",
       "roles": [
-        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+        {
+          "it": "Allenatore",
+          "en": "Coach",
+          "zh": "教练"
+        }
+      ]
+    },
+    {
+      "name": "Angela Fiorentino",
+      "wanted": false,
+      "photo": "media/team/angela.png",
+      "roles": [
+        {
+          "it": "Volontaria",
+          "en": "volunteer",
+          "zh": "志愿者"
+        }
       ]
     },
     {
       "wanted": true,
       "photo": "",
       "roles": [
-        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
-      ]
-    },
-    {
-      "wanted": true,
-      "photo": "",
-      "roles": [
-        { "it": "Allenatore", "en": "Coach", "zh": "教练" }
+        {
+          "it": "Allenatore",
+          "en": "Coach",
+          "zh": "教练"
+        }
       ]
     }
   ],
