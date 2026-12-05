@@ -3,40 +3,138 @@
   "venues": [
     {
       "venue": "Palestra Manzoni",
-      "photos": []
+      "photos": [
+        {
+          "src": "media/venues/manzoni-1.webp",
+          "alt": {
+            "it": "Palestra Manzoni",
+            "en": "Manzoni Gym",
+            "zh": "曼佐尼健身房"
+          }
+        }
+      ]
     },
     {
       "venue": "Palestra Buontalenti",
       "photos": [
         {
-          "src": "media/venues/20260303-215219.jpg",
+          "src": "media/venues/buontalenti-1.webp",
           "alt": {
-            "it": "Allenamento serale alla Palestra Buontalenti, con più campi in gioco",
-            "en": "Evening training at Palestra Buontalenti, several courts in play",
-            "zh": "Buontalenti 体育馆的晚间训练，多片场地同时进行"
+            "it": "Palestra Buontalenti",
+            "en": "Buontalenti Gym",
+            "zh": "布昂塔伦蒂健身房"
           }
         },
         {
-          "src": "media/venues/20260303-215250.jpg",
+          "src": "media/venues/buontalenti-2.webp",
           "alt": {
-            "it": "Un giocatore salta per uno smash alla Palestra Buontalenti",
-            "en": "A player jumps for a smash at Palestra Buontalenti",
-            "zh": "一名球员在 Buontalenti 体育馆跳起扣杀"
+            "it": "Palestra Buontalenti",
+            "en": "Buontalenti Gym",
+            "zh": "布昂塔伦蒂健身房"
+          }
+        },
+        {
+          "src": "media/venues/buontalenti-3.webp",
+          "alt": {
+            "it": "Palestra Buontalenti",
+            "en": "Buontalenti Gym",
+            "zh": "布昂塔伦蒂健身房"
+          }
+        },
+        {
+          "src": "media/venues/buontalenti-4.webp",
+          "alt": {
+            "it": "Palestra Buontalenti",
+            "en": "Buontalenti Gym",
+            "zh": "布昂塔伦蒂健身房"
+          }
+        },
+        {
+          "src": "media/venues/buontalenti-5.webp",
+          "alt": {
+            "it": "Palestra Buontalenti",
+            "en": "Buontalenti Gym",
+            "zh": "布昂塔伦蒂健身房"
           }
         }
       ]
     },
     {
       "venue": "Palestra Dante",
-      "photos": []
+      "photos": [
+        {
+          "src": "media/venues/dante-1.webp",
+          "alt": {
+            "it": "Palestra Dante"
+          }
+        },
+        {
+          "src": "media/venues/dante-2.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/dante-3.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/dante-4.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/dante-5.webp",
+          "alt": {}
+        }
+      ]
     },
     {
       "venue": "Palestra Galileo Galilei",
-      "photos": []
+      "photos": [
+        {
+          "src": "media/venues/galilei-1.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/galilei-2.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/galilei-3.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/galilei-4.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/galilei-5.webp",
+          "alt": {}
+        }
+      ]
     },
     {
       "venue": "Palestra Valentini",
-      "photos": []
+      "photos": [
+        {
+          "src": "media/venues/valentini-prato-1.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/valentini-prato-2.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/valentini-prato-3.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/valentini-prato-4.webp",
+          "alt": {}
+        },
+        {
+          "src": "media/venues/valentini-prato-5.webp",
+          "alt": {}
+        }
+      ]
     }
   ]
 }
