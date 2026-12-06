@@ -67,14 +67,17 @@
     {
       "k": "photo",
       "t": {
-        "it": "Corso ragazzi alla Dante",
-        "en": "Kids’ course at Dante",
-        "zh": "Dante 体育馆少儿课程"
+        "it": "allenamenti di Badminton per tutte le età",
+        "en": "Badminton practice sessions for all ages",
+        "zh": "适合所有年龄段的羽毛球训练"
       },
       "d": "2026-11-05",
-      "c": "ragazzi",
+      "c": "allenamenti",
       "col": "Serate di club",
-      "alt": {}
+      "yt": "https://youtu.be/y6LSaTwLsCI?si=Avbd8Eh1d3ifA2QC",
+      "alt": {
+        "it": "Lo Stormy Weather Florence Badminton Club organizza allenamenti per tutte le età: dai giovani U11–U17 agli adulti!"
+      }
     },
     {
       "k": "video",
