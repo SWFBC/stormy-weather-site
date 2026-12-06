@@ -23,6 +23,7 @@
   --navy:#1E2A6E; --accent:#FF7A45; --accent-ink:#0C1130; color-scheme:dark}
 
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:1rem;line-height:1.5;
   padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 html[lang="zh"] *{letter-spacing:0!important}

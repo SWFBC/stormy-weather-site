@@ -85,6 +85,8 @@
 
   /* ---------- gallery ---------- */
   var CATS={};(D.gallery.categories||[]).forEach(function(c){CATS[c.id]=c.name});
+  var COLS={},COL_IDS=(D.gallery.collections||[]).map(function(c){COLS[c.id]=c.name;return c.id});
+  function colName(id){return COLS[id]?L(COLS[id]):(id||"")}
   var G=D.gallery.items;
   var PAGE=8,galCat="all",galCol="all",galSort="new",shown=PAGE,view=[];
   var grid=document.getElementById("grid"),moreBtn=document.getElementById("gal-more");
@@ -96,11 +98,12 @@
   }
   chipGroup("gal-cats",function(v){galCat=v;shown=PAGE;drawGrid()});
 
-  function collections(){var seen={};G.forEach(function(g){seen[g.col]=1});return Object.keys(seen).sort()}
+  /* the fixed collections, in the club's order, plus any unknown name still used by an item */
+  function collections(){var extra=[];G.forEach(function(g){if(g.col&&COL_IDS.indexOf(g.col)<0&&extra.indexOf(g.col)<0)extra.push(g.col)});return COL_IDS.concat(extra)}
   function drawCols(){
     var sel=document.getElementById("gal-col"),cols=collections();
     if(galCol!=="all"&&cols.indexOf(galCol)<0)galCol="all";
-    sel.innerHTML='<option value="all">'+L(["Tutte le raccolte","All collections","所有合集"])+'</option>'+cols.map(function(c){return '<option'+(c===galCol?' selected':'')+'>'+esc(c)+'</option>'}).join("");
+    sel.innerHTML='<option value="all">'+L(["Tutte le raccolte","All collections","所有合集"])+'</option>'+cols.map(function(c){return '<option value="'+esc(c)+'"'+(c===galCol?' selected':'')+'>'+esc(colName(c))+'</option>'}).join("");
   }
   document.getElementById("gal-col").addEventListener("change",function(e){galCol=e.target.value;shown=PAGE;drawGrid()});
   document.getElementById("gal-sort").addEventListener("change",function(e){galSort=e.target.value;drawGrid()});
@@ -114,7 +117,7 @@
     else if(g.src)media='<video src="'+g.src+'" muted playsinline preload="metadata"></video>';
     else media='<span class="art" aria-hidden="true"></span>';
     return media+'<span class="kind">'+L(CATS[g.c]||"")+'</span>'+(g.k==="video"||yt?'<span class="play" aria-hidden="true">▶</span>':'')+
-      '<span class="cap"><b>'+esc(L(g.t))+'</b><span>'+fmt(g.d)+' · '+esc(g.col)+'</span></span>';
+      '<span class="cap"><b>'+esc(L(g.t))+'</b><span>'+fmt(g.d)+' · '+esc(colName(g.col))+'</span></span>';
   }
   function drawGrid(){
     view=G.filter(function(g){return (galCat==="all"||g.c===galCat)&&(galCol==="all"||g.col===galCol)})
@@ -140,7 +143,7 @@
     else if(g.src)m.innerHTML='<video src="'+g.src+'" controls playsinline preload="auto"></video>';
     else m.innerHTML='<span class="tile" style="position:absolute;inset:0;aspect-ratio:auto;cursor:default"><span class="art"></span>'+(g.k==="video"?'<span class="play">▶</span>':'')+'</span>';
     document.getElementById("lb-title").textContent=L(g.t);
-    document.getElementById("lb-meta").textContent=fmt(g.d)+" · "+L(CATS[g.c]||"")+" · "+g.col;
+    document.getElementById("lb-meta").textContent=fmt(g.d)+" · "+L(CATS[g.c]||"")+" · "+colName(g.col);
     if(!lb.open){try{lb.showModal()}catch(e){lb.setAttribute("open","")}}
   }
   function closeLb(){var v=lb.querySelector("video");if(v)v.pause();lb.close?lb.close():lb.removeAttribute("open")}

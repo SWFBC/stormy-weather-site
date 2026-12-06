@@ -19,9 +19,9 @@
     {
       "id": "ragazzi",
       "name": {
-        "it": "Ragazzi",
-        "en": "Juniors",
-        "zh": "少儿"
+        "it": "Fuori Campo",
+        "en": "Off court",
+        "zh": "场外"
       }
     },
     {
@@ -30,6 +30,48 @@
         "it": "Eventi",
         "en": "Events",
         "zh": "活动"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "id": "campionati",
+      "name": {
+        "it": "Campionati",
+        "en": "Championships",
+        "zh": "锦标赛"
+      }
+    },
+    {
+      "id": "festa-dello-sport",
+      "name": {
+        "it": "Festa Dello Sport",
+        "en": "Sports Festival",
+        "zh": "体育节"
+      }
+    },
+    {
+      "id": "serate-in-club",
+      "name": {
+        "it": "Serate in Club",
+        "en": "Club nights",
+        "zh": "俱乐部之夜"
+      }
+    },
+    {
+      "id": "torneo-challenge",
+      "name": {
+        "it": "Torneo Challenge",
+        "en": "Challenge Tournament",
+        "zh": "挑战赛"
+      }
+    },
+    {
+      "id": "progetti-vari",
+      "name": {
+        "it": "Progetti vari",
+        "en": "Other projects",
+        "zh": "其他项目"
       }
     }
   ],
@@ -43,7 +85,7 @@
       },
       "d": "2026-11-08",
       "c": "tornei",
-      "col": "Campionati Provinciali 2026",
+      "col": "campionati",
       "yt": "",
       "alt": {}
     },
@@ -56,7 +98,7 @@
       },
       "d": "2026-11-09",
       "c": "tornei",
-      "col": "Campionati Regionali 2026",
+      "col": "campionati",
       "yt": "https://youtube.com/shorts/sA63deIK480?feature=share",
       "alt": {
         "it": "video che mostra i momenti salienti dei Campionati Regionali di Badminton della Toscana, tenutisi l'8 novembre 2026 alla Palestra Valentini di Prato",
@@ -73,7 +115,7 @@
       },
       "d": "2026-11-05",
       "c": "allenamenti",
-      "col": "Serate di club",
+      "col": "serate-in-club",
       "yt": "https://youtu.be/y6LSaTwLsCI?si=Avbd8Eh1d3ifA2QC",
       "alt": {
         "it": "Lo Stormy Weather Florence Badminton Club organizza allenamenti per tutte le età: dai giovani U11–U17 agli adulti!"
@@ -88,7 +130,7 @@
       },
       "d": "2026-10-17",
       "c": "allenamenti",
-      "col": "Serate di club",
+      "col": "serate-in-club",
       "yt": "https://youtube.com/shorts/lRAmI-hGziE",
       "alt": {
         "it": "Sabato al Galilei, allenamenti e partite",
@@ -105,7 +147,7 @@
       },
       "d": "2026-10-11",
       "c": "ragazzi",
-      "col": "Serate di club",
+      "col": "serate-in-club",
       "alt": {}
     },
     {
@@ -117,7 +159,7 @@
       },
       "d": "2026-10-01",
       "c": "allenamenti",
-      "col": "Serate di club",
+      "col": "serate-in-club",
       "alt": {}
     },
     {
@@ -129,7 +171,7 @@
       },
       "d": "2026-03-14",
       "c": "eventi",
-      "col": "La Nazione 2026",
+      "col": "progetti-vari",
       "alt": {}
     },
     {
@@ -141,7 +183,7 @@
       },
       "d": "2024-05-18",
       "c": "tornei",
-      "col": "Torneo CSI 2024",
+      "col": "campionati",
       "alt": {}
     },
     {
@@ -153,7 +195,7 @@
       },
       "d": "2024-05-18",
       "c": "tornei",
-      "col": "Torneo CSI 2024",
+      "col": "campionati",
       "alt": {}
     },
     {
@@ -165,7 +207,7 @@
       },
       "d": "2023-09-24",
       "c": "eventi",
-      "col": "Festa dello Sport 2023",
+      "col": "festa-dello-sport",
       "alt": {}
     },
     {
@@ -177,7 +219,7 @@
       },
       "d": "2023-09-24",
       "c": "eventi",
-      "col": "Festa dello Sport 2023",
+      "col": "festa-dello-sport",
       "alt": {}
     }
   ]

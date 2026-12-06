@@ -54,6 +54,28 @@ content:
               - name: zh
                 label: 中文
                 type: string
+      - name: collections
+        label: Raccolte (fisse)
+        type: object
+        list: true
+        readonly: true
+        fields:
+          - name: id
+            type: string
+          - name: name
+            label: "Nome"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
       - name: items
         label: Foto e video
         type: object
@@ -99,13 +121,19 @@ content:
               values:
                 - { value: tornei, label: "Tornei" }
                 - { value: allenamenti, label: "Allenamenti" }
-                - { value: ragazzi, label: "Ragazzi" }
+                - { value: ragazzi, label: "Fuori Campo" }
                 - { value: eventi, label: "Eventi" }
           - name: col
             label: Raccolta
-            type: string
+            type: select
             required: true
-            description: "Es. Campionati Regionali 2026. Usa lo stesso nome per raggruppare foto e video."
+            options:
+              values:
+                - { value: campionati, label: "Campionati" }
+                - { value: festa-dello-sport, label: "Festa Dello Sport" }
+                - { value: serate-in-club, label: "Serate in Club" }
+                - { value: torneo-challenge, label: "Torneo Challenge" }
+                - { value: progetti-vari, label: "Progetti vari" }
           - name: src
             label: Foto
             type: image
