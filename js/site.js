@@ -9,7 +9,9 @@
   var lang=0,CODES=["it","en","zh"],LOCALES=["it-IT","en-GB","zh-CN"];
   /* translatable strings are [it, en, zh] arrays, or {it, en, zh} objects in files edited from the dashboard */
   function L(p){if(Array.isArray(p))return p[lang]!=null?p[lang]:p[1];if(p&&typeof p==="object")return p[CODES[lang]]||p.it||p.en||"";return p}
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  /* media paths from content JSON: only our own media/ files or https URLs reach src attributes */
+  function src(u){u=String(u||"");return /^(media\/[\w.\/-]+|https:\/\/[^\s"'<>]+)$/.test(u)&&u.indexOf("..")<0?u:""}
   function fmt(iso){try{return new Intl.DateTimeFormat(LOCALES[lang],{day:"numeric",month:"short",year:"numeric"}).format(new Date(iso+"T12:00:00"))}catch(e){return iso}}
 
   /* ---------- timetable ---------- */
@@ -23,7 +25,7 @@
   function venues(){var seen=[];S.forEach(function(s){if(seen.indexOf(s.v)<0)seen.push(s.v)});return seen}
   function stripHTML(v){
     var ph=VP[v]||[],one;
-    if(ph.length)one=ph.map(function(p){return '<figure><img src="'+p.src+'" alt="'+esc(p.alt?L(p.alt):v)+'" draggable="false" loading="lazy" decoding="async"></figure>'});
+    if(ph.length)one=ph.map(function(p){return '<figure><img src="'+esc(src(p.src))+'" alt="'+esc(p.alt?L(p.alt):v)+'" draggable="false" loading="lazy" decoding="async"></figure>'});
     else{one=[];for(var i=1;i<=VP_MIN;i++)one.push('<figure class="'+(i%2?'':'o')+'"><span class="ph">'+esc(v)+' · '+L(["foto","photo","照片"])+' '+i+'</span></figure>')}
     var a=one.join(""),b=a.replace(/<figure/g,'<figure aria-hidden="true"');
     return '<div class="vgal" tabindex="0" role="region" aria-label="'+esc(L(["Foto di ","Photos of ","照片："])+v)+'"><div class="track">'+a+b+'</div></div>';
@@ -32,10 +34,10 @@
     var open={};rows.querySelectorAll("details[open]").forEach(function(d){open[d.dataset.k]=1});
     rows.innerHTML=S.filter(function(s){return ttFilter==="all"||s.g===ttFilter}).map(function(s){
       var k=S.indexOf(s);
-      return '<details data-k="'+k+'"'+(open[k]?' open':'')+'><summary><span class="day mono">'+L(s.d)+'</span><span class="mono">'+s.t+'</span>'+
-        '<span class="venue">'+esc(s.v)+' <span class="day">'+s.q+'</span></span>'+
-        '<span class="who '+s.g+'">'+L(W[s.g])+'</span><span class="plus" aria-hidden="true">+</span></summary>'+
-        '<div class="more"><span>'+esc(s.a)+'</span><span>'+s.c+' '+L(["campi","courts","片场地"])+'</span>'+
+      return '<details data-k="'+k+'"'+(open[k]?' open':'')+'><summary><span class="day mono">'+esc(L(s.d))+'</span><span class="mono">'+esc(s.t)+'</span>'+
+        '<span class="venue">'+esc(s.v)+' <span class="day">'+esc(s.q)+'</span></span>'+
+        '<span class="who '+esc(s.g)+'">'+L(W[s.g])+'</span><span class="plus" aria-hidden="true">+</span></summary>'+
+        '<div class="more"><span>'+esc(s.a)+'</span><span>'+esc(s.c)+' '+L(["campi","courts","片场地"])+'</span>'+
         '<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.v+", "+s.a)+'">'+L(["Apri la mappa ↗","Open map ↗","打开地图 ↗"])+'</a>'+
         stripHTML(s.v)+'</div></details>';
     }).join("");
@@ -94,7 +96,7 @@
   function drawCats(){
     var box=document.getElementById("gal-cats");
     box.innerHTML='<button type="button" data-f="all" aria-pressed="'+(galCat==="all")+'">'+L(["Tutte","All","全部"])+'</button>'+
-      Object.keys(CATS).map(function(k){return '<button type="button" data-f="'+k+'" aria-pressed="'+(galCat===k)+'">'+L(CATS[k])+'</button>'}).join("");
+      Object.keys(CATS).map(function(k){return '<button type="button" data-f="'+esc(k)+'" aria-pressed="'+(galCat===k)+'">'+esc(L(CATS[k]))+'</button>'}).join("");
   }
   chipGroup("gal-cats",function(v){galCat=v;shown=PAGE;drawGrid()});
 
@@ -112,12 +114,12 @@
   function ytId(u){var m=/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/.exec(u||"");return m?m[1]:""}
   function tileInner(g){
     var media,yt=ytId(g.yt);
-    if(yt)media='<img src="https://i.ytimg.com/vi/'+yt+'/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()"><span class="art" aria-hidden="true"></span>';
-    else if(g.src&&g.k==="photo")media='<img src="'+esc(g.src)+'" alt="'+esc(g.alt?L(g.alt):"")+'" loading="lazy" decoding="async">';
-    else if(g.src)media='<video src="'+g.src+'" muted playsinline preload="metadata"></video>';
+    if(yt)media='<img src="https://i.ytimg.com/vi/'+yt+'/hqdefault.jpg" alt="" loading="lazy" decoding="async" class="yt-th"><span class="art" aria-hidden="true"></span>';
+    else if(g.src&&g.k==="photo")media='<img src="'+esc(src(g.src))+'" alt="'+esc(g.alt?L(g.alt):"")+'" loading="lazy" decoding="async">';
+    else if(g.src)media='<video src="'+esc(src(g.src))+'" muted playsinline preload="metadata"></video>';
     else media='<span class="art" aria-hidden="true"></span>';
-    return media+'<span class="kind">'+L(CATS[g.c]||"")+'</span>'+(g.k==="video"||yt?'<span class="play" aria-hidden="true">▶</span>':'')+
-      '<span class="cap"><b>'+esc(L(g.t))+'</b><span>'+fmt(g.d)+' · '+esc(colName(g.col))+'</span></span>';
+    return media+'<span class="kind">'+esc(L(CATS[g.c]||""))+'</span>'+(g.k==="video"||yt?'<span class="play" aria-hidden="true">▶</span>':'')+
+      '<span class="cap"><b>'+esc(L(g.t))+'</b><span>'+esc(fmt(g.d))+' · '+esc(colName(g.col))+'</span></span>';
   }
   function drawGrid(){
     view=G.filter(function(g){return (galCat==="all"||g.c===galCat)&&(galCol==="all"||g.col===galCol)})
@@ -130,6 +132,8 @@
     moreBtn.textContent=L(["Carica altri (","Load more (","加载更多（"])+left+L([")",")","）"]);
   }
   moreBtn.addEventListener("click",function(){shown+=PAGE;drawGrid()});
+  /* hide YouTube thumbnails that fail to load (no inline handlers, so a strict CSP can apply) */
+  grid.addEventListener("error",function(e){if(e.target.classList&&e.target.classList.contains("yt-th"))e.target.remove()},true);
   grid.addEventListener("click",function(e){var b=e.target.closest(".tile");if(b)openLb(+b.dataset.i)});
 
   /* lightbox: full media loads only when opened */
@@ -139,8 +143,8 @@
     var yt=ytId(g.yt),link=document.getElementById("lb-yt");
     link.hidden=!yt;if(yt)link.href="https://www.youtube.com/watch?v="+yt;
     if(yt)m.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+yt+'?autoplay=1&rel=0" title="'+esc(L(g.t))+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
-    else if(g.src&&g.k==="photo")m.innerHTML='<img src="'+esc(g.src)+'" alt="'+esc(g.alt?L(g.alt):L(g.t))+'">';
-    else if(g.src)m.innerHTML='<video src="'+g.src+'" controls playsinline preload="auto"></video>';
+    else if(g.src&&g.k==="photo")m.innerHTML='<img src="'+esc(src(g.src))+'" alt="'+esc(g.alt?L(g.alt):L(g.t))+'">';
+    else if(g.src)m.innerHTML='<video src="'+esc(src(g.src))+'" controls playsinline preload="auto"></video>';
     else m.innerHTML='<span class="tile" style="position:absolute;inset:0;aspect-ratio:auto;cursor:default"><span class="art"></span>'+(g.k==="video"?'<span class="play">▶</span>':'')+'</span>';
     document.getElementById("lb-title").textContent=L(g.t);
     document.getElementById("lb-meta").textContent=fmt(g.d)+" · "+L(CATS[g.c]||"")+" · "+colName(g.col);

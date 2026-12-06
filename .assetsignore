@@ -4,3 +4,5 @@
 .gitignore
 .pages.yml
 README.md
+# local design previews (also gitignored)
+*-previews.html

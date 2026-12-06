@@ -10,7 +10,8 @@
   var DESK=function(){return window.matchMedia&&matchMedia("(min-width:900px)").matches};
 
   function L(p){if(Array.isArray(p))return p[lang]!=null?p[lang]:p[1];if(p&&typeof p==="object")return p[CODES[lang]]||p.it||"";return p}
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function https(u){u=String(u||"");return /^https:\/\//i.test(u)?u:"#"}
   /* _text_ marks italics in the original */
   function inl(s){return esc(s).replace(/_([^_]+)_/g,"<em>$1</em>")}
   function line(s){return '<p'+(/^([a-z]\)\s|•|-)/.test(s)?' class="i"':'')+'>'+inl(s)+'</p>'}
@@ -70,7 +71,7 @@
         if(s.code)body.push('<div class="support-code"><span>'+esc(L(s.code.label))+'</span><strong>'+esc(s.code.value)+'</strong></div>');
         if(s.steps)body.push('<ol class="support-steps">'+s.steps.map(function(x){return '<li>'+esc(L(x))+'</li>'}).join("")+'</ol>');
         if(s.note)body.push('<p class="note">'+esc(L(s.note))+'</p>');
-        if(s.link)body.push('<p class="support-link"><a href="'+esc(s.link)+'" target="_blank" rel="noopener">'+esc(s.link)+'</a></p>');
+        if(s.link)body.push('<p class="support-link"><a href="'+esc(https(s.link))+'" target="_blank" rel="noopener">'+esc(s.link)+'</a></p>');
         if(s.after)body.push('<p>'+esc(L(s.after))+'</p>');
         if(s.qr)body.push('<img class="support-qr" src="'+esc(s.qr.src)+'" alt="'+esc(L(s.qr.alt))+'" width="448" height="495" loading="lazy" decoding="async">');
         if(s.contact)body.push('<p class="support-contact"><a href="mailto:'+esc(s.contact.email)+'">'+esc(L(s.contact.label))+'</a> · '+esc(s.contact.email)+'</p>');
@@ -102,7 +103,7 @@
         s.p.forEach(function(p){body.push('<p>'+esc(L(p))+'</p>')});
         if(s.video){
           var id=(s.video.url.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/)||[])[1];
-          body.push('<a class="yt-card" href="'+esc(s.video.url)+'" target="_blank" rel="noopener">'+
+          body.push('<a class="yt-card" href="'+esc(https(s.video.url))+'" target="_blank" rel="noopener">'+
             (id?'<img src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt="" loading="lazy">':'')+
             '<span>'+esc(L(s.video.label))+' ↗</span></a>');
         }
