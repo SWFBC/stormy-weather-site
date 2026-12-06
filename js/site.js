@@ -177,7 +177,7 @@
      Supabase project "Stormy Weather Website" (Frankfurt), table contact_requests: insert-only for visitors.
      The publishable key is meant to be public. Never put the secret/service_role key here.
      Empty = mockup mode (artifact pages can't reach other hosts). */
-  var CF={url:"https://zqzvpszpzfiwlurnumje.supabase.co",key:"sb_publishable__vi78XG4lyKupdwb-r8YEg_VEE7nIjE",version:"2026-11-v3"};
+  var CF={url:"https://zqzvpszpzfiwlurnumje.supabase.co",key:"sb_publishable__vi78XG4lyKupdwb-r8YEg_VEE7nIjE",version:"2026-12-v4"};
   var cform=document.getElementById("cform"),cfStatus=document.getElementById("cf-status"),cfSend=document.getElementById("cf-send");
   var ageWrap=document.getElementById("cf-age-wrap");
   cform.addEventListener("change",function(e){

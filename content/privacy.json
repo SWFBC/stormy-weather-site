@@ -1,10 +1,10 @@
 {
   "note": "Informativa privacy (art. 13 GDPR) for the website and contact form. The Italian text is the official one; EN and ZH are courtesy translations. Keep 'version' equal to CF.version in js/site.js (saved with each contact request). Review with the owner before changing; see docs/CLUB_FACTS.md open points.",
-  "version": "2026-11-v3",
+  "version": "2026-12-v4",
   "updated": {
-    "it": "30 novembre 2026",
-    "en": "30 November 2026",
-    "zh": "2026 年 11 月 30 日"
+    "it": "6 dicembre 2026",
+    "en": "6 December 2026",
+    "zh": "2026 年 12 月 6 日"
   },
   "title": {
     "it": "Informativa sulla privacy",
@@ -359,9 +359,9 @@
                   "zh": "Cloudflare, Inc."
                 },
                 {
-                  "it": "Hosting del sito, distribuzione delle pagine e protezione da attacchi; fornisce anche la libreria grafica 3D del sito (cdnjs)",
-                  "en": "Website hosting, page delivery and protection from attacks; also serves the site’s 3D graphics library (cdnjs)",
-                  "zh": "网站托管、页面分发及攻击防护；同时提供网站的 3D 图形库（cdnjs）"
+                  "it": "Hosting del sito, distribuzione delle pagine e protezione da attacchi",
+                  "en": "Website hosting, page delivery and protection from attacks",
+                  "zh": "网站托管、页面分发及攻击防护"
                 },
                 {
                   "it": "Rete globale di data center: le pagine sono servite dal centro più vicino a chi visita il sito, che può trovarsi anche fuori dall’UE (vedi sezione 8)",
@@ -538,9 +538,9 @@
         },
         {
           "p": {
-            "it": "Alcuni contenuti sono caricati da servizi esterni, che ricevono il tuo indirizzo IP quando apri la pagina:",
-            "en": "Some content is loaded from external services, which receive your IP address when you open the page:",
-            "zh": "部分内容从外部服务加载，这些服务会在你打开页面时接收你的 IP 地址："
+            "it": "Le anteprime dei video sono caricate da un servizio esterno, che riceve il tuo indirizzo IP quando apri la pagina:",
+            "en": "Video previews are loaded from an external service, which receives your IP address when you open the page:",
+            "zh": "视频预览图从外部服务加载，该服务会在你打开页面时接收你的 IP 地址："
           }
         },
         {
@@ -549,11 +549,6 @@
               "it": "Video della galleria: le anteprime sono caricate dai server di YouTube (Google). Il video viene caricato solo quando tocchi l’anteprima, in modalità “privacy avanzata” (youtube-nocookie.com). Da quel momento YouTube può salvare informazioni sul tuo dispositivo secondo la propria informativa; se preferisci, puoi aprire il video direttamente su YouTube.",
               "en": "Gallery videos: preview images are loaded from YouTube (Google) servers. A video is loaded only when you tap its preview, in privacy-enhanced mode (youtube-nocookie.com). From then on YouTube may store information on your device under its own privacy policy; if you prefer, you can open the video on YouTube instead.",
               "zh": "相册视频：预览图从 YouTube（Google）服务器加载。只有在你点击预览图后，视频才会以“增强隐私”模式（youtube-nocookie.com）加载。此后 YouTube 可能会根据其自身隐私政策在你的设备上存储信息；如你愿意，也可以直接在 YouTube 上打开视频。"
-            },
-            {
-              "it": "Grafica 3D: la libreria che disegna il volano e la racchetta è fornita da cdnjs, un servizio di Cloudflare.",
-              "en": "3D graphics: the library that draws the shuttlecock and racket is served by cdnjs, a Cloudflare service.",
-              "zh": "3D 图形：绘制羽毛球和球拍的程序库由 Cloudflare 旗下的 cdnjs 服务提供。"
             }
           ]
         },
