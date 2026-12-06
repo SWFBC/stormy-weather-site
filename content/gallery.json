@@ -35,7 +35,7 @@
   ],
   "items": [
     {
-      "k": "video",
+      "k": "photo",
       "t": {
         "it": "Finali regionali",
         "en": "Regional finals",
@@ -43,8 +43,8 @@
       },
       "d": "2026-11-08",
       "c": "tornei",
-      "col": "Campionati Regionali 2026",
-      "yt": "https://www.instagram.com/p/Dfjls3BScVY/",
+      "col": "Campionati Provinciali 2026",
+      "yt": "",
       "alt": {}
     },
     {
@@ -65,7 +65,7 @@
       }
     },
     {
-      "k": "photo",
+      "k": "video",
       "t": {
         "it": "allenamenti di Badminton per tutte le età",
         "en": "Badminton practice sessions for all ages",
