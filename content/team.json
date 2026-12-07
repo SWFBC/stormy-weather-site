@@ -9,7 +9,7 @@
     {
       "name": "Sekhar Roy",
       "wanted": false,
-      "photo": "media/team/sekhar-roy-presidente.png",
+      "photo": "media/team/sekhar-roy-presidente.webp",
       "roles": [
         {
           "it": "Presidente",
@@ -26,7 +26,7 @@
     {
       "name": "Martina Mina Martina",
       "wanted": false,
-      "photo": "media/team/mina.png",
+      "photo": "media/team/mina.webp",
       "roles": [
         {
           "it": "Vicepresidente",
@@ -43,7 +43,7 @@
     {
       "name": "Haruka Miyatsu",
       "wanted": false,
-      "photo": "media/team/haruka.png",
+      "photo": "media/team/haruka.webp",
       "roles": [
         {
           "it": "Consigliere",
@@ -60,7 +60,7 @@
     {
       "name": "Mirella Militello",
       "wanted": false,
-      "photo": "media/team/mirella.png",
+      "photo": "media/team/mirella.webp",
       "roles": [
         {
           "it": "Consigliere",
@@ -77,7 +77,7 @@
     {
       "name": "Flavio Gioja",
       "wanted": false,
-      "photo": "media/team/flavio-gioia.png",
+      "photo": "media/team/flavio-gioia.webp",
       "roles": [
         {
           "it": "Allenatore",
@@ -89,7 +89,7 @@
     {
       "name": "Oleksandr Dudnyk",
       "wanted": false,
-      "photo": "media/team/swf-staff.png",
+      "photo": "media/team/swf-staff.webp",
       "roles": [
         {
           "it": "Aiuto Allenatore",
@@ -106,7 +106,7 @@
     {
       "name": "Angela Fiorentino",
       "wanted": false,
-      "photo": "media/team/angela.png",
+      "photo": "media/team/angela.webp",
       "roles": [
         {
           "it": "Volontaria",
