@@ -34,9 +34,9 @@
           "zh": "副会长"
         },
         {
-          "it": "Tesoriere",
-          "en": "Treasurer",
-          "zh": "财务"
+          "it": "Responsabile Progetto Scolastico",
+          "en": "School Project Manager",
+          "zh": "学校项目负责人"
         }
       ]
     },
@@ -51,9 +51,9 @@
           "zh": "理事"
         },
         {
-          "it": "Allenatore",
-          "en": "Coach",
-          "zh": "教练"
+          "it": "Coordinatore del torneo",
+          "en": "Tournament Coordinator",
+          "zh": "赛事协调员"
         }
       ]
     },
@@ -68,9 +68,9 @@
           "zh": "理事"
         },
         {
-          "it": "Allenatore",
-          "en": "Coach",
-          "zh": "教练"
+          "it": "Responsabile Eventi e Workshop",
+          "en": "Event and Workshop Manager",
+          "zh": "活动与研讨会经理"
         }
       ]
     },
