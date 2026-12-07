@@ -92,9 +92,9 @@
       "photo": "media/team/swf-staff.png",
       "roles": [
         {
-          "it": "Allenatore",
-          "en": "Coach",
-          "zh": "教练"
+          "it": "Aiuto Allenatore",
+          "en": "Assistant Coach",
+          "zh": "助理教练"
         }
       ]
     },
