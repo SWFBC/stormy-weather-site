@@ -87,7 +87,7 @@
         {
           "it": "Responsabile Corso per Allenatori",
           "en": "Head of the Coaching Course",
-          "zh": "Head of the Coaching Course"
+          "zh": "教练培训课程负责人"
         }
       ]
     },
@@ -110,7 +110,7 @@
       "roles": [
         {
           "it": "Volontaria",
-          "en": "volunteer",
+          "en": "Volunteer",
           "zh": "志愿者"
         }
       ]
@@ -125,11 +125,74 @@
           "zh": "教练"
         }
       ]
+    },
+    {
+      "wanted": true,
+      "photo": "",
+      "roles": [
+        {
+          "it": "Volontario/a",
+          "en": "Volunteer",
+          "zh": "志愿者"
+        }
+      ]
+    },
+    {
+      "wanted": true,
+      "photo": "",
+      "roles": [
+        {
+          "it": "Volontario/a",
+          "en": "Volunteer",
+          "zh": "志愿者"
+        }
+      ]
     }
   ],
   "wantedLabel": {
     "it": "Stiamo cercando",
     "en": "We're looking for a",
     "zh": "招募中"
+  },
+  "join": {
+    "title": {
+      "it": "Lavora con noi",
+      "en": "Join the team",
+      "zh": "加入我们"
+    },
+    "text": [
+      {
+        "it": "Il club va avanti grazie ai volontari. Se ami il badminton, o semplicemente lo sport e i ragazzi, c’è un posto per te: in palestra con i più piccoli, ai tornei, agli eventi, sui social.",
+        "en": "The club runs on volunteers. If you love badminton, or simply sport and young people, there’s a place for you: in the gym with the little ones, at tournaments, at events, on social media.",
+        "zh": "俱乐部的运转离不开志愿者。如果你热爱羽毛球，或者只是喜欢运动和孩子们，这里就有你的位置：在体育馆陪伴小朋友、参与比赛、组织活动、运营社交媒体。"
+      },
+      {
+        "it": "Non serve esperienza: ti affianchiamo noi. Scrivici e prendiamo un caffè insieme.",
+        "en": "No experience needed: we’ll work alongside you. Message us and let’s have a coffee together.",
+        "zh": "无需经验，我们会一路陪你上手。联系我们，一起喝杯咖啡吧。"
+      }
+    ],
+    "wa": "393201992219",
+    "waText": {
+      "it": "Ciao! Vorrei diventare volontario/a con Stormy Weather.",
+      "en": "Hi! I’d like to volunteer with Stormy Weather.",
+      "zh": "你好！我想成为 Stormy Weather 的志愿者。"
+    },
+    "waLabel": {
+      "it": "Scrivici su WhatsApp",
+      "en": "Message us on WhatsApp",
+      "zh": "通过 WhatsApp 联系我们"
+    },
+    "email": "stormy.weather.fbc@gmail.com",
+    "emailSubject": {
+      "it": "Volontariato",
+      "en": "Volunteering",
+      "zh": "志愿者"
+    },
+    "emailLabel": {
+      "it": "Mandaci un’email",
+      "en": "Email us",
+      "zh": "给我们发邮件"
+    }
   }
 }

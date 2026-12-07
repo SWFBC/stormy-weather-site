@@ -35,7 +35,7 @@
     rows.innerHTML=S.filter(function(s){return ttFilter==="all"||s.g===ttFilter}).map(function(s){
       var k=S.indexOf(s);
       return '<details data-k="'+k+'"'+(open[k]?' open':'')+'><summary><span class="day mono">'+esc(L(s.d))+'</span><span class="mono">'+esc(s.t)+'</span>'+
-        '<span class="venue">'+esc(s.v)+' <span class="day">'+esc(s.q)+'</span></span>'+
+        '<span class="venue">'+esc(s.v)+' <span class="day">'+esc(s.q)+'</span>'+(s.st==="standby"?' <span class="sb">'+L(["In attesa di conferma","Awaiting confirmation","待确认"])+'</span>':'')+'</span>'+
         '<span class="who '+esc(s.g)+'">'+L(W[s.g])+'</span><span class="plus" aria-hidden="true">+</span></summary>'+
         '<div class="more"><span>'+esc(s.a)+'</span><span>'+esc(s.c)+' '+L(["campi","courts","片场地"])+'</span>'+
         '<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.v+", "+s.a)+'">'+L(["Apri la mappa ↗","Open map ↗","打开地图 ↗"])+'</a>'+

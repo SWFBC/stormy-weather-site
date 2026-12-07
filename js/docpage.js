@@ -88,7 +88,13 @@
         return '<li class="tm'+(m.wanted?' wanted':'')+'"><div class="av" style="--i:'+i+'"><span class="ring" aria-hidden="true">'+(m.wanted?'':'<img class="bird" src="media/shuttle-fiba.png" alt="">')+'</span><span class="ph">'+pic+'</span></div>'+
           '<p class="who"><strong>'+esc(name)+'</strong>'+m.roles.map(function(r){return '<em>'+esc(L(r))+'</em>'}).join("")+'</p></li>';
       });
-      return {title:esc(L(T.title)),toc:[],body:'<ul class="team-grid">'+cards.join("")+'</ul>'};
+      var J=T.join,join="";
+      if(J){
+        var wa=/^[0-9]{8,15}$/.test(J.wa||"")?'<a class="cta" target="_blank" rel="noopener" href="https://wa.me/'+J.wa+'?text='+encodeURIComponent(L(J.waText))+'">'+esc(L(J.waLabel))+' ↗</a>':"";
+        var em=/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+[.][A-Za-z]{2,}$/.test(J.email||"")?'<a class="cta" href="mailto:'+J.email+'?subject='+encodeURIComponent(L(J.emailSubject))+'">'+esc(L(J.emailLabel))+'</a>':"";
+        join='<section class="join" aria-labelledby="join-h"><h2 id="join-h">'+esc(L(J.title))+'</h2>'+(J.text||[]).map(function(t){return '<p>'+esc(L(t))+'</p>'}).join("")+'<p class="join-go">'+wa+em+'</p></section>';
+      }
+      return {title:esc(L(T.title)),toc:[],body:'<ul class="team-grid">'+cards.join("")+'</ul>'+join};
     },
     scuola:function(S){
       var I=S.intro,toc=['<li><a href="#'+esc(I.id)+'">'+esc(L(I.h))+'</a></li>'];

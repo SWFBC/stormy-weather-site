@@ -536,7 +536,7 @@ content:
             label: 中文
             type: string
       - name: members
-        label: Persone (8 cerchi)
+        label: Persone (cerchi)
         type: object
         list:
           collapsible:
@@ -586,3 +586,98 @@ content:
           - name: zh
             label: 中文
             type: string
+      - name: join
+        label: "Lavora con noi (sotto il team)"
+        type: object
+        fields:
+          - name: title
+            label: "Titolo"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: text
+            label: "Paragrafi"
+            type: object
+            list: true
+            fields:
+              - name: it
+                label: Italiano
+                type: text
+                required: true
+              - name: en
+                label: English
+                type: text
+              - name: zh
+                label: 中文
+                type: text
+          - name: wa
+            label: "Numero WhatsApp (con 39, solo cifre)"
+            type: string
+          - name: waText
+            label: "Messaggio WhatsApp precompilato"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: waLabel
+            label: "Testo pulsante WhatsApp"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: email
+            label: "Email"
+            type: string
+          - name: emailSubject
+            label: "Oggetto email"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: emailLabel
+            label: "Testo pulsante email"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string

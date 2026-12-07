@@ -1,4 +1,5 @@
 {
+  "note": "Sessions in week order. \"st\": \"standby\" = slot requested but not yet confirmed: it shows 'In attesa di conferma' and is not counted in 'Nove sessioni a settimana'. When it is confirmed, delete \"st\" and raise the count in index.html (two places).",
   "sessions": [
     {
       "d": [
@@ -64,6 +65,20 @@
       "g": "kids",
       "a": "Via Puccinotti 55/57, Firenze",
       "c": 2
+    },
+    {
+      "d": [
+        "Ven",
+        "Fri",
+        "周五"
+      ],
+      "t": "17:00–19:00",
+      "v": "Palestra Manzoni",
+      "q": "Q5",
+      "g": "kids",
+      "a": "Via Giovanni Sgambati 12, Firenze",
+      "c": 2,
+      "st": "standby"
     },
     {
       "d": [

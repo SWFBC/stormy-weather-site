@@ -189,6 +189,7 @@ html[lang="zh"] .mid{line-height:1.35}
 .rows .venue{font-family:var(--display);font-weight:500;font-size:clamp(1.15rem,2.2vw,1.6rem);letter-spacing:-.03em}
 .rows .who{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
 .rows .who.kids{color:var(--accent)}
+.rows .sb{display:inline-block;vertical-align:middle;font-family:var(--body,inherit);font-size:.7rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px dashed var(--muted);padding:.1rem .45rem;white-space:nowrap}
 .plus{font-family:var(--mono);text-align:right}
 details[open]>summary .plus{transform:rotate(45deg);transform-origin:70% 50%}
 .rows .more{display:flex;gap:.5rem 2rem;flex-wrap:wrap;padding:0 0 1.2rem 0;font-size:.9rem;color:var(--muted)}
@@ -372,6 +373,7 @@ html[lang="zh"] .contact h2{line-height:1.15}
 .foot-club>span:first-child{color:var(--fg)}
 .foot-c{display:inline-flex;gap:.4rem;align-items:baseline;min-width:0}
 .foot-c .v{color:var(--fg);user-select:all;overflow-wrap:anywhere}
+.foot-legal{flex-basis:100%}
 .copy{font:inherit;font-size:.8rem;align-self:flex-start;background:none;border:0;padding:0;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.2rem;font-size:.85rem;color:var(--muted)}
 .foot a{text-decoration:none}
@@ -520,6 +522,11 @@ html[lang="zh"] .contact h2{line-height:1.15}
 .tm.wanted .ring::before{display:none}
 .tm.wanted .ph{background:none;border:2px dashed var(--line)}
 .tm.wanted .who strong{color:var(--muted)}
+.join{margin-top:4.5rem;padding-top:2.2rem;border-top:1px solid var(--line);max-width:44rem}
+.join h2{font-family:var(--display);font-weight:600;letter-spacing:-.03em;font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 1rem}
+.join p{font-size:1.1rem;line-height:1.6;margin:0 0 .8rem}
+.join .join-go{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin-top:1.6rem}
+.join .cta{font-size:clamp(1.15rem,2.4vw,1.5rem)}
 
 /* ---------- Per la scuola (scuola.html): YouTube link card for the teaching module ---------- */
 .yt-card{display:flex;flex-direction:column;max-width:28rem;text-decoration:none;color:var(--fg);border:1px solid var(--line)}
