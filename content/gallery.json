@@ -79,9 +79,9 @@
     {
       "k": "photo",
       "t": {
-        "it": "Finali regionali",
-        "en": "Regional finals",
-        "zh": "大区决赛"
+        "it": "Campionati Provinciali",
+        "en": "Provincial Championships",
+        "zh": "省级锦标赛"
       },
       "d": "2026-11-08",
       "c": "tornei",
@@ -139,15 +139,16 @@
       }
     },
     {
-      "k": "photo",
+      "k": "video",
       "t": {
-        "it": "Under 13 a Prato",
-        "en": "Under-13s in Prato",
-        "zh": "普拉托 U13"
+        "it": "Gioco Libero",
+        "en": "Free Game",
+        "zh": "免费游戏"
       },
-      "d": "2026-10-11",
-      "c": "ragazzi",
+      "d": "2023-10-11",
+      "c": "eventi",
       "col": "serate-in-club",
+      "yt": "https://www.youtube.com/watch?v=HJMQHOMk0AA",
       "alt": {}
     },
     {
@@ -172,6 +173,7 @@
       "d": "2026-03-14",
       "c": "eventi",
       "col": "progetti-vari",
+      "src": "media/gallery/la-nazione.webp",
       "alt": {}
     },
     {
@@ -184,6 +186,7 @@
       "d": "2024-05-18",
       "c": "tornei",
       "col": "torneo-challenge",
+      "src": "media/gallery/1-torneo-2026-219.webp",
       "alt": {}
     },
     {
@@ -193,9 +196,10 @@
         "en": "Mixed doubles final",
         "zh": "混双决赛"
       },
-      "d": "2024-05-18",
+      "d": "2026-05-30",
       "c": "tornei",
       "col": "torneo-challenge",
+      "yt": "https://youtube.com/shorts/V3PxVvCRC1U?feature=share",
       "alt": {}
     },
     {
@@ -205,9 +209,10 @@
         "en": "Sports festival",
         "zh": "体育节"
       },
-      "d": "2023-09-24",
+      "d": "2024-09-24",
       "c": "eventi",
       "col": "festa-dello-sport",
+      "src": "media/gallery/1filarete.webp",
       "alt": {}
     },
     {
@@ -220,6 +225,7 @@
       "d": "2023-09-24",
       "c": "eventi",
       "col": "festa-dello-sport",
+      "src": "media/gallery/cascine1.webp",
       "alt": {}
     }
   ]
