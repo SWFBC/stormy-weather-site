@@ -83,6 +83,11 @@
           "it": "Allenatore",
           "en": "Coach",
           "zh": "教练"
+        },
+        {
+          "it": "Responsabile Corso per Allenatori",
+          "en": "Head of the Coaching Course",
+          "zh": "Head of the Coaching Course"
         }
       ]
     },
