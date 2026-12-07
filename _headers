@@ -1,8 +1,10 @@
-# Cloudflare Pages response headers.
-# SOFT LAUNCH: the X-Robots-Tag line keeps search engines from listing the site.
-# Delete that line when real photos are in and the .it domain is connected.
+# Cloudflare response headers.
+# Public since 2026-12-07: search engines may list stormyweatherbadminton.it.
+# The old workers.dev address stays out of search results so Google shows only the .it domain.
+https://stormy-weather.stormy-weather-fbc.workers.dev/*
+  X-Robots-Tag: noindex
+
 /*
-  X-Robots-Tag: noindex, nofollow
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
