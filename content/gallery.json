@@ -86,6 +86,7 @@
       "d": "2026-11-08",
       "c": "tornei",
       "col": "campionati",
+      "src": "media/gallery/campionati-provinciali-toscana-03.webp",
       "yt": "",
       "alt": {}
     },
@@ -152,7 +153,7 @@
       "alt": {}
     },
     {
-      "k": "video",
+      "k": "photo",
       "t": {
         "it": "Esercizi di footwork",
         "en": "Footwork drill",
@@ -161,6 +162,7 @@
       "d": "2026-10-01",
       "c": "allenamenti",
       "col": "serate-in-club",
+      "src": "media/gallery/footwork.webp",
       "alt": {}
     },
     {
