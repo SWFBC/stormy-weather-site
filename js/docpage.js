@@ -102,7 +102,7 @@
       if(J){
         var wa=/^[0-9]{8,15}$/.test(J.wa||"")?'<a class="cta" target="_blank" rel="noopener" href="https://wa.me/'+J.wa+'?text='+encodeURIComponent(L(J.waText))+'">'+esc(L(J.waLabel))+' ↗</a>':"";
         var em=/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+[.][A-Za-z]{2,}$/.test(J.email||"")?'<a class="cta" href="mailto:'+J.email+'?subject='+encodeURIComponent(L(J.emailSubject))+'">'+esc(L(J.emailLabel))+'</a>':"";
-        join='<section class="join" aria-labelledby="join-h"><h2 id="join-h">'+esc(L(J.title))+'</h2>'+(J.text||[]).map(function(t){return '<p>'+esc(L(t))+'</p>'}).join("")+'<p class="join-go">'+wa+em+'</p></section>';
+        join='<section class="join has-mascot" aria-labelledby="join-h"><img class="mascot" src="media/brand/mascot.webp" width="430" height="480" alt="" loading="lazy" decoding="async"><div><h2 id="join-h">'+esc(L(J.title))+'</h2>'+(J.text||[]).map(function(t){return '<p>'+esc(L(t))+'</p>'}).join("")+'<p class="join-go">'+wa+em+'</p></div></section>';
       }
       return {title:esc(L(T.title)),toc:[],body:'<ul class="team-grid">'+cards.join("")+'</ul>'+join};
     },

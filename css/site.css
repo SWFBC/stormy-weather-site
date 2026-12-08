@@ -60,7 +60,19 @@ html{scroll-padding-top:calc(var(--head-h,5rem) + .75rem)}
 @media (max-width:380px){
   .top .cta.serve-link .slot{display:none}.top .logo{font-size:.95rem}
 }
-.logo{font-family:var(--display);font-weight:600;letter-spacing:-.04em;font-size:1.15rem;text-decoration:none}
+.logo{font-family:var(--display);font-weight:600;letter-spacing:-.04em;font-size:1.15rem;text-decoration:none;display:block;line-height:0}
+.logo img{display:block;height:44px;width:auto}
+@media (max-width:600px){.logo img{height:34px}}
+.foot .f-logo{display:block;height:60px;width:auto;margin-bottom:.8rem}
+.mascot{display:block;height:auto;max-width:100%}
+.doc-head.has-mascot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem 2.5rem;align-items:center;max-width:none}
+.doc-head-text{display:flex;flex-direction:column;gap:1.1rem;max-width:62rem}
+.doc-head.has-mascot .mascot{width:clamp(130px,20vw,240px)}
+.contact-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem 2.5rem;align-items:end}
+.contact-head .mascot{width:clamp(120px,18vw,240px)}
+.join.has-mascot{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem 2rem;align-items:center;max-width:52rem}
+.join.has-mascot .mascot{width:clamp(110px,16vw,180px)}
+@media (max-width:640px){.doc-head.has-mascot,.contact-head,.join.has-mascot{grid-template-columns:1fr}.doc-head.has-mascot .mascot,.contact-head .mascot{order:-1;width:120px}.join.has-mascot .mascot{width:110px}}
 .logo span{color:var(--accent)}
 .nav{display:flex;gap:.4rem 1.3rem;flex-wrap:wrap}
 .nav a{text-decoration:none;font-size:.95rem}
