@@ -41,7 +41,7 @@ ol,ul{list-style:none}
   border-bottom:3px solid var(--accent);padding-bottom:.1em;white-space:nowrap}
 .cta:hover{color:var(--accent)}
 .note{font-size:.875rem;color:var(--muted)}
-.step-link{display:inline-block;margin-top:.6rem;color:var(--accent);text-underline-offset:3px}
+.step-link{display:block;margin-top:.5rem;width:fit-content;color:var(--accent);text-underline-offset:3px}
 .step-link:hover{color:var(--fg)}
 .draft{font-family:var(--mono);font-size:.75rem;color:var(--accent)}
 
