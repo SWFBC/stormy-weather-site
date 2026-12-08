@@ -320,6 +320,17 @@ dialog.lb::backdrop{background:rgba(8,11,32,.84)}
 .faq summary:hover .q{color:var(--accent)}
 .faq .n{color:var(--muted);font-size:.85rem}
 .faq .a{padding:0 2.25rem 1.2rem 3.5rem;color:var(--muted);max-width:46rem}
+.faq-body .faq{max-width:52rem}
+.doc-head .search{margin-top:1.4rem}
+.pay{margin-top:1.6rem;padding:1.4rem 1.5rem;border:1px solid var(--line);max-width:40rem}
+.pay h3{font-family:var(--display);font-weight:500;font-size:clamp(1.25rem,2.4vw,1.6rem);letter-spacing:-.03em;margin:0 0 .4rem}
+.pay p{margin:0 0 1rem;color:var(--muted)}
+.pay dl{margin:0;display:grid;gap:.7rem}
+.pay dl>div{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:.2rem 1rem;align-items:baseline}
+.pay dt{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pay dd{margin:0;min-width:0}
+.pay .v{color:var(--fg);overflow-wrap:anywhere;user-select:all}
+@media (max-width:560px){.pay dl>div{grid-template-columns:1fr}}
 @media (max-width:639px){.faq summary{grid-template-columns:minmax(0,1fr) 1.25rem}.faq .n{display:none}.faq .a{padding:0 0 1.1rem}}
 
 /* documents */
@@ -369,14 +380,21 @@ dialog.lb::backdrop{background:rgba(8,11,32,.84)}
 .contact h2{font-family:var(--display);font-weight:500;font-size:clamp(2.4rem,8vw,6.5rem);line-height:.95;letter-spacing:-.055em;text-wrap:balance}
 html[lang="zh"] .contact h2{line-height:1.15}
 .contact h2 em{font-style:normal;color:var(--accent)}
-.foot-club{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;align-items:baseline;min-width:0}
-.foot-club>span:first-child{color:var(--fg)}
 .foot-c{display:inline-flex;gap:.4rem;align-items:baseline;min-width:0}
 .foot-c .v{color:var(--fg);user-select:all;overflow-wrap:anywhere}
-.foot-legal{flex-basis:100%}
-.foot-copy{flex-basis:100%;font-size:.75rem;opacity:.8}
 .copy{font:inherit;font-size:.8rem;align-self:flex-start;background:none;border:0;padding:0;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.2rem;font-size:.85rem;color:var(--muted)}
+.foot{border-top:1px solid var(--line);padding-top:2rem;font-size:.85rem;color:var(--muted)}
+.foot .f-main{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:2rem 3rem;align-items:start}
+.foot .f-id{display:flex;flex-direction:column;gap:.35rem;min-width:0}
+.foot .f-id strong{color:var(--fg);font-weight:500;font-size:.95rem;margin-bottom:.25rem}
+.foot .f-id .foot-c{margin-top:.15rem}
+.foot .f-links{display:flex;justify-content:flex-end;gap:2.5rem;text-align:right}
+.foot .f-links ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.foot-copy{text-align:center;border-top:1px solid var(--line);margin:2rem 0 0;padding-top:1.1rem;font-size:.75rem;opacity:.8}
+@media (max-width:700px){.foot .f-main{grid-template-columns:1fr}.foot .f-links{justify-content:flex-start;text-align:left;gap:3rem}}
+.contact .review{color:var(--muted)}
+.contact .review a{color:var(--fg)}
+.contact .review a:hover{color:var(--accent)}
 .foot a{text-decoration:none}
 .foot a:hover{color:var(--accent)}
 .social{display:flex;gap:.6rem 1.6rem;flex-wrap:wrap;align-items:baseline}

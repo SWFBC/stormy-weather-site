@@ -80,6 +80,16 @@
       body.push('</section>');
       return {title:esc(L(S.title)),toc:toc,body:body.join("")};
     },
+    faq:function(F){
+      var items=F.items.map(function(f,i){
+        return '<details><summary><span class="n mono">'+String(i+1).padStart(2,"0")+'</span><span class="q">'+esc(L(f.q))+'</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">'+esc(L(f.a))+'</p></details>';
+      });
+      var more='<section class="join faq-more"><h2>'+esc(L(["Non trovi la risposta?","Can’t find your answer?","没有找到答案？"]))+'</h2>'
+        +'<p>'+esc(L(["Scrivici: rispondiamo di solito in giornata.","Write to us: we usually reply the same day.","联系我们：我们通常当天回复。"]))+'</p>'
+        +'<p class="join-go"><a class="cta" href="index.html#contatti">'+esc(L(["Contattaci","Contact us","联系我们"]))+' →</a><a class="cta" href="index.html#contatti">'+esc(L(["Prenota la prova gratuita","Book a free trial","预约免费试课"]))+' →</a></p></section>';
+      return {title:esc(L(["Domande frequenti","Frequently asked questions","常见问题"])),toc:[],
+        body:'<div class="faq ruled" id="faq-list">'+items.join("")+'</div><p class="empty" id="faq-none" hidden>'+esc(L(["Nessuna domanda trovata. Scrivici su WhatsApp.","No questions match. Write to us on WhatsApp.","没有找到相关问题。请通过 WhatsApp 联系我们。"]))+'</p>'+more};
+    },
     team:function(T){
       var SIL='<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="38" r="20"/><path d="M10 100c2-24 20-38 40-38s38 14 40 38z"/></svg>';
       var cards=T.members.map(function(m,i){
@@ -160,7 +170,7 @@
     if(instant)return; /* re-render after a language switch: show the new text at once */
     io=io||new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15,rootMargin:"0px 0px -8% 0px"});
     document.querySelectorAll("#st-title, .st-body h2, .st-body h3").forEach(function(el){wrapWords(el);el.classList.add("rv");io.observe(el)});
-    document.querySelectorAll(".st-body header p, .st-tit > .lead, .st-art > p, .st-art > ul, .st-art > .tbl, .st-art > .sg-box, .st-art > .yt-card, .team-grid > .tm, .reg-close > *, .doc-version").forEach(function(el){
+    document.querySelectorAll(".st-body header p, .st-tit > .lead, .st-art > p, .st-art > ul, .st-art > .tbl, .st-art > .sg-box, .st-art > .yt-card, .team-grid > .tm, #faq-list > details, .faq-more, .reg-close > *, .doc-version").forEach(function(el){
       var sib=[].indexOf.call(el.parentNode.children,el);el.style.setProperty("--b",Math.min(sib,6));el.classList.add("rb");io.observe(el);
     });
   }
@@ -170,8 +180,42 @@
     document.getElementById("st-title").innerHTML=o.title;
     var tl=document.getElementById("st-toc-list");if(tl)tl.innerHTML=o.toc.join("");
     document.getElementById("st-body").innerHTML=o.body;
+    if(faqQ){faqQ.placeholder=L(["Cerca una domanda","Search a question","搜索问题"]);filterFaq()}
     reveal(shown);shown=true;
   }
+
+  /* ---------- FAQ page: live search and one answer open at a time ---------- */
+  var faqQ=document.getElementById("faq-q");
+  function filterFaq(){
+    var q=faqQ.value.trim().toLowerCase(),n=0;
+    document.querySelectorAll("#faq-list>details").forEach(function(d){var hit=!q||d.textContent.toLowerCase().indexOf(q)>=0;d.hidden=!hit;if(hit)n++});
+    var none=document.getElementById("faq-none");if(none)none.hidden=n>0;
+  }
+  if(faqQ)faqQ.addEventListener("input",filterFaq);
+  var EASE="cubic-bezier(.16,1,.3,1)";
+  function panelOf(d){return d.querySelector(":scope>:not(summary)")}
+  function expand(d){
+    d.open=true;var c=panelOf(d);if(!c||!c.animate||MOTION_OFF)return;
+    var h=c.scrollHeight;c.style.overflow="hidden";
+    c.animate([{height:"0px",opacity:0},{height:h+"px",opacity:1}],{duration:380,easing:EASE}).onfinish=function(){c.style.overflow=""};
+  }
+  function collapse(d){
+    var c=panelOf(d);if(!c||!c.animate||MOTION_OFF){d.open=false;return}
+    var h=c.offsetHeight;c.style.overflow="hidden";
+    var a=c.animate([{height:h+"px",opacity:1},{height:"0px",opacity:0}],{duration:300,easing:EASE,fill:"forwards"});
+    a.onfinish=function(){d.open=false;c.style.overflow="";a.cancel()};
+  }
+  if(DOC==="faq")document.getElementById("st-body").addEventListener("click",function(e){
+    var s=e.target.closest("summary"),box=s&&s.parentNode.parentNode;if(!box||box.id!=="faq-list")return;
+    e.preventDefault();var d=s.parentNode;
+    if(d.open){collapse(d);return}
+    box.querySelectorAll(":scope>details[open]").forEach(collapse);
+    expand(d);
+    setTimeout(function(){
+      var top=s.getBoundingClientRect().top;
+      var hh=(document.querySelector(".top")||{}).offsetHeight||0;if(top<hh+16||top>innerHeight*.45)window.scrollTo({top:scrollY+top-hh-16,behavior:MOTION_OFF?"auto":"smooth"});
+    },MOTION_OFF?0:330);
+  });
 
   function setLang(n){
     lang=n;
@@ -187,6 +231,14 @@
     }
   }
   [0,1,2].forEach(function(i){document.getElementById("lang-"+i).addEventListener("click",function(){setLang(i)})});
+  /* footer copy buttons */
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".copy");if(!b)return;
+    var el=document.getElementById(b.dataset.copy);if(!el)return;
+    var done=function(){var o=b.textContent;b.textContent=L(["Copiato","Copied","已复制"]);setTimeout(function(){b.textContent=o},1500)};
+    var sel=function(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)};
+    try{navigator.clipboard.writeText(el.dataset.raw||el.textContent).then(done,sel)}catch(x){sel()}
+  });
 
   var toc=document.getElementById("st-toc");
   if(toc)toc.addEventListener("click",function(e){if(e.target.closest("a")&&!DESK())toc.open=false});

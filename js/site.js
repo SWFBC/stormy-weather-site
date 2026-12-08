@@ -2,7 +2,7 @@
 (function(){
   /* sticky header: expose its height as --head-h for anchor offsets */
   (function(h){if(!h)return;function set(){document.documentElement.style.setProperty("--head-h",h.offsetHeight+"px")}set();if(window.ResizeObserver)new ResizeObserver(set).observe(h);else addEventListener("resize",set)})(document.querySelector(".top"));
-  var FILES=["timetable","courses","prices","venues","news","gallery","faq"];
+  var FILES=["timetable","courses","prices","venues","news","gallery"];
   function boot(D){
 
   /* lang: 0 = Italiano, 1 = English, 2 = 中文. Every translatable string is [it, en, zh]. */
@@ -159,19 +159,6 @@
   lb.addEventListener("close",function(){document.getElementById("lb-media").innerHTML=""});
 
 
-  /* ---------- FAQ ---------- */
-  var F=D.faq.items;
-  var faqQ=document.getElementById("faq-q"),faqList=document.getElementById("faq-list");
-  function drawFaq(){
-    var q=faqQ.value.trim().toLowerCase(),out=[];
-    F.forEach(function(f,i){
-      var Q=L(f.q),A=L(f.a);
-      if(q&&(Q+" "+A).toLowerCase().indexOf(q)<0)return;
-      out.push('<details><summary><span class="n mono">'+String(i+1).padStart(2,"0")+'</span><span class="q">'+esc(Q)+'</span><span class="plus" aria-hidden="true">+</span></summary><p class="a">'+esc(A)+'</p></details>');
-    });
-    faqList.innerHTML=out.length?out.join(""):'<p class="empty">'+L(["Nessuna domanda trovata. Scrivici su WhatsApp.","No questions match. Write to us on WhatsApp.","没有找到相关问题。请通过 WhatsApp 联系我们。"])+'</p>';
-  }
-  faqQ.addEventListener("input",drawFaq);
 
   /* ---------- contact form ----------
      Supabase project "Stormy Weather Website" (Frankfurt), table contact_requests: insert-only for visitors.
@@ -366,40 +353,12 @@
     document.addEventListener("visibilitychange",function(){if(document.hidden){if(!dotted)stop()}else resume()});
   }
 
-  /* ---------- FAQ and Regolamento: one answer open at a time, smooth height, opened item brought into view ---------- */
-  var EASE="cubic-bezier(.16,1,.3,1)";
-  function panelOf(d){return d.querySelector(":scope>:not(summary)")}
-  function expand(d){
-    d.open=true;var c=panelOf(d);if(!c||!c.animate||MOTION_OFF)return;
-    var h=c.scrollHeight;c.style.overflow="hidden";
-    c.animate([{height:"0px",opacity:0},{height:h+"px",opacity:1}],{duration:380,easing:EASE}).onfinish=function(){c.style.overflow=""};
-  }
-  function collapse(d){
-    var c=panelOf(d);if(!c||!c.animate||MOTION_OFF){d.open=false;return}
-    var h=c.offsetHeight;c.style.overflow="hidden";
-    var a=c.animate([{height:h+"px",opacity:1},{height:"0px",opacity:0}],{duration:300,easing:EASE,fill:"forwards"});
-    a.onfinish=function(){d.open=false;c.style.overflow="";a.cancel()};
-  }
-  function accordion(box){
-    box.addEventListener("click",function(e){
-      var s=e.target.closest("summary");if(!s||s.parentNode.parentNode!==box)return;
-      e.preventDefault();var d=s.parentNode;
-      if(d.open){collapse(d);return}
-      box.querySelectorAll(":scope>details[open]").forEach(collapse);
-      expand(d);
-      setTimeout(function(){
-        var top=s.getBoundingClientRect().top;
-        var hh=(document.querySelector(".top")||{}).offsetHeight||0;if(top<hh+16||top>innerHeight*.45)window.scrollTo({top:scrollY+top-hh-16,behavior:MOTION_OFF?"auto":"smooth"});
-      },MOTION_OFF?0:330);
-    });
-  }
-  accordion(document.getElementById("faq-list"));
 
 
   /* ---------- 05: rally line on scroll ---------- */
   var RALLY_STOPS=[
     ["orari",["Orari","Timetable","时间表"]],["corsi",["Corsi e servizi","Courses","课程与服务"]],["quote",["Quote","Prices","价格"]],
-    ["news",["News","News","新闻"]],["galleria",["Galleria","Gallery","相册"]],["faq",["FAQ","FAQ","常见问题"]],
+    ["news",["News","News","新闻"]],["galleria",["Galleria","Gallery","相册"]],
     ["club",["Il club","The club","俱乐部"]],["contatti",["Contatti","Contact","联系我们"]]
   ];
   var rally=document.getElementById("rally"),rPath=document.getElementById("rally-path"),rTrail=document.getElementById("rally-trail"),
@@ -457,6 +416,14 @@
       return '<li><span><span>'+esc(L(p.label))+'</span><small>'+esc(L(p.detail))+'</small></span><span class="p mono">'+esc(p.price)+'</span></li>';
     }).join("");
     document.getElementById("prices-notes").innerHTML=D.prices.notes.map(function(n){return '<p class="note">'+esc(L(n))+'</p>'}).join("");
+    var P=D.prices.payment,box=document.getElementById("prices-pay");
+    if(P&&box){
+      var iban=String(P.iban||"").replace(/\s/g,"").toUpperCase();
+      box.innerHTML='<h3>'+esc(L(P.title))+'</h3><p>'+esc(L(P.text))+'</p><dl>'
+        +(/^IT[0-9]{2}[A-Z][0-9A-Z]{22}$/.test(iban)?'<div><dt>IBAN</dt><dd><span class="v mono" id="iban" data-raw="'+iban+'">'+iban.replace(/(.{4})(?!$)/g,"$1 ")+'</span> <button type="button" class="copy" data-copy="iban">'+L(["Copia","Copy","复制"])+'</button></dd></div>':'')
+        +'<div><dt>'+esc(L(P.holderL))+'</dt><dd>'+esc(P.holder)+'</dd></div>'
+        +'<div><dt>'+esc(L(P.reasonL))+'</dt><dd>'+esc(L(P.reason))+'</dd></div></dl>';
+    }
   }
   function drawCompare(){
     var c=D.prices.compare,box=document.getElementById("prices-compare");if(!c||!box)return;
@@ -473,7 +440,7 @@
       +'</tbody></table>'
       +'<p class="note foot"><a href="#rotazione">'+esc(L(c.foot))+'</a></p>';
   }
-  function drawAll(){drawCourses();drawPrices();drawCompare();drawRows();drawNews();drawCats();drawCols();drawGrid();drawFaq()}
+  function drawAll(){drawCourses();drawPrices();drawCompare();drawRows();drawNews();drawCats();drawCols();drawGrid()}
 
   function setLang(n){
     lang=n;
@@ -481,7 +448,6 @@
       if(el.dataset.it===undefined)el.dataset.it=el.innerHTML;
       el.innerHTML=[el.dataset.it,el.dataset.en,el.dataset.zh||el.dataset.en][n];
     });
-    faqQ.placeholder=L(["Cerca una domanda","Search a question","搜索问题"]);
     for(var i=0;i<3;i++)document.getElementById("lang-"+i).setAttribute("aria-pressed",String(i===n));
     document.documentElement.lang=CODES[n];
     wrapHero();
@@ -491,12 +457,13 @@
   }
   [0,1,2].forEach(function(i){document.getElementById("lang-"+i).addEventListener("click",function(){setLang(i)})});
 
-  document.querySelectorAll(".copy").forEach(function(b){
-    b.addEventListener("click",function(){
-      var el=document.getElementById(b.dataset.copy),done=function(){var o=b.textContent;b.textContent=L(["Copiato","Copied","已复制"]);setTimeout(function(){b.textContent=o},1500)};
-      var sel=function(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)};
-      try{navigator.clipboard.writeText(el.textContent).then(done,sel)}catch(e){sel()}
-    });
+  /* copy buttons, delegated so rendered ones (the IBAN) work too; data-raw copies without spaces */
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".copy");if(!b)return;
+    var el=document.getElementById(b.dataset.copy);if(!el)return;
+    var done=function(){var o=b.textContent;b.textContent=L(["Copiato","Copied","已复制"]);setTimeout(function(){b.textContent=o},1500)};
+    var sel=function(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)};
+    try{navigator.clipboard.writeText(el.dataset.raw||el.textContent).then(done,sel)}catch(x){sel()}
   });
   if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){var f=document.getElementById("fly");if(f)f.remove()}
   document.documentElement.lang="it";

@@ -25,7 +25,7 @@
       <a href="#quote" data-en="Prices" data-zh="价格">Quote</a>
       <a href="#news" data-en="News" data-zh="新闻">News</a>
       <a href="#galleria" data-en="Gallery" data-zh="相册">Galleria</a>
-      <a href="#faq" data-en="FAQ" data-zh="常见问题">FAQ</a>
+      <a href="faq.html" data-en="FAQ" data-zh="常见问题">FAQ</a>
       <a href="#club" data-en="Club" data-zh="俱乐部">Club</a>
       <a href="team.html" data-en="Team" data-zh="团队">Team</a>
       <a href="scuola.html" data-en="For schools" data-zh="走进校园">Per la scuola</a>
@@ -132,6 +132,7 @@
       <p class="mid" data-en="The quarterly plan is the best value. We don’t rent courts." data-zh="季度套餐最划算。我们不出租场地。">La formula trimestrale è la più conveniente. Non affittiamo campi.</p>
       <ul class="prices ruled" id="prices-list"></ul>
       <div id="prices-notes" class="stack" style="gap:.6rem"></div>
+      <div class="pay" id="prices-pay"></div>
       <div class="cmp" id="prices-compare"></div>
     </div>
   </section>
@@ -168,21 +169,15 @@
     </div>
   </section>
 
-  <section class="sec" id="faq">
-    <span class="label" data-en="FAQ (08)" data-zh="常见问题 (08)">FAQ (08)</span>
-    <div class="stack">
-      <p class="mid" data-en="Answers to the questions we hear most." data-zh="最常见问题的解答。">Le risposte alle domande più frequenti.</p>
-      <input class="search" id="faq-q" type="search" placeholder="Cerca una domanda" aria-label="Cerca nelle FAQ">
-      <div class="faq ruled" id="faq-list"></div>
-    </div>
-  </section>
 
   <section class="sec" id="club">
-    <span class="label" data-en="The club (09)" data-zh="俱乐部 (09)">Il club (09)</span>
+    <span class="label" data-en="The club (08)" data-zh="俱乐部 (08)">Il club (08)</span>
     <div class="stack">
       <p class="mid" data-en="Our history and the documents that govern the club." data-zh="我们的历史，以及规范俱乐部的文件。">La nostra storia e i documenti che regolano il club.</p>
       <p class="history"><span data-en="A.S.D. Stormy Weather Florence Badminton Club is an amateur sports association affiliated with FIBa, with training in Florence and Prato." data-zh="A.S.D. Stormy Weather Florence Badminton Club 是隶属于 FIBa 的业余体育协会，在佛罗伦萨和普拉托开展训练。">A.S.D. Stormy Weather Florence Badminton Club è un’associazione sportiva dilettantistica affiliata alla FIBa, con allenamenti a Firenze e Prato.</span> <a class="story-link" href="storia.html" data-en="Read our story →" data-zh="阅读我们的故事 →">Leggi la nostra storia →</a></p>
       <ul class="docs ruled">
+        <li id="faq-doc"><h3><a class="doc-link" href="faq.html" data-en="Frequently asked questions →" data-zh="常见问题 →">Domande frequenti →</a></h3><span class="file mono" data-en="Page · IT / EN / 中文" data-zh="页面 · IT / EN / 中文">Pagina · IT / EN / 中文</span><p data-en="Free trial, timetable, fees, medical certificate, equipment and children’s courses: the answers to the questions we hear most." data-zh="免费试课、时间表、费用、体检证明、装备和少儿课程：最常见问题的解答。">Prova gratuita, orari, quote, certificato medico, attrezzatura e corsi per ragazzi: le risposte alle domande più frequenti.</p>
+          <div class="doc-actions"><a class="pdf dl" href="faq.html" data-en="Read the FAQ →" data-zh="阅读常见问题 →">Leggi le FAQ →</a></div></li>
         <li id="storia"><h3><a class="doc-link" href="storia.html" data-en="Club history →" data-zh="俱乐部历史 →">Storia del club →</a></h3><span class="file mono" data-en="Page · IT / EN / 中文" data-zh="页面 · IT / EN / 中文">Pagina · IT / EN / 中文</span><p data-en="How the club began in 1988, the difficult years and how it grew from 6 to 60 members." data-zh="俱乐部如何于 1988 年创立、度过艰难岁月，以及会员如何从 6 人增长到 60 人。">Come è nato il club nel 1988, gli anni difficili e come è passato da 6 a 60 tesserati.</p>
           <div class="doc-actions"><a class="pdf dl" href="storia.html" data-en="Read the story →" data-zh="阅读俱乐部故事 →">Leggi la storia →</a></div></li>
         <li id="statuto"><h3><a class="doc-link" href="statuto.html" data-en="Constitution (Statuto) →" data-zh="章程 (Statuto) →">Statuto →</a></h3><span class="file mono" data-en="Page · 28 articles" data-zh="页面 · 28 条">Pagina · 28 articoli</span><p data-en="The association’s aims, membership rules and governing bodies. Full text in Italian, approved on 4 March 2024." data-zh="协会宗旨、会员规则和管理机构。意大利语全文，2024 年 3 月 4 日通过。">Scopi dell’associazione, regole per i soci e organi direttivi. Testo integrale approvato il 4 marzo 2024.</p>
@@ -223,7 +218,7 @@
   </section>
 
   <section class="sec contact" id="contatti">
-    <span class="label" data-en="Contact (10)" data-zh="联系我们 (10)">Contatti (10)</span>
+    <span class="label" data-en="Contact (09)" data-zh="联系我们 (09)">Contatti (09)</span>
     <div class="stack">
       <h2><span data-en="Want to try? The first time is" data-zh="想试试吗？第一次">Vuoi provare? La prima volta è</span> <em data-en="free." data-zh="免费。">gratis.</em></h2>
       <nav class="social" aria-label="Social">
@@ -233,6 +228,7 @@
         <a href="https://www.youtube.com/@StormyWeather-bad" target="_blank" rel="noopener">YouTube ↗</a>
         <a href="https://www.tiktok.com/@shekhar_badminton.hub" target="_blank" rel="noopener">TikTok ↗</a>
       </nav>
+      <p class="review"><span data-en="Already training with us?" data-zh="已经在和我们一起训练了？">Ti alleni già con noi?</span> <a href="https://g.page/r/CZhzNqRu_4oEEBE/review" target="_blank" rel="noopener" data-en="Leave us a Google review ★ ↗" data-zh="在 Google 上给我们留下评价 ★ ↗">Lasciaci una recensione su Google ★ ↗</a></p>
 
       <p class="cform-intro" data-en="Fill in the form and we’ll get back to you to book your trial." data-zh="填写表格，我们会联系你安排试打。">Compila il modulo e ti ricontattiamo per fissare la prova.</p>
       <form class="cform" id="cform" novalidate>
@@ -287,14 +283,21 @@
   </section>
 
   <footer class="foot">
-    <span class="foot-club">
-      <span>A.S.D. Stormy Weather Florence Badminton Club</span>
-      <span class="foot-c"><span class="caps">WhatsApp</span> <span class="v" id="wa">320 199 2219</span> <button type="button" class="copy" data-copy="wa" data-en="Copy" data-zh="复制">Copia</button></span>
-      <span class="foot-c"><span class="caps">Email</span> <span class="v" id="em">stormy.weather.fbc@gmail.com</span> <button type="button" class="copy" data-copy="em" data-en="Copy" data-zh="复制">Copia</button></span>
-      <span class="foot-legal" data-en="Registered office: Via G.B. Vico 19, 50136 Florence · Tax code 94028730482" data-zh="注册地址：Via G.B. Vico 19, 50136 Firenze · 税号 94028730482">Sede legale: Via G.B. Vico 19, 50136 Firenze · Codice fiscale 94028730482</span>
-    </span>
-    <span><a href="sostienici.html" data-en="Support the club" data-zh="支持俱乐部">Sostieni il club</a> · <a href="statuto.html" data-en="Constitution" data-zh="章程">Statuto</a> · <a href="privacy.html" data-en="Privacy" data-zh="隐私">Privacy</a> · <a href="#safeguarding" data-en="Safeguarding" data-zh="安全保障">Safeguarding</a> · <a href="regolamento.html" data-en="Rules" data-zh="守则">Regolamento</a> · <a href="https://www.instagram.com/stormy.weather.firenze.bc/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/FirenzeBadminton" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/@StormyWeather-bad" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@shekhar_badminton.hub" target="_blank" rel="noopener">TikTok</a> · <a href="https://app.pagescms.org" target="_blank" rel="noopener" data-en="Volunteer area ↗" data-zh="志愿者后台 ↗">Area volontari ↗</a></span>
-    <span class="foot-copy">© 2026 A.S.D. Stormy Weather Florence Badminton Club · <span data-en="Website by srcreatives" data-zh="网站制作：srcreatives">Sito realizzato da srcreatives</span></span>
+    <div class="f-main">
+      <div class="f-id">
+        <strong>A.S.D. Stormy Weather Florence Badminton Club</strong>
+        <span data-en="Registered office: Via G.B. Vico 19, 50136 Florence" data-zh="注册地址：Via G.B. Vico 19, 50136 Firenze">Sede legale: Via G.B. Vico 19, 50136 Firenze</span>
+        <span data-en="Tax code 94028730482" data-zh="税号 94028730482">Codice fiscale 94028730482</span>
+        <span class="foot-c"><span class="caps">WhatsApp</span> <span class="v" id="wa">320 199 2219</span> <button type="button" class="copy" data-copy="wa" data-en="Copy" data-zh="复制">Copia</button></span>
+        <span class="foot-c"><span class="caps">Email</span> <span class="v" id="em">stormy.weather.fbc@gmail.com</span> <button type="button" class="copy" data-copy="em" data-en="Copy" data-zh="复制">Copia</button></span>
+        <span class="foot-c"><span class="caps">PEC</span> <span class="v" id="pec">swf-badminton@pec.it</span> <button type="button" class="copy" data-copy="pec" data-en="Copy" data-zh="复制">Copia</button></span>
+      </div>
+      <nav class="f-links" aria-label="Footer">
+        <ul><li><a href="faq.html" data-en="FAQ" data-zh="常见问题">FAQ</a></li><li><a href="sostienici.html" data-en="Support the club" data-zh="支持俱乐部">Sostieni il club</a></li><li><a href="statuto.html" data-en="Constitution" data-zh="章程">Statuto</a></li><li><a href="regolamento.html" data-en="Rules" data-zh="守则">Regolamento</a></li><li><a href="privacy.html" data-en="Privacy" data-zh="隐私">Privacy</a></li><li><a href="#safeguarding" data-en="Safeguarding" data-zh="安全保障">Safeguarding</a></li><li><a href="https://app.pagescms.org" target="_blank" rel="noopener" data-en="Volunteer area ↗" data-zh="志愿者后台 ↗">Area volontari ↗</a></li></ul>
+        <ul><li><a href="https://www.instagram.com/stormy.weather.firenze.bc/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/FirenzeBadminton" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@StormyWeather-bad" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.tiktok.com/@shekhar_badminton.hub" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://g.page/r/CZhzNqRu_4oEEBE/review" target="_blank" rel="noopener" data-en="Google reviews ↗" data-zh="Google 评价 ↗">Recensioni Google ↗</a></li></ul>
+      </nav>
+    </div>
+    <p class="foot-copy">© 2026 A.S.D. Stormy Weather Florence Badminton Club · <span data-en="Website by srcreatives" data-zh="网站制作：srcreatives">Sito realizzato da srcreatives</span></p>
   </footer>
 </div>
 

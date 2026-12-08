@@ -298,6 +298,86 @@ content:
           - name: zh
             label: 中文
             type: text
+      - name: payment
+        label: "Come pagare (bonifico)"
+        type: object
+        fields:
+          - name: title
+            label: "Titolo"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: text
+            label: "Testo"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: text
+                required: true
+              - name: en
+                label: English
+                type: text
+              - name: zh
+                label: 中文
+                type: text
+          - name: iban
+            label: "IBAN (senza spazi)"
+            type: string
+          - name: holderL
+            label: "Etichetta intestatario"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: holder
+            label: "Intestato a"
+            type: string
+          - name: reasonL
+            label: "Etichetta causale"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: reason
+            label: "Causale"
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: text
+                required: true
+              - name: en
+                label: English
+                type: text
+              - name: zh
+                label: 中文
+                type: text
       - name: compare
         label: Tabella Perché iscriversi al club?
         type: object

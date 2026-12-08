@@ -117,6 +117,35 @@
       "zh": "与朋友或家人一起报名，双方各享九折优惠。"
     }
   ],
+  "payment": {
+    "title": {
+      "it": "Come pagare",
+      "en": "How to pay",
+      "zh": "付款方式"
+    },
+    "text": {
+      "it": "Puoi pagare in contanti oppure con bonifico bancario.",
+      "en": "You can pay in cash or by bank transfer.",
+      "zh": "可以现金支付，也可以银行转账。"
+    },
+    "iban": "IT11E0623002808000015096720",
+    "holderL": {
+      "it": "Intestato a",
+      "en": "Account holder",
+      "zh": "收款人"
+    },
+    "holder": "A.S.D. Stormy Weather Florence Badminton Club",
+    "reasonL": {
+      "it": "Causale",
+      "en": "Payment reference",
+      "zh": "转账附言"
+    },
+    "reason": {
+      "it": "Partecipazione Attività di Badminton, periodo e nome dell’atleta",
+      "en": "Partecipazione Attività di Badminton, then the period and the athlete’s name",
+      "zh": "Partecipazione Attività di Badminton，并注明缴费期间和运动员姓名"
+    }
+  },
   "compare": {
     "title": {
       "it": "Perché iscriversi al club?",
