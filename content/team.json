@@ -116,13 +116,14 @@
       ]
     },
     {
-      "wanted": true,
-      "photo": "",
+      "name": "Valentino Dai",
+      "wanted": false,
+      "photo": "media/team/valentino-dai.webp",
       "roles": [
         {
-          "it": "Allenatore",
-          "en": "Coach",
-          "zh": "教练"
+          "it": "Volontario",
+          "en": "Volunteer",
+          "zh": "志愿者"
         }
       ]
     },
