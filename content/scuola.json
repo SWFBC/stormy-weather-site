@@ -25,12 +25,36 @@
       }
     ],
     "skills": [
-      { "it": "coordinazione oculo manuale;", "en": "hand–eye coordination;", "zh": "手眼协调；" },
-      { "it": "presa e lancio;", "en": "catching and throwing;", "zh": "接球与投掷；" },
-      { "it": "stabilità ed equilibrio;", "en": "stability and balance;", "zh": "稳定性与平衡；" },
-      { "it": "velocità e agilità: l’abilità di cambiare velocemente direzione;", "en": "speed and agility: the ability to change direction quickly;", "zh": "速度与敏捷：快速改变方向的能力；" },
-      { "it": "salto e atterraggio;", "en": "jumping and landing;", "zh": "跳跃与落地；" },
-      { "it": "capacità decisionale / tattica.", "en": "decision-making / tactics.", "zh": "决策 / 战术能力。" }
+      {
+        "it": "coordinazione oculo manuale;",
+        "en": "hand–eye coordination;",
+        "zh": "手眼协调；"
+      },
+      {
+        "it": "presa e lancio;",
+        "en": "catching and throwing;",
+        "zh": "接球与投掷；"
+      },
+      {
+        "it": "stabilità ed equilibrio;",
+        "en": "stability and balance;",
+        "zh": "稳定性与平衡；"
+      },
+      {
+        "it": "velocità e agilità: l’abilità di cambiare velocemente direzione;",
+        "en": "speed and agility: the ability to change direction quickly;",
+        "zh": "速度与敏捷：快速改变方向的能力；"
+      },
+      {
+        "it": "salto e atterraggio;",
+        "en": "jumping and landing;",
+        "zh": "跳跃与落地；"
+      },
+      {
+        "it": "capacità decisionale / tattica.",
+        "en": "decision-making / tactics.",
+        "zh": "决策 / 战术能力。"
+      }
     ],
     "after": [
       {
@@ -43,40 +67,56 @@
   "sections": [
     {
       "id": "giornate-promozionali",
-      "h": { "it": "Giornate promozionali", "en": "Promotional days", "zh": "推广日" },
+      "h": {
+        "it": "Giornate promozionali",
+        "en": "Promotional days",
+        "zh": "推广日"
+      },
       "p": [
         {
-          "it": "Possiamo organizzare gratuitamente un intervento di una/due giornate durante le quali presentiamo, alle classi che si alternano in palestra, lo sport del badminton con l’ausilio di materiale multimediale, qualche dimostrazione e coinvolgendo i ragazzi in qualche semplice gioco basato sul nostro sport.",
-          "en": "We can organise, free of charge, a one- or two-day visit during which we introduce badminton to the classes taking turns in the gym, using multimedia material and a few demonstrations, and involving the children in some simple games based on our sport.",
-          "zh": "我们可以免费安排一到两天的活动：借助多媒体材料和一些示范，向轮流来到体育馆的各个班级介绍羽毛球运动，并带领孩子们参与一些以羽毛球为基础的简单游戏。"
+          "it": "Possiamo organizzare gratuitamente un intervento di 3 giornate durante le quali presentiamo, alle classi che si alternano in palestra, lo sport del badminton con l’ausilio di materiale multimediale, qualche dimostrazione e coinvolgendo i ragazzi in qualche semplice gioco basato sul nostro sport.",
+          "en": "We can organise, free of charge, a three-day visit during which we introduce badminton to the classes taking turns in the gym, using multimedia material and a few demonstrations, and involving the children in some simple games based on our sport.",
+          "zh": "我们可以免费安排为期三天的活动：借助多媒体材料和一些示范，向轮流来到体育馆的各个班级介绍羽毛球运动，并带领孩子们参与一些以羽毛球为基础的简单游戏。"
         }
       ]
     },
     {
       "id": "progetto-curriculare",
-      "h": { "it": "Progetto curriculare", "en": "Curricular project", "zh": "课内项目" },
+      "h": {
+        "it": "Progetto curriculare",
+        "en": "Curricular project",
+        "zh": "课内项目"
+      },
       "p": [
         {
-          "it": "Intervento di circa 6 lezioni per classe. Si parte dai movimenti di base, si passa alla tecnica di racchetta, si illustrano i colpi base e le regole e magari si finisce con un piccolo torneo. Costo di circa 20€/ora.",
-          "en": "About 6 lessons per class. We start from the basic movements, move on to racket technique, explain the basic strokes and the rules, and perhaps finish with a small tournament. Cost about €20/hour.",
-          "zh": "每班约 6 节课。从基本步法开始，再到握拍技术，讲解基本击球和规则，最后或许还会举办一场小型比赛。费用约每小时 20 欧元。"
+          "it": "Intervento di circa 6 lezioni per classe. Si parte dai movimenti di base, si passa alla tecnica di racchetta, si illustrano i colpi base e le regole e magari si finisce con un piccolo torneo. Costo di circa 29€/ora.",
+          "en": "About 6 lessons per class. We start from the basic movements, move on to racket technique, explain the basic strokes and the rules, and perhaps finish with a small tournament. Cost about €29/hour.",
+          "zh": "每班约 6 节课。从基本步法开始，再到握拍技术，讲解基本击球和规则，最后或许还会举办一场小型比赛。费用约每小时 29 欧元。"
         }
       ]
     },
     {
       "id": "progetto-extra-curriculare",
-      "h": { "it": "Progetto extra-curriculare", "en": "Extracurricular project", "zh": "课外项目" },
+      "h": {
+        "it": "Progetto extra-curriculare",
+        "en": "Extracurricular project",
+        "zh": "课外项目"
+      },
       "p": [
         {
-          "it": "Attività pomeridiana di badminton, 2 ore una volta alla settimana. Alterniamo la preparazione tecnica al semplice gioco, con la possibilità di partecipare ai vari tornei organizzati dalla Federazione sul territorio toscano. Il numero massimo di partecipanti e il costo per partecipante varia dalla dimensione della palestra, comunque si aggira intorno ai 50€ anno per ragazzo.",
-          "en": "Afternoon badminton activity, 2 hours once a week. We alternate technical training with plain play, with the chance to take part in the various tournaments organised by the Federation in Tuscany. The maximum number of participants and the cost per participant depend on the size of the gym, but are around €50 a year per child.",
-          "zh": "下午的羽毛球活动，每周一次，每次 2 小时。技术训练与自由比赛交替进行，并有机会参加羽毛球联合会在托斯卡纳地区组织的各类比赛。最多参与人数和每人费用视体育馆大小而定，大约为每名学生每年 50 欧元。"
+          "it": "Attività pomeridiana di badminton, 2 ore una volta alla settimana. Alterniamo la preparazione tecnica al semplice gioco, con la possibilità di partecipare ai vari tornei organizzati dalla Federazione sul territorio toscano. Il numero massimo di partecipanti e il costo per partecipante varia dalla dimensione della palestra, comunque si aggira intorno ai 90€ all’anno per ragazzo/a.",
+          "en": "Afternoon badminton activity, 2 hours once a week. We alternate technical training with plain play, with the chance to take part in the various tournaments organised by the Federation in Tuscany. The maximum number of participants and the cost per participant depend on the size of the gym, but are around €90 a year per child.",
+          "zh": "下午的羽毛球活动，每周一次，每次 2 小时。技术训练与自由比赛交替进行，并有机会参加羽毛球联合会在托斯卡纳地区组织的各类比赛。最多参与人数和每人费用视体育馆大小而定，大约为每名学生每年 90 欧元。"
         }
       ]
     },
     {
       "id": "modulo-didattico",
-      "h": { "it": "Modulo didattico", "en": "Teaching module", "zh": "教学模块" },
+      "h": {
+        "it": "Modulo didattico",
+        "en": "Teaching module",
+        "zh": "教学模块"
+      },
       "p": [
         {
           "it": "Abbiamo realizzato un bellissimo modulo per raccontare il badminton utilizzabile per la didattica a distanza o per le lezioni in classe. Il modulo è molto elastico e ricco di video, permette al docente di utilizzarlo per il numero di ore che ritiene più opportuno. inizia da qui.",
@@ -86,7 +126,24 @@
       ],
       "video": {
         "url": "https://youtu.be/v0FkpF-1opM",
-        "label": { "it": "Guarda il modulo su YouTube", "en": "Watch the module on YouTube", "zh": "在 YouTube 上观看教学模块" }
+        "label": {
+          "it": "Guarda il modulo su YouTube",
+          "en": "Watch the module on YouTube",
+          "zh": "在 YouTube 上观看教学模块"
+        }
+      },
+      "link": {
+        "url": "https://drive.google.com/drive/folders/18YOz74qAsDwE8AbFhvswgukR6KeOYLt4?usp=sharing",
+        "text": {
+          "it": "Per i docenti: esercizi utili sull’allenamento del badminton, da scaricare e mostrare in classe.",
+          "en": "For teachers: useful badminton training exercises to download and show in class.",
+          "zh": "致老师：实用的羽毛球训练练习，可下载并在课堂上展示。"
+        },
+        "label": {
+          "it": "Google Drive link",
+          "en": "Google Drive link",
+          "zh": "Google Drive 链接"
+        }
       }
     }
   ]

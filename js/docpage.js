@@ -123,6 +123,7 @@
             (id?'<img src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt="" loading="lazy">':'')+
             '<span>'+esc(L(s.video.label))+' ↗</span></a>');
         }
+        if(s.link)body.push('<p>'+esc(L(s.link.text))+' <a href="'+esc(https(s.link.url))+'" target="_blank" rel="noopener">'+esc(L(s.link.label))+' ↗</a></p>');
         body.push('</article>');
       });
       body.push('</section>');
