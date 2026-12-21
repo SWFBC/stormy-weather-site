@@ -1,5 +1,5 @@
 # Keeps the free Supabase project awake (free projects pause after about a week without activity).
-# Needs two repository secrets: SUPABASE_URL and SUPABASE_KEY (the publishable/anon key).
+# Uses the same public URL and publishable key as js/site.js; the SUPABASE_URL / SUPABASE_KEY secrets are optional overrides.
 name: Supabase keep-alive
 on:
   schedule:
@@ -12,8 +12,8 @@ jobs:
     steps:
       - name: Call ping()
         env:
-          URL: ${{ secrets.SUPABASE_URL }}
-          KEY: ${{ secrets.SUPABASE_KEY }}
+          URL: ${{ secrets.SUPABASE_URL || 'https://zqzvpszpzfiwlurnumje.supabase.co' }}
+          KEY: ${{ secrets.SUPABASE_KEY || 'sb_publishable__vi78XG4lyKupdwb-r8YEg_VEE7nIjE' }}
         run: |
           if [ -z "$URL" ]; then echo "::error::Secret SUPABASE_URL is missing (Settings > Secrets and variables > Actions)"; exit 1; fi
           if [ -z "$KEY" ]; then echo "::error::Secret SUPABASE_KEY is missing (Settings > Secrets and variables > Actions)"; exit 1; fi
