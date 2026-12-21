@@ -1,10 +1,10 @@
 {
   "note": "Informativa privacy (art. 13 GDPR) for the website and contact form. The Italian text is the official one; EN and ZH are courtesy translations. Keep 'version' equal to CF.version in js/site.js (saved with each contact request). Review with the owner before changing; see docs/CLUB_FACTS.md open points.",
-  "version": "2026-12-v4",
+  "version": "2026-12-v5",
   "updated": {
-    "it": "6 dicembre 2026",
-    "en": "6 December 2026",
-    "zh": "2026 年 12 月 6 日"
+    "it": "21 dicembre 2026",
+    "en": "21 December 2026",
+    "zh": "2026 年 12 月 21 日"
   },
   "title": {
     "it": "Informativa sulla privacy",
@@ -258,9 +258,9 @@
                   "zh": "未入会者的联系申请"
                 },
                 {
-                  "it": "12 mesi dall’invio della richiesta, poi vengono cancellate",
-                  "en": "12 months from when the request was sent, then deleted",
-                  "zh": "自提交之日起 12 个月，之后删除"
+                  "it": "12 mesi dall’invio della richiesta, poi vengono cancellate, insieme alla copia ricevuta via email",
+                  "en": "12 months from when the request was sent, then deleted, together with the email copy",
+                  "zh": "自提交之日起 12 个月，之后删除（包括电子邮件副本）"
                 }
               ],
               [
@@ -385,6 +385,23 @@
                   "en": "Servers in Frankfurt (Germany, EU)",
                   "zh": "位于法兰克福的服务器（德国，欧盟）"
                 }
+              ],
+              [
+                {
+                  "it": "Resend, Inc.",
+                  "en": "Resend, Inc.",
+                  "zh": "Resend, Inc."
+                },
+                {
+                  "it": "Invio all’associazione di una copia via email di ogni richiesta del modulo",
+                  "en": "Sending the association an email copy of each form request",
+                  "zh": "将每份表单申请以电子邮件副本形式发送给本协会"
+                },
+                {
+                  "it": "Server negli Stati Uniti (vedi sezione 8)",
+                  "en": "Servers in the United States (see section 8)",
+                  "zh": "位于美国的服务器（见第 8 节）"
+                }
               ]
             ]
           }
@@ -414,9 +431,9 @@
       "blocks": [
         {
           "p": {
-            "it": "Il database del modulo si trova nell’Unione europea. Cloudflare serve il sito tramite una rete globale, quindi l’indirizzo IP e i dati tecnici della connessione possono essere trattati in data center fuori dall’UE. Inoltre Cloudflare e Supabase hanno sede negli Stati Uniti, per cui non si può escludere che i dati vengano consultati anche da lì, per esempio per assistenza tecnica.",
-            "en": "The form database is in the European Union. Cloudflare delivers the site through a global network, so your IP address and connection data may be processed in data centres outside the EU. Cloudflare and Supabase are also based in the United States, so access from there cannot be ruled out, for example for technical support.",
-            "zh": "表单数据库位于欧盟境内。Cloudflare 通过全球网络提供网站服务，因此你的 IP 地址和连接数据可能在欧盟以外的数据中心处理。此外，Cloudflare 和 Supabase 总部位于美国，因此不能排除从美国访问数据的可能，例如提供技术支持时。"
+            "it": "Il database del modulo si trova nell’Unione europea. Cloudflare serve il sito tramite una rete globale, quindi l’indirizzo IP e i dati tecnici della connessione possono essere trattati in data center fuori dall’UE. Inoltre Cloudflare e Supabase hanno sede negli Stati Uniti, per cui non si può escludere che i dati vengano consultati anche da lì, per esempio per assistenza tecnica. La copia via email di ogni richiesta del modulo viene invece inviata tramite Resend, i cui server si trovano negli Stati Uniti: in questo caso i dati della richiesta vengono trasferiti fuori dall’UE.",
+            "en": "The form database is in the European Union. Cloudflare delivers the site through a global network, so your IP address and connection data may be processed in data centres outside the EU. Cloudflare and Supabase are also based in the United States, so access from there cannot be ruled out, for example for technical support. The email copy of each form request is sent through Resend, whose servers are in the United States, so in this case the request data is transferred outside the EU.",
+            "zh": "表单数据库位于欧盟境内。Cloudflare 通过全球网络提供网站服务，因此你的 IP 地址和连接数据可能在欧盟以外的数据中心处理。此外，Cloudflare 和 Supabase 总部位于美国，因此不能排除从美国访问数据的可能，例如提供技术支持时。每份表单申请的电子邮件副本通过 Resend 发送，其服务器位于美国，因此在这种情况下，申请数据会被传输到欧盟以外。"
           }
         },
         {
