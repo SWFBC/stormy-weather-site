@@ -12,6 +12,13 @@
   function L(p){if(Array.isArray(p))return p[lang]!=null?p[lang]:p[1];if(p&&typeof p==="object")return p[CODES[lang]]||p.it||"";return p}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
   function https(u){u=String(u||"");return /^https:\/\//i.test(u)?u:"#"}
+  /* media paths from content JSON: only our own media/ files or https URLs reach src attributes */
+  function src(u){u=String(u||"");return /^(media\/[\w.\/-]+|https:\/\/[^\s"'<>]+)$/.test(u)&&u.indexOf("..")<0?u:""}
+  function ytId(u){var m=/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/.exec(u||"");return m?m[1]:""}
+  /* news pages: notizia.html?n=<id>; id = the item's "id" or a slug of its Italian title (same rule as js/site.js) */
+  function newsId(n){var t=n.t&&(n.t.it||n.t.en)||"";return String(n.id||t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,80)||"news"}
+  function fmt(iso){try{return new Intl.DateTimeFormat(["it-IT","en-GB","zh-CN"][lang],{day:"numeric",month:"long",year:"numeric"}).format(new Date(iso+"T12:00:00"))}catch(e){return iso}}
+  function paras(t){return String(t||"").split(/\n\s*\n/).map(function(p){return p.trim()}).filter(Boolean).map(function(p){return '<p>'+esc(p).replace(/\n/g,"<br>")+'</p>'}).join("")}
   /* _text_ marks italics in the original */
   function inl(s){return esc(s).replace(/_([^_]+)_/g,"<em>$1</em>")}
   function line(s){return '<p'+(/^([a-z]\)\s|•|-)/.test(s)?' class="i"':'')+'>'+inl(s)+'</p>'}
@@ -53,6 +60,8 @@
     },
     storia:function(H){
       var toc=[],body=['<section class="st-tit">'];
+      var V=H.video||{},vid=ytId(V.url),vb=document.getElementById("st-video");
+      if(vb){vb.hidden=!vid;vb.innerHTML=vid?'<button type="button" class="yt-play" data-yt="'+vid+'" aria-label="'+esc(L(V.label))+'"><img src="https://i.ytimg.com/vi/'+vid+'/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span><span class="cap">'+esc(L(V.label))+'</span></button>':""}
       H.chapters.forEach(function(c,i){
         var id="storia-"+(i+1);
         toc.push('<li><a href="#'+id+'"><span class="mono">'+esc(L(c.years))+'</span> '+esc(L(c.h))+'</a></li>');
@@ -129,6 +138,45 @@
       body.push('</section>');
       return {title:esc(L(S.title)),toc:toc,body:body.join("")};
     },
+    moduli:function(M){
+      var toc=[],body=[];
+      M.groups.forEach(function(g){
+        toc.push('<li><a href="#'+esc(g.id)+'">'+esc(L(g.h))+'</a></li>');
+        body.push('<section class="st-tit" id="'+esc(g.id)+'"><header><h2>'+esc(L(g.h))+'</h2></header><ul class="docs ruled forms">');
+        g.items.forEach(function(f){
+          var u=src(f.file);if(!u)return;
+          var ext=(u.split(".").pop()||"").toUpperCase(),name=u.split("/").pop();
+          body.push('<li><h3>'+esc(L(f.t))+'</h3><span class="file mono">'+esc(ext)+(f.kb?' · '+esc(f.kb)+' KB':'')+'</span><p>'+esc(L(f.d))+'</p><div class="doc-actions">'
+            +'<a class="pdf dl" href="'+esc(u)+'" download="'+esc(name)+'">'+esc(L(["Scarica","Download","下载"]))+' ↓</a>'
+            +(ext==="PDF"?'<a class="pdf" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(L(["Apri in una nuova scheda","Open in a new tab","在新标签页打开"]))+' ↗</a>':'')+'</div></li>');
+        });
+        body.push('</ul></section>');
+      });
+      return {title:esc(L(M.title)),toc:toc,body:body.join("")};
+    },
+    "link-utili":function(K){
+      return {title:esc(L(K.title)),toc:[],body:'<ul class="docs ruled links">'+K.items.map(function(k){
+        var u=https(k.url),host=u==="#"?"":u.replace(/^https:\/\/(www\.)?/i,"").split("/")[0];
+        return '<li><h3><a class="doc-link" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(L(k.t))+' ↗</a></h3><span class="file mono">'+esc(host)+'</span><p>'+esc(L(k.d))+'</p></li>';
+      }).join("")+'</ul>'};
+    },
+    notizia:function(D){
+      var all=(D.items||[]).filter(function(n){return n.up}).concat((D.items||[]).filter(function(n){return !n.up}));
+      var q=new URLSearchParams(location.search).get("n")||"",i=-1;
+      all.forEach(function(n,k){if(i<0&&newsId(n)===q)i=k});
+      var back='<p class="news-back"><a href="index.html#news">← '+esc(L(["Tutte le news","All news","全部新闻"]))+'</a></p>';
+      if(i<0)return {title:"",toc:[],body:'<header class="doc-head"><h1>'+esc(L(["Notizia non trovata","News item not found","未找到该新闻"]))+'</h1></header>'+back};
+      var n=all[i],when=n.date?fmt(n.date):L(n.when),cover=src(n.cover||n.img);
+      document.title=L(n.t)+" · Stormy Weather Florence Badminton Club";
+      var photos=(n.photos||[]).map(function(p){return src(p&&p.src||p)}).filter(Boolean);
+      function nb(k,cls,lbl){var m=all[k];if(!m)return '<span></span>';return '<a class="'+cls+'" href="notizia.html?n='+encodeURIComponent(newsId(m))+'"><small>'+esc(L(lbl))+'</small><b>'+esc(L(m.t))+'</b></a>'}
+      return {title:"",toc:[],body:
+        '<header class="doc-head"><span class="label">'+esc(L(["News","News","新闻"]))+' · '+esc(L(n.tag))+'</span><h1>'+esc(L(n.t))+'</h1>'+(when?'<p class="mono news-when">'+esc(when)+'</p>':'')+'</header>'
+        +(cover?'<figure class="news-cover"><img src="'+esc(cover)+'" alt="" decoding="async"></figure>':'')
+        +'<div class="st-body news-text"><p class="lead">'+esc(L(n.s))+'</p>'+paras(L(n.body))+'</div>'
+        +(photos.length?'<section class="news-photos"><h2 class="ruled">'+esc(L(["Foto","Photos","照片"]))+'</h2><div class="grid">'+photos.map(function(p,k){return '<a class="tile t'+(k%3)+'" href="'+esc(p)+'" target="_blank" rel="noopener"><img src="'+esc(p)+'" alt="'+esc(L(n.t))+' '+(k+1)+'" loading="lazy" decoding="async"></a>'}).join("")+'</div></section>':'')
+        +'<nav class="news-pager" aria-label="'+esc(L(["Altre news","More news","更多新闻"]))+'">'+nb(i-1,"prev",["← Precedente","← Previous","← 上一篇"])+nb(i+1,"next",["Successiva →","Next →","下一篇 →"])+'</nav>'+back};
+    },
     privacy:function(P){
       var toc=[],body=['<section class="st-tit"><p class="lead">'+esc(L(P.intro))+'</p>'];
       function block(b){
@@ -171,14 +219,14 @@
     if(instant)return; /* re-render after a language switch: show the new text at once */
     io=io||new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15,rootMargin:"0px 0px -8% 0px"});
     document.querySelectorAll("#st-title, .st-body h2, .st-body h3").forEach(function(el){wrapWords(el);el.classList.add("rv");io.observe(el)});
-    document.querySelectorAll(".st-body header p, .st-tit > .lead, .st-art > p, .st-art > ul, .st-art > .tbl, .st-art > .sg-box, .st-art > .yt-card, .team-grid > .tm, #faq-list > details, .faq-more, .reg-close > *, .doc-version").forEach(function(el){
+    document.querySelectorAll(".st-body header p, .st-tit > .lead, .st-art > p, .st-art > ul, .st-art > .tbl, .st-art > .sg-box, .st-art > .yt-card, .forms > li, .links > li, .news-cover, .news-text > p, .news-photos, .news-pager, .team-grid > .tm, #faq-list > details, .faq-more, .reg-close > *, .doc-version").forEach(function(el){
       var sib=[].indexOf.call(el.parentNode.children,el);el.style.setProperty("--b",Math.min(sib,6));el.classList.add("rb");io.observe(el);
     });
   }
 
   function draw(){
     var o=RENDER[DOC](data);
-    document.getElementById("st-title").innerHTML=o.title;
+    var st=document.getElementById("st-title");if(st)st.innerHTML=o.title;
     var tl=document.getElementById("st-toc-list");if(tl)tl.innerHTML=o.toc.join("");
     document.getElementById("st-body").innerHTML=o.body;
     if(faqQ){faqQ.placeholder=L(["Cerca una domanda","Search a question","搜索问题"]);filterFaq()}
@@ -244,7 +292,16 @@
   var toc=document.getElementById("st-toc");
   if(toc)toc.addEventListener("click",function(e){if(e.target.closest("a")&&!DESK())toc.open=false});
 
-  fetch("content/"+DOC+".json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
+  /* YouTube video on the story page: the player loads only after a click */
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".yt-play");if(!b||!/^[\w-]{11}$/.test(b.dataset.yt))return;
+    var f=document.createElement("iframe");
+    f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?autoplay=1&rel=0";f.title=b.getAttribute("aria-label")||"YouTube";
+    f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";
+    b.replaceWith(f);
+  });
+
+  fetch("content/"+({notizia:"news"}[DOC]||DOC)+".json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){
     data=j;draw();
     if(toc&&DESK())toc.open=true;
     if(location.hash){var el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}

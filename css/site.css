@@ -566,3 +566,48 @@ html[lang="zh"] .contact h2{line-height:1.15}
 .yt-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line)}
 .yt-card span{padding:.8rem 1rem;font-weight:500}
 .yt-card:hover span,.yt-card:focus-visible span{color:var(--accent)}
+/* header "Club" drop-down (index.html; js/site.js). The menu is a popover, placed under the button by script. */
+.dd-btn{font:inherit;font-size:.95rem;background:none;border:0;padding:0;color:inherit;cursor:pointer;display:inline-flex;align-items:baseline;gap:.25rem;white-space:nowrap}
+.dd-btn:hover,.dd-btn[aria-expanded="true"]{color:var(--accent)}
+.dd-btn .chev{font-size:.7em;transition:transform .2s}
+.dd-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.dd-menu{position:fixed;inset:auto;left:0;top:0;margin:0;max-width:calc(100vw - 16px);min-width:12rem;padding:.4rem 0;border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:2px;
+  background:var(--bg);color:var(--fg);box-shadow:0 14px 34px rgba(8,11,32,.14);flex-direction:column}
+.dd-menu:popover-open{display:flex}
+.dd-menu a{display:block;padding:.55rem 1.1rem;text-decoration:none;font-size:.95rem}
+.dd-menu a:hover,.dd-menu a:focus-visible{color:var(--accent);background:color-mix(in srgb,var(--accent) 7%,transparent)}
+/* tiles (gallery and news): the picture zooms in slowly on hover */
+.tile img,.tile video,.tile .art{transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.tile:hover img,.tile:hover video,.tile:hover .art,.tile:focus-visible img,.tile:focus-visible .art{transform:scale(1.08)}
+@media (prefers-reduced-motion:reduce){.tile img,.tile video,.tile .art{transition:none}.tile:hover img,.tile:hover video,.tile:hover .art,.tile:focus-visible img,.tile:focus-visible .art{transform:none}}
+a.tile{text-decoration:none}
+/* homepage news: square tiles with the summary under each */
+.news.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,10.5rem),1fr));gap:1.4rem .75rem;padding-top:1rem;list-style:none;margin:0}
+.news-grid>li{padding:0;border:0;gap:.55rem}
+.news-grid>li>p{font-size:.85rem;line-height:1.45}
+.news-grid .tile .cap b{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+/* news page (notizia.html) */
+.news-art{display:flex;flex-direction:column;gap:clamp(2rem,5vw,3.5rem)}
+.news-when{color:var(--muted);font-size:.85rem}
+.news-cover{margin:0}
+.news-cover img{display:block;width:100%;aspect-ratio:16/9;max-height:72vh;object-fit:cover;border-radius:2px;background:var(--navy)}
+.news-text{gap:1.1rem}
+.news-photos h2{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;font-weight:500;padding-block:.8rem .9rem}
+.news-pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;border-top:1px solid var(--fg);padding-top:1.2rem}
+.news-pager a{display:flex;flex-direction:column;gap:.2rem;text-decoration:none;min-width:0}
+.news-pager .next{text-align:right;grid-column:2}
+.news-pager small{font-family:var(--mono);font-size:.75rem;color:var(--accent);letter-spacing:.04em}
+.news-pager b{font-family:var(--display);font-weight:500;font-size:clamp(1rem,2vw,1.3rem);letter-spacing:-.02em;line-height:1.2}
+.news-pager a:hover b{color:var(--accent)}
+.news-back a{color:var(--fg);text-decoration-color:var(--accent);text-underline-offset:.2em}
+/* story page video (storia.html): thumbnail first, the YouTube player loads on click */
+.st-video{max-width:46rem;width:100%}
+.st-video .yt-play,.st-video iframe{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;padding:0;margin:0;background:var(--navy);border-radius:2px;overflow:hidden}
+.st-video .yt-play{cursor:pointer;color:var(--court-line);font:inherit;text-align:left}
+.st-video .yt-play img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.st-video .yt-play:hover img{transform:scale(1.04)}
+.st-video .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:4rem;height:4rem;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:1.2rem}
+.st-video .cap{position:absolute;left:0;right:0;bottom:0;padding:.6rem .9rem;background:var(--fg);color:var(--bg);font-weight:500}
+@media (prefers-reduced-motion:reduce){.st-video .yt-play img{transition:none}.st-video .yt-play:hover img{transform:none}}
+/* tag label stays readable over a photo */
+.tile img~.kind{background:rgba(8,11,32,.72);color:#fff;padding:.2rem .45rem;border-radius:2px}

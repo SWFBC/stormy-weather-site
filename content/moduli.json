@@ -1,0 +1,48 @@
+{
+  "note": "Forms for members and staff (added 2026-12-27). Files are in media/moduli/. The files are the owner's, published unchanged.",
+  "title": {"it": "Moduli", "en": "Forms", "zh": "表格下载"},
+  "groups": [
+    {
+      "id": "atleti",
+      "h": {"it": "Per atleti e genitori", "en": "For athletes and parents", "zh": "运动员与家长"},
+      "items": [
+        {
+          "t": {"it": "Tesseramento FIBa per minori", "en": "FIBa membership form for minors", "zh": "未成年人 FIBa 注册表"},
+          "d": {"it": "Da compilare e firmare dai genitori per tesserare un atleta minorenne.", "en": "For parents to fill in and sign to register an athlete under 18.", "zh": "由家长填写并签字，为未成年运动员办理注册。"},
+          "file": "media/moduli/tesseramento-minori-fiba.pdf", "kb": 484
+        },
+        {
+          "t": {"it": "Liberatoria foto e video 2026-27", "en": "Photo and video consent 2026-27", "zh": "照片与视频授权书 2026-27"},
+          "d": {"it": "Il consenso alle foto e ai video durante le attività del club.", "en": "Consent to photos and videos during club activities.", "zh": "同意在俱乐部活动中拍摄照片和视频。"},
+          "file": "media/moduli/liberatoria-foto-video-2026-27.pdf", "kb": 141
+        },
+        {
+          "t": {"it": "Richiesta di certificato medico agonistico", "en": "Request for a competitive sports medical certificate", "zh": "竞技体育体检证明申请"},
+          "d": {"it": "La richiesta del club da portare al centro di medicina dello sport.", "en": "The club’s request to take to the sports medicine centre.", "zh": "俱乐部开具的申请，请带到运动医学中心。"},
+          "file": "media/moduli/richiesta-certificato-agonistico.pdf", "kb": 237
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "h": {"it": "Per tecnici, staff e dirigenti", "en": "For coaches, staff and board", "zh": "教练、工作人员与理事"},
+      "items": [
+        {
+          "t": {"it": "Richiesta del certificato del casellario giudiziale (modello 3 bis)", "en": "Criminal record certificate request (form 3 bis)", "zh": "无犯罪记录证明申请（3 bis 表）"},
+          "d": {"it": "Il modulo per chiedere il certificato del casellario giudiziale, richiesto a chi lavora con i minori.", "en": "The form to request the criminal record certificate required for anyone working with minors. In Italian.", "zh": "申请无犯罪记录证明的表格，与未成年人一起工作的人员须提供。意大利语。"},
+          "file": "media/moduli/casellario-giudiziale-modello-3bis.pdf", "kb": 251
+        },
+        {
+          "t": {"it": "Modulo FIBa DF90", "en": "FIBa form DF90", "zh": "FIBa DF90 表"},
+          "d": {"it": "Modulo federale FIBa (versione generale).", "en": "FIBa federation form (general version). In Italian.", "zh": "FIBa 联合会表格（通用版）。意大利语。"},
+          "file": "media/moduli/fiba-df90-generale.pdf", "kb": 241
+        },
+        {
+          "t": {"it": "Modulo FIBa DF104: omologazione impianti di badminton", "en": "FIBa form DF104: badminton venue approval", "zh": "FIBa DF104 表：羽毛球场地认证"},
+          "d": {"it": "Per chiedere l’omologazione di una palestra per le gare di badminton.", "en": "To apply for a gym to be approved for badminton competitions. In Italian.", "zh": "用于申请体育馆获得羽毛球比赛场地认证。意大利语。"},
+          "file": "media/moduli/fiba-df104-omologazione-impianti.doc", "kb": 227
+        }
+      ]
+    }
+  ]
+}

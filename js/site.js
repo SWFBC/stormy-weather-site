@@ -2,6 +2,22 @@
 (function(){
   /* sticky header: expose its height as --head-h for anchor offsets */
   (function(h){if(!h)return;function set(){document.documentElement.style.setProperty("--head-h",h.offsetHeight+"px")}set();if(window.ResizeObserver)new ResizeObserver(set).observe(h);else addEventListener("resize",set)})(document.querySelector(".top"));
+  /* header "Club" drop-down: a popover (top layer, so the header's clip-path can't cut it), placed under its button */
+  (function(b,m){
+    if(!b||!m)return;
+    if(typeof m.showPopover!=="function"){b.addEventListener("click",function(){location.hash="#club"});return}
+    function isOpen(){try{return m.matches(":popover-open")}catch(e){return false}}
+    function place(){m.style.left="0px";var r=b.getBoundingClientRect(),w=m.offsetWidth,vw=document.documentElement.clientWidth;m.style.left=Math.max(8,Math.min(r.left-12,vw-w-8))+"px";m.style.top=(r.bottom+8)+"px"}
+    m.addEventListener("toggle",function(e){var o=e.newState==="open";b.setAttribute("aria-expanded",String(o));if(o)place()});
+    m.addEventListener("click",function(e){if(e.target.closest("a"))m.hidePopover()});
+    addEventListener("resize",function(){if(isOpen())place()});
+    addEventListener("scroll",function(){if(isOpen())place()},{passive:true});
+    var nav=b.closest(".nav");if(nav)nav.addEventListener("scroll",function(){if(isOpen())place()},{passive:true});
+    if(window.matchMedia&&matchMedia("(hover:hover) and (pointer:fine)").matches){
+      var t=0;function show(){clearTimeout(t);if(!isOpen())m.showPopover()}function later(){clearTimeout(t);t=setTimeout(function(){if(isOpen())m.hidePopover()},220)}
+      [b,m].forEach(function(el){el.addEventListener("mouseenter",show);el.addEventListener("mouseleave",later)});
+    }
+  })(document.getElementById("club-btn"),document.getElementById("club-menu"));
   var FILES=["timetable","courses","prices","venues","news","gallery"];
   function boot(D){
 
@@ -12,6 +28,8 @@
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
   /* media paths from content JSON: only our own media/ files or https URLs reach src attributes */
   function src(u){u=String(u||"");return /^(media\/[\w.\/-]+|https:\/\/[^\s"'<>]+)$/.test(u)&&u.indexOf("..")<0?u:""}
+  /* news pages: notizia.html?n=<id>; id = the item's "id" or a slug of its Italian title (same rule as js/docpage.js) */
+  function newsId(n){var t=n.t&&(n.t.it||n.t.en)||"";return String(n.id||t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,80)||"news"}
   function fmt(iso){try{return new Intl.DateTimeFormat(LOCALES[lang],{day:"numeric",month:"short",year:"numeric"}).format(new Date(iso+"T12:00:00"))}catch(e){return iso}}
 
   /* ---------- timetable ---------- */
@@ -77,9 +95,12 @@
   /* ---------- news ---------- */
   var N=D.news.items;
   function drawNews(){
-    function li(n){
-      var w=n.date?fmt(n.date):L(n.when);
-      return '<li><div class="meta"><span class="mono">'+esc(w)+'</span><span class="tag">'+esc(L(n.tag))+'</span></div><h4>'+esc(L(n.t))+'</h4><p>'+esc(L(n.s))+'</p></li>';
+    /* square tiles like the gallery: thumbnail (or cover, or the court pattern), tag, title and date; click opens the news page */
+    function li(n,i){
+      var w=n.date?fmt(n.date):L(n.when),th=src(n.img||n.cover);
+      return '<li><a class="tile t'+(i%3)+'" href="notizia.html?n='+encodeURIComponent(newsId(n))+'">'
+        +(th?'<img src="'+esc(th)+'" alt="" loading="lazy" decoding="async">':'<span class="art" aria-hidden="true"></span>')
+        +'<span class="kind">'+esc(L(n.tag))+'</span><span class="cap"><b>'+esc(L(n.t))+'</b><span>'+esc(w)+'</span></span></a><p>'+esc(L(n.s))+'</p></li>';
     }
     document.getElementById("news-up").innerHTML=N.filter(function(n){return n.up}).map(li).join("");
     document.getElementById("news-past").innerHTML=N.filter(function(n){return !n.up}).map(li).join("");

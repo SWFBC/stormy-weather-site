@@ -5,6 +5,14 @@
     "en": "Our story",
     "zh": "俱乐部的故事"
   },
+  "video": {
+    "url": "",
+    "label": {
+      "it": "Guarda il video del club",
+      "en": "Watch the club video",
+      "zh": "观看俱乐部视频"
+    }
+  },
   "chapters": [
     {
       "years": {

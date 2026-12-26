@@ -17,6 +17,18 @@ media:
     output: media/venues
     extensions: [jpg, jpeg, png, webp, avif]
     rename: safe
+  - name: news
+    label: Foto delle news
+    input: media/news
+    output: media/news
+    extensions: [jpg, jpeg, png, webp, avif]
+    rename: safe
+  - name: moduli
+    label: Moduli (PDF e Word)
+    input: media/moduli
+    output: media/moduli
+    extensions: [pdf, doc, docx]
+    rename: safe
   - name: team
     label: Foto del team
     input: media/team
@@ -226,7 +238,7 @@ content:
                 label: 中文
                 type: string
           - name: s
-            label: "Testo"
+            label: "Testo breve"
             type: object
             fields:
               - name: it
@@ -239,6 +251,44 @@ content:
               - name: zh
                 label: 中文
                 type: text
+
+          - name: img
+            label: Miniatura (quadrata)
+            type: image
+            description: "Facoltativa. La foto quadrata nella sezione News. JPG o WebP, circa 800 × 800 px. Se manca, si usa la foto di testata."
+            options:
+              media: news
+          - name: cover
+            label: Foto di testata
+            type: image
+            description: "Facoltativa. La foto larga in cima alla pagina della notizia. JPG o WebP, 1600 px di larghezza (16:9)."
+            options:
+              media: news
+          - name: body
+            label: "Articolo (pagina della notizia)"
+            type: object
+            description: "Facoltativo. Il testo completo; lascia una riga vuota tra un paragrafo e l’altro. Se manca, la pagina mostra solo il Testo breve."
+            fields:
+              - name: it
+                label: Italiano
+                type: text
+              - name: en
+                label: English
+                type: text
+              - name: zh
+                label: 中文
+                type: text
+          - name: photos
+            label: Foto in fondo alla pagina
+            type: image
+            list: true
+            description: "Facoltative. Alcune foto dell’evento. Niente minori riconoscibili senza la liberatoria firmata dai genitori."
+            options:
+              media: news
+          - name: id
+            label: Indirizzo della pagina (facoltativo)
+            type: string
+            description: "Es. torneo-natale-2026. Se vuoto, viene creato dal titolo italiano. Cambiarlo cambia il link della notizia."
 
   - name: prices
     label: Quote (chiedere al presidente prima di modificare)
@@ -755,6 +805,146 @@ content:
                 label: Italiano
                 type: string
                 required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+  - name: moduli
+    label: Moduli
+    type: file
+    path: content/moduli.json
+    fields:
+      - name: groups
+        label: Gruppi
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: "Codice (senza spazi)"
+            type: string
+            required: true
+          - name: h
+            label: Titolo del gruppo
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: items
+            label: Moduli
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+            fields:
+              - name: t
+                label: Nome del modulo
+                type: object
+                fields:
+                  - name: it
+                    label: Italiano
+                    type: string
+                    required: true
+                  - name: en
+                    label: English
+                    type: string
+                  - name: zh
+                    label: 中文
+                    type: string
+              - name: d
+                label: Descrizione breve
+                type: object
+                fields:
+                  - name: it
+                    label: Italiano
+                    type: text
+                  - name: en
+                    label: English
+                    type: text
+                  - name: zh
+                    label: 中文
+                    type: text
+              - name: file
+                label: File
+                type: file
+                required: true
+                options:
+                  media: moduli
+              - name: kb
+                label: Dimensione (KB)
+                type: number
+  - name: link-utili
+    label: Link importanti
+    type: file
+    path: content/link-utili.json
+    fields:
+      - name: items
+        label: Link
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+        fields:
+          - name: t
+            label: Nome
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
+                required: true
+              - name: en
+                label: English
+                type: string
+              - name: zh
+                label: 中文
+                type: string
+          - name: d
+            label: Descrizione breve
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: text
+              - name: en
+                label: English
+                type: text
+              - name: zh
+                label: 中文
+                type: text
+          - name: url
+            label: Indirizzo (https://…)
+            type: string
+            required: true
+  - name: storia
+    label: Storia (video)
+    type: file
+    path: content/storia.json
+    fields:
+      - name: video
+        label: Video in cima alla pagina Storia
+        type: object
+        fields:
+          - name: url
+            label: Link YouTube
+            type: string
+            description: "Es. https://youtu.be/XXXXXXXXXXX. Il video deve essere Pubblico o Non in elenco. Vuoto = nessun video."
+          - name: label
+            label: Testo sul video
+            type: object
+            fields:
+              - name: it
+                label: Italiano
+                type: string
               - name: en
                 label: English
                 type: string

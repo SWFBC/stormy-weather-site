@@ -1,0 +1,31 @@
+{
+  "note": "Important links for members and staff (added 2026-12-27, links from the owner).",
+  "title": {"it": "Link importanti", "en": "Important links", "zh": "重要链接"},
+  "items": [
+    {
+      "t": {"it": "Sport e Salute: bandi di altri enti", "en": "Sport e Salute: grants from other bodies", "zh": "Sport e Salute：其他机构的资助项目"},
+      "d": {"it": "Bandi e avvisi per le associazioni sportive pubblicati da altri enti.", "en": "Grants and calls for sports associations published by other bodies.", "zh": "其他机构面向体育协会发布的资助和公告。"},
+      "url": "https://www.sportesalute.eu/bandi-e-avvisi/bandi-altri-enti.html"
+    },
+    {
+      "t": {"it": "FIBa: richiesta tornei", "en": "FIBa: requesting a tournament", "zh": "FIBa：申请举办比赛"},
+      "d": {"it": "Come chiedere alla federazione di organizzare un torneo.", "en": "How to ask the federation to host a tournament.", "zh": "如何向联合会申请举办比赛。"},
+      "url": "https://www.badmintonitalia.it/it/gare-ed-eventi/richiesta-tornei.html"
+    },
+    {
+      "t": {"it": "FIBa: Trofeo CONI", "en": "FIBa: CONI Trophy", "zh": "FIBa：CONI 杯"},
+      "d": {"it": "Il Trofeo CONI di badminton per i più giovani.", "en": "The CONI Trophy badminton event for young players.", "zh": "面向青少年的 CONI 杯羽毛球赛。"},
+      "url": "https://www.badmintonitalia.it/it/gare-ed-eventi/trofeo-coni.html"
+    },
+    {
+      "t": {"it": "FIBa: Campionati Italiani a Squadre", "en": "FIBa: Italian Team Championships", "zh": "FIBa：意大利团体锦标赛"},
+      "d": {"it": "Calendario e informazioni dei campionati a squadre.", "en": "Calendar and information on the team championships.", "zh": "团体锦标赛的赛程和信息。"},
+      "url": "https://www.badmintonitalia.it/it/gare-ed-eventi/campionati-italiani-a-squadre.html"
+    },
+    {
+      "t": {"it": "FIBa: manifestazioni ed eventi", "en": "FIBa: events", "zh": "FIBa：赛事与活动"},
+      "d": {"it": "Le manifestazioni e gli eventi della federazione.", "en": "The federation’s events and competitions.", "zh": "联合会的赛事与活动。"},
+      "url": "https://www.badmintonitalia.it/it/gare-ed-eventi/manifestazioni-eventi-fiba.html"
+    }
+  ]
+}
