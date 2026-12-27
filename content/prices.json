@@ -28,6 +28,45 @@
     },
     {
       "label": {
+        "it": "Corso ragazzi, due volte a settimana",
+        "en": "Children’s course, twice a week",
+        "zh": "少儿课程，每周两次"
+      },
+      "detail": {
+        "it": "a trimestre",
+        "en": "per quarter",
+        "zh": "每季度"
+      },
+      "price": "218 €"
+    },
+    {
+      "label": {
+        "it": "Corso ragazzi, una volta a settimana + 1 ora di gioco libero",
+        "en": "Children’s course, once a week + 1 hour of free play",
+        "zh": "少儿课程，每周一次 + 1 小时自由练习"
+      },
+      "detail": {
+        "it": "a trimestre",
+        "en": "per quarter",
+        "zh": "每季度"
+      },
+      "price": "218 €"
+    },
+    {
+      "label": {
+        "it": "Corso ragazzi, due volte a settimana + 1 ora di gioco libero",
+        "en": "Children’s course, twice a week + 1 hour of free play",
+        "zh": "少儿课程，每周两次 + 1 小时自由练习"
+      },
+      "detail": {
+        "it": "a trimestre",
+        "en": "per quarter",
+        "zh": "每季度"
+      },
+      "price": "308 €"
+    },
+    {
+      "label": {
         "it": "Gioco libero, una volta a settimana",
         "en": "Free play, once a week",
         "zh": "自由练习，每周一次"
