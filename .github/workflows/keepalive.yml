@@ -1,9 +1,10 @@
 # Keeps the free Supabase project awake (free projects pause after about a week without activity).
+# ping() updates a row in private.keepalive (a real write): "select 1" alone did not count and the project paused on 2026-12-28.
 # Uses the same public URL and publishable key as js/site.js; the SUPABASE_URL / SUPABASE_KEY secrets are optional overrides.
 name: Supabase keep-alive
 on:
   schedule:
-    - cron: "17 6 * * 1,4"   # Monday and Thursday, 06:17 UTC
+    - cron: "17 6 * * *"   # every day, 06:17 UTC
   workflow_dispatch: {}
 permissions: {}   # the job never uses the GitHub token
 jobs:
